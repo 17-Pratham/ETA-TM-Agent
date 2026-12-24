@@ -1,6 +1,6 @@
 from fastapi import Depends, FastAPI, HTTPException
 
-from .assistant import AssistantRequest, AssistantUnavailable, investigate
+from .assistant import AssistantRequest, AssistantUnavailable, GeneralAssistantRequest, investigate, investigate_general
 from .external import cached_evidence, investigate_external
 from .eta_assessment import assess
 from .poc_eta import poc_assess
@@ -50,6 +50,18 @@ def shipment_assistant(shipment_id: str, request: AssistantRequest, repository: 
         raise HTTPException(status_code=404, detail="Shipment not found.")
     try:
         return investigate(shipment_id, record, request)
+    except AssistantUnavailable as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from None
+
+
+@app.post("/api/assistant")
+def general_assistant(request: GeneralAssistantRequest, repository: ShipmentRepository = Depends(get_repository)):
+    try:
+        shipments = repository.list_shipments()
+    except ShipmentDataUnavailable:
+        raise HTTPException(status_code=503, detail="Shipment data is unavailable.") from None
+    try:
+        return investigate_general(request, shipments)
     except AssistantUnavailable as exc:
         raise HTTPException(status_code=503, detail=str(exc)) from None
 

@@ -93,6 +93,28 @@ class AssistantApiTests(unittest.TestCase):
             self.assertEqual(payload['pocAssessment'], expected)
             self.assertIsNone(payload['pocAssessment']['arrival'])
 
+    def test_general_assistant_receives_current_unique_shipment_list_and_summary(self):
+        response = self.client.post('/api/assistant', json={'message': 'How many shipments are active?', 'history': []})
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.json()['answer'], 'Synthetic shipment evidence is incomplete.')
+        self.assertEqual(response.json()['usage']['inputTokens'], 100)
+        args = self.client_mock.converse.call_args.kwargs
+        evidence = json.loads(args['system'][1]['text'].split('\n', 1)[1])
+        shipment_list = self.client.get('/api/shipments').json()
+        self.assertEqual(evidence['shipmentCount'], len(shipment_list))
+        self.assertEqual({item['id'] for item in evidence['shipments']}, {item['id'] for item in shipment_list})
+        self.assertEqual(sum(evidence['countsByMode'].values()), len(shipment_list))
+        self.assertEqual(sum(evidence['countsByArrivalStatus'].values()), len(shipment_list))
+        self.assertEqual(args['messages'], [{'role': 'user', 'content': [{'text': 'How many shipments are active?'}]}])
+
+    def test_general_assistant_accepts_unscoped_bounded_history(self):
+        history = [{'role': 'user', 'content': 'Earlier question'}, {'role': 'assistant', 'content': 'Earlier answer'}]
+        response = self.client.post('/api/assistant', json={'message': 'Show delayed shipments.', 'history': history})
+        self.assertEqual(response.status_code, 200)
+        messages = self.client_mock.converse.call_args.kwargs['messages']
+        self.assertEqual([message['role'] for message in messages], ['user', 'assistant', 'user'])
+        self.assertEqual(self.client.post('/api/assistant', json={'message': 'Question', 'history': history * 4}).status_code, 422)
+
     def test_unconfigured(self):
         with patch('backend.app.assistant.settings', return_value=('', '', '')):
             self.assertEqual(self.post('0002000001').status_code, 503)
