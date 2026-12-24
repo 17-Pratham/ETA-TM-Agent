@@ -1,0 +1,4106 @@
+{
+  "0001001523": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-11-21T01:16",
+        "estimated": "2026-11-21T01:16",
+        "actual": "2026-11-21T17:29",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-21T18:16",
+        "zone": "destination local",
+        "order": 2
+      },
+      {
+        "name": "Arrived at destination port / airport",
+        "location": "USOAK Oakland port",
+        "planned": "2026-12-02T01:45",
+        "estimated": "2026-12-02T17:58",
+        "actual": "2026-12-08T03:43",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-08T04:24",
+        "zone": "destination local",
+        "order": 3
+      },
+      {
+        "name": "Customs cleared",
+        "location": "USOAK Oakland port",
+        "planned": "2026-12-03T14:13",
+        "estimated": "2026-12-09T16:12",
+        "actual": "2026-12-10T03:01",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-10T03:13",
+        "zone": "destination local",
+        "order": 4
+      },
+      {
+        "name": "Departed destination port / airport (on-carriage)",
+        "location": "USOAK Oakland port",
+        "planned": "2026-12-04T17:35",
+        "estimated": "2026-12-11T06:23",
+        "actual": "2026-12-11T14:29",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-11T15:19",
+        "zone": "destination local",
+        "order": 5
+      }
+    ],
+    "evidence": [
+      {
+        "description": "En Route to Delivery Location",
+        "location": "USOAK Oakland port",
+        "source": "BMLU",
+        "occurred": "2026-12-14T02:53",
+        "received": "2026-12-14T03:07",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "USOAK Oakland port",
+        "source": "BMLU",
+        "occurred": "2026-12-11T08:21",
+        "received": "2026-12-11T09:09",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-08T03:12",
+        "received": "2026-12-08T04:22",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-05T23:12",
+        "received": "2026-12-05T23:35",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-04T01:15",
+        "received": "2026-12-04T02:06",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USOAK Oakland port"
+    ]
+  },
+  "0001001530": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Lumora Components Co. (Shanghai), Shanghai, CN",
+        "planned": "2026-11-20T16:24",
+        "estimated": "2026-11-20T16:24",
+        "actual": "2026-11-20T16:24",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-20T17:53",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-11-22T23:07",
+        "estimated": "2026-11-22T23:07",
+        "actual": "2026-11-23T15:30",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-23T16:13",
+        "zone": "destination local",
+        "order": 2
+      },
+      {
+        "name": "Arrived at destination port / airport",
+        "location": "USOAK Oakland port",
+        "planned": "2026-12-03T23:36",
+        "estimated": "2026-12-04T15:58",
+        "actual": "2026-12-09T23:50",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-10T00:43",
+        "zone": "destination local",
+        "order": 3
+      },
+      {
+        "name": "Customs cleared",
+        "location": "USOAK Oakland port",
+        "planned": "2026-12-05T12:04",
+        "estimated": "2026-12-11T12:19",
+        "actual": "2026-12-11T23:14",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-12T00:40",
+        "zone": "destination local",
+        "order": 4
+      },
+      {
+        "name": "Departed destination port / airport (on-carriage)",
+        "location": "USOAK Oakland port",
+        "planned": "2026-12-06T15:26",
+        "estimated": "2026-12-13T02:36",
+        "actual": "2026-12-13T10:47",
+        "status": "REPORTED",
+        "source": "FORWARDER_PORTAL",
+        "updated": "2026-12-13T11:28",
+        "zone": "destination local",
+        "order": 5
+      }
+    ],
+    "evidence": [
+      {
+        "description": "En Route to Delivery Location",
+        "location": "USOAK Oakland port",
+        "source": "BMLU",
+        "occurred": "2026-12-11T10:15",
+        "received": "2026-12-11T11:00",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-08T06:13",
+        "received": "2026-12-08T06:23",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-04T23:43",
+        "received": "2026-12-05T02:06",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-02T12:42",
+        "received": "2026-12-02T13:12",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-11-29T23:23",
+        "received": "2026-11-30T01:28",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USOAK Oakland port"
+    ]
+  },
+  "0001001542": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Saigon Riverbend Textiles JSC, Ho Chi Minh City, VN",
+        "planned": "2026-11-22T09:34",
+        "estimated": "2026-11-22T09:34",
+        "actual": "2026-11-22T09:34",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-22T14:34",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Arrived at destination port / airport",
+        "location": "USLGB Long Beach port",
+        "planned": "2026-12-10T14:21",
+        "estimated": "2026-12-10T14:21",
+        "actual": "2026-12-12T16:45",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-12T17:04",
+        "zone": "destination local",
+        "order": 3
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "USLGB Long Beach port",
+        "source": "BMLU",
+        "occurred": "2026-12-13T12:31",
+        "received": "2026-12-13T12:57",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "BMLU",
+        "occurred": "2026-12-11T12:03",
+        "received": "2026-12-11T12:27",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "BMLU",
+        "occurred": "2026-12-09T05:11",
+        "received": "2026-12-09T06:42",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "BMLU",
+        "occurred": "2026-12-06T12:55",
+        "received": "2026-12-06T14:09",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "BMLU",
+        "occurred": "2026-12-03T22:56",
+        "received": "2026-12-03T23:12",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "VNSGN Ho Chi Minh port",
+      "USLGB Long Beach port"
+    ]
+  },
+  "0001001543": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Ningbo Arcwell Hardware Co., Ningbo, CN",
+        "planned": "2026-11-22T18:21",
+        "estimated": "2026-11-22T18:21",
+        "actual": "2026-11-22T18:21",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-22T20:10",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNNGB Ningbo port",
+        "planned": "2026-11-26T08:44",
+        "estimated": "2026-11-26T08:44",
+        "actual": "2026-11-27T17:14",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-27T20:44",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNNGB Ningbo port",
+        "source": "BMLU",
+        "occurred": "2026-12-13T21:06",
+        "received": "2026-12-13T22:01",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNNGB Ningbo port",
+        "source": "BMLU",
+        "occurred": "2026-12-11T13:42",
+        "received": "2026-12-11T13:55",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNNGB Ningbo port",
+        "source": "BMLU",
+        "occurred": "2026-12-07T06:35",
+        "received": "2026-12-07T06:59",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNNGB Ningbo port",
+        "source": "BMLU",
+        "occurred": "2026-12-04T22:53",
+        "received": "2026-12-04T23:42",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNNGB Ningbo port",
+        "source": "BMLU",
+        "occurred": "2026-12-01T21:47",
+        "received": "2026-12-01T22:05",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNNGB Ningbo port",
+      "USSAV Savannah port"
+    ]
+  },
+  "0001001599": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Sierra Norte Metales S.A. de C.V., Monterrey, MX",
+        "planned": "2026-12-09T15:30",
+        "estimated": "2026-12-09T15:30",
+        "actual": "2026-12-09T15:30",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-12-09T16:18",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "Sierra Norte Metales S.A. de C.V., Monterrey, MX",
+        "planned": "2026-12-09T18:22",
+        "estimated": "2026-12-09T18:22",
+        "actual": "2026-12-09T19:56",
+        "status": "REPORTED",
+        "source": "FORWARDER_PORTAL",
+        "updated": "2026-12-09T20:10",
+        "zone": "destination local",
+        "order": 2
+      },
+      {
+        "name": "Arrived at border crossing",
+        "location": "Laredo, TX border crossing",
+        "planned": "2026-12-10T13:05",
+        "estimated": "2026-12-10T14:39",
+        "actual": "2026-12-11T00:47",
+        "status": "REPORTED",
+        "source": "FORWARDER_PORTAL",
+        "updated": "2026-12-11T07:31",
+        "zone": "destination local",
+        "order": 3
+      },
+      {
+        "name": "Out for delivery to DC",
+        "location": "Atlanta, GA",
+        "planned": "2026-12-12T06:51",
+        "estimated": "2026-12-12T18:32",
+        "actual": "2026-12-13T17:08",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-13T17:29",
+        "zone": "destination local",
+        "order": 5
+      }
+    ],
+    "evidence": [
+      {
+        "description": "En Route to Delivery Location",
+        "location": "Atlanta, GA",
+        "source": "KSTR",
+        "occurred": "2026-12-13T22:47",
+        "received": "2026-12-13T23:12",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "Laredo, TX border crossing",
+        "source": "KSTR",
+        "occurred": "2026-12-13T13:16",
+        "received": "2026-12-13T13:42",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "Laredo, TX border crossing",
+        "source": "KSTR",
+        "occurred": "2026-12-13T06:35",
+        "received": "2026-12-13T06:56",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "Laredo, TX border crossing",
+        "source": "KSTR",
+        "occurred": "2026-12-13T01:23",
+        "received": "2026-12-13T02:52",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "Laredo, TX border crossing",
+        "source": "KSTR",
+        "occurred": "2026-12-12T15:14",
+        "received": "2026-12-12T15:39",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "Laredo, TX border crossing"
+    ]
+  },
+  "0001001534": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Lumora Components Co. (Shanghai), Shanghai, CN",
+        "planned": "2026-11-21T07:32",
+        "estimated": "2026-11-21T07:32",
+        "actual": "2026-11-21T07:32",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-21T16:34",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-11-23T14:15",
+        "estimated": "2026-11-23T14:15",
+        "actual": "2026-11-24T08:09",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-24T11:02",
+        "zone": "destination local",
+        "order": 2
+      },
+      {
+        "name": "Arrived at destination port / airport",
+        "location": "USOAK Oakland port",
+        "planned": "2026-12-04T14:44",
+        "estimated": "2026-12-05T08:38",
+        "actual": "2026-12-13T16:52",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-13T21:11",
+        "zone": "destination local",
+        "order": 3
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-11T15:41",
+        "received": "2026-12-11T17:06",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-05T04:45",
+        "received": "2026-12-05T05:40",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-01T23:36",
+        "received": "2026-12-02T00:32",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-11-29T07:52",
+        "received": "2026-11-29T09:23",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-11-26T02:10",
+        "received": "2026-11-26T02:50",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USOAK Oakland port"
+    ]
+  },
+  "0001001595": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Lumora Components Co. (Shanghai), Shanghai, CN",
+        "planned": "2026-12-08T14:25",
+        "estimated": "2026-12-08T14:25",
+        "actual": "2026-12-08T14:25",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-12-08T16:46",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-12-10T21:08",
+        "estimated": "2026-12-10T21:08",
+        "actual": "2026-12-11T15:44",
+        "status": "REPORTED",
+        "source": "FORWARDER_PORTAL",
+        "updated": "2026-12-11T20:45",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-13T06:38",
+        "received": "2026-12-13T07:10",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "Lumora Components Co. (Shanghai), Shanghai, CN",
+        "source": "TWOF",
+        "occurred": "2026-12-10T04:39",
+        "received": "2026-12-10T05:14",
+        "zone": "destination local"
+      },
+      {
+        "description": "Carrier Departed Pickup Location with Shipment",
+        "location": "Lumora Components Co. (Shanghai), Shanghai, CN",
+        "source": "TWOF",
+        "occurred": "2026-12-08T14:38",
+        "received": "2026-12-08T15:36",
+        "zone": "destination local"
+      },
+      {
+        "description": "Arrived at Pickup Location",
+        "location": "Lumora Components Co. (Shanghai), Shanghai, CN",
+        "source": "TWOF",
+        "occurred": "2026-12-08T12:04",
+        "received": "2026-12-08T14:17",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USOAK Oakland port"
+    ]
+  },
+  "0001001550": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-11-26T15:48",
+        "estimated": "2026-11-26T15:48",
+        "actual": "2026-11-27T03:02",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-27T07:25",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-12T15:11",
+        "received": "2026-12-12T15:38",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-09T13:43",
+        "received": "2026-12-09T14:08",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-07T07:47",
+        "received": "2026-12-07T08:00",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-04T08:53",
+        "received": "2026-12-04T09:06",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-01T00:22",
+        "received": "2026-12-01T01:28",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USOAK Oakland port"
+    ]
+  },
+  "0001001575": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Vanderholt Machinery B.V., Rotterdam, NL",
+        "planned": "2026-11-30T09:17",
+        "estimated": "2026-11-30T09:17",
+        "actual": "2026-11-30T09:17",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-30T09:47",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "NLRTM Rotterdam port",
+        "planned": "2026-12-02T18:52",
+        "estimated": "2026-12-02T18:52",
+        "actual": "2026-12-02T23:52",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-03T00:35",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Shipment Delayed",
+        "location": "NLRTM Rotterdam port",
+        "source": "BMLU",
+        "occurred": "2026-12-13T23:04",
+        "received": "2026-12-13T23:50",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "NLRTM Rotterdam port",
+        "source": "BMLU",
+        "occurred": "2026-12-10T16:03",
+        "received": "2026-12-10T17:39",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "NLRTM Rotterdam port",
+        "source": "BMLU",
+        "occurred": "2026-12-07T19:48",
+        "received": "2026-12-07T21:27",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "NLRTM Rotterdam port",
+        "source": "BMLU",
+        "occurred": "2026-12-06T03:04",
+        "received": "2026-12-06T03:18",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "NLRTM Rotterdam port",
+        "source": "BMLU",
+        "occurred": "2026-12-04T00:30",
+        "received": "2026-12-04T00:40",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "NLRTM Rotterdam port",
+      "USNYC New York/New Jersey port"
+    ]
+  },
+  "0002000006": {
+    "legs": [
+      {
+        "sequence": 1,
+        "type": "LINEHAUL",
+        "from": "Shanghai Port",
+        "to": "Oakland Port",
+        "mode": "OCEAN",
+        "status": "IN_TRANSIT",
+        "planned": "2026-12-13T00:00:00Z",
+        "estimated": "2026-12-19T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      },
+      {
+        "sequence": 2,
+        "type": "CUSTOMS_HANDLING",
+        "from": "Oakland Port",
+        "to": "Oakland Port",
+        "mode": "HANDLING",
+        "status": "PENDING",
+        "planned": "2026-12-14T00:00:00Z",
+        "estimated": "2026-12-20T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      },
+      {
+        "sequence": 3,
+        "type": "INLAND",
+        "from": "Oakland Port",
+        "to": "Reno DC",
+        "mode": "ROAD",
+        "status": "PENDING",
+        "planned": "2026-12-15T00:00:00Z",
+        "estimated": "2026-12-21T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      }
+    ],
+    "milestones": [
+      {
+        "name": "Customs Cleared",
+        "location": "Oakland Port",
+        "planned": "2026-12-14T00:00:00Z",
+        "estimated": "2026-12-20T00:00:00Z",
+        "actual": "",
+        "status": "PENDING",
+        "source": "SYNTHETIC_FORECAST",
+        "updated": "2026-12-14T05:00:00Z",
+        "zone": "UTC",
+        "order": 0
+      }
+    ],
+    "evidence": [],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USOAK Oakland port"
+    ]
+  },
+  "0001001482": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Ningbo Arcwell Hardware Co., Ningbo, CN",
+        "planned": "2026-11-07T10:23",
+        "estimated": "2026-11-07T10:23",
+        "actual": "2026-11-07T10:23",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-07T15:29",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNNGB Ningbo port",
+        "planned": "2026-11-11T00:46",
+        "estimated": "2026-11-11T00:46",
+        "actual": "2026-11-11T16:26",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-11T20:28",
+        "zone": "destination local",
+        "order": 2
+      },
+      {
+        "name": "Arrived at destination port / airport",
+        "location": "USSAV Savannah port",
+        "planned": "2026-11-28T10:23",
+        "estimated": "2026-11-29T02:02",
+        "actual": "2026-12-04T16:07",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-04T17:18",
+        "zone": "destination local",
+        "order": 3
+      },
+      {
+        "name": "Customs cleared",
+        "location": "USSAV Savannah port",
+        "planned": "2026-11-30T19:59",
+        "estimated": "2026-12-07T01:43",
+        "actual": "2026-12-07T12:09",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-07T12:34",
+        "zone": "destination local",
+        "order": 4
+      },
+      {
+        "name": "Departed destination port / airport (on-carriage)",
+        "location": "USSAV Savannah port",
+        "planned": "2026-12-02T15:11",
+        "estimated": "2026-12-09T07:21",
+        "actual": "2026-12-09T15:11",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-09T16:16",
+        "zone": "destination local",
+        "order": 5
+      },
+      {
+        "name": "Out for delivery to DC",
+        "location": "Atlanta, GA",
+        "planned": "2026-12-05T22:23",
+        "estimated": "2026-12-12T22:23",
+        "actual": "2026-12-13T12:44",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-13T13:46",
+        "zone": "destination local",
+        "order": 6
+      }
+    ],
+    "evidence": [
+      {
+        "description": "En Route to Delivery Location",
+        "location": "USSAV Savannah port",
+        "source": "BMLU",
+        "occurred": "2026-12-13T01:01",
+        "received": "2026-12-13T03:17",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "USSAV Savannah port",
+        "source": "BMLU",
+        "occurred": "2026-12-10T13:13",
+        "received": "2026-12-10T13:18",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "USSAV Savannah port",
+        "source": "BMLU",
+        "occurred": "2026-12-07T11:03",
+        "received": "2026-12-07T15:56",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNNGB Ningbo port",
+        "source": "BMLU",
+        "occurred": "2026-12-04T06:25",
+        "received": "2026-12-04T06:47",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNNGB Ningbo port",
+        "source": "BMLU",
+        "occurred": "2026-12-02T00:49",
+        "received": "2026-12-02T01:24",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNNGB Ningbo port",
+      "USSAV Savannah port"
+    ]
+  },
+  "0001001533": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Saigon Riverbend Textiles JSC, Ho Chi Minh City, VN",
+        "planned": "2026-11-20T13:24",
+        "estimated": "2026-11-20T13:24",
+        "actual": "2026-11-20T13:24",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-20T17:54",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "VNSGN Ho Chi Minh port",
+        "planned": "2026-11-23T16:16",
+        "estimated": "2026-11-23T16:16",
+        "actual": "2026-11-23T17:27",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-23T18:24",
+        "zone": "destination local",
+        "order": 2
+      },
+      {
+        "name": "Arrived at destination port / airport",
+        "location": "USLGB Long Beach port",
+        "planned": "2026-12-08T18:11",
+        "estimated": "2026-12-08T19:23",
+        "actual": "2026-12-13T16:35",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-13T18:05",
+        "zone": "destination local",
+        "order": 3
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Shipment Delayed",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "TWOF",
+        "occurred": "2026-12-12T03:43",
+        "received": "2026-12-12T04:03",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "TWOF",
+        "occurred": "2026-12-09T20:58",
+        "received": "2026-12-10T00:27",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "TWOF",
+        "occurred": "2026-12-09T20:58",
+        "received": "2026-12-09T22:42",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "TWOF",
+        "occurred": "2026-12-07T12:21",
+        "received": "2026-12-07T12:56",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "TWOF",
+        "occurred": "2026-12-05T12:41",
+        "received": "2026-12-05T15:26",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "VNSGN Ho Chi Minh port",
+      "USLGB Long Beach port"
+    ]
+  },
+  "0001001522": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Ningbo Arcwell Hardware Co., Ningbo, CN",
+        "planned": "2026-11-18T13:54",
+        "estimated": "2026-11-18T13:54",
+        "actual": "2026-11-18T13:54",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-18T16:32",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNNGB Ningbo port",
+        "planned": "2026-11-22T04:17",
+        "estimated": "2026-11-22T04:17",
+        "actual": "2026-11-23T01:32",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-23T04:07",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Shipment Delayed",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-14T01:10",
+        "received": "2026-12-14T02:42",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-10T20:50",
+        "received": "2026-12-10T21:04",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-07T14:57",
+        "received": "2026-12-07T15:27",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-05T10:16",
+        "received": "2026-12-05T12:02",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-02T02:46",
+        "received": "2026-12-02T03:51",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNNGB Ningbo port",
+      "USSAV Savannah port"
+    ]
+  },
+  "0001001578": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Vanderholt Machinery B.V., Rotterdam, NL",
+        "planned": "2026-12-01T14:32",
+        "estimated": "2026-12-01T14:32",
+        "actual": "2026-12-01T14:32",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-12-01T23:14",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "NLRTM Rotterdam port",
+        "planned": "2026-12-04T00:07",
+        "estimated": "2026-12-04T00:07",
+        "actual": "2026-12-04T13:10",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-04T14:01",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-13T08:24",
+        "received": "2026-12-13T08:43",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-11T19:57",
+        "received": "2026-12-11T20:56",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-10T04:03",
+        "received": "2026-12-10T04:56",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-07T18:25",
+        "received": "2026-12-07T18:36",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-04T22:25",
+        "received": "2026-12-04T22:38",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "NLRTM Rotterdam port",
+      "USNYC New York/New Jersey port"
+    ]
+  },
+  "0002000007": {
+    "legs": [
+      {
+        "sequence": 1,
+        "type": "LINEHAUL",
+        "from": "Monterrey",
+        "to": "Laredo",
+        "mode": "ROAD",
+        "status": "IN_TRANSIT",
+        "planned": "2026-12-15T00:00:00Z",
+        "estimated": "2026-12-16T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-11T04:00:00Z"
+      },
+      {
+        "sequence": 2,
+        "type": "CUSTOMS_HANDLING",
+        "from": "Laredo",
+        "to": "Laredo",
+        "mode": "HANDLING",
+        "status": "PENDING",
+        "planned": "2026-12-16T00:00:00Z",
+        "estimated": "2026-12-17T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-11T04:00:00Z"
+      },
+      {
+        "sequence": 3,
+        "type": "INLAND",
+        "from": "Laredo",
+        "to": "Atlanta DC",
+        "mode": "ROAD",
+        "status": "PENDING",
+        "planned": "2026-12-16T00:00:00Z",
+        "estimated": "2026-12-19T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-11T04:00:00Z"
+      }
+    ],
+    "milestones": [
+      {
+        "name": "Customs Cleared",
+        "location": "Laredo",
+        "planned": "2026-12-16T00:00:00Z",
+        "estimated": "2026-12-17T00:00:00Z",
+        "actual": "",
+        "status": "PENDING",
+        "source": "SYNTHETIC_FORECAST",
+        "updated": "2026-12-14T05:00:00Z",
+        "zone": "UTC",
+        "order": 0
+      }
+    ],
+    "evidence": [],
+    "ports": [
+      "USLRD Laredo"
+    ]
+  },
+  "0001001498": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "planned": "2026-11-11T08:13",
+        "estimated": "2026-11-11T08:13",
+        "actual": "2026-11-11T08:13",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-11T08:52",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-11-14T22:36",
+        "estimated": "2026-11-14T22:36",
+        "actual": "2026-11-15T02:05",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-15T05:39",
+        "zone": "destination local",
+        "order": 2
+      },
+      {
+        "name": "Arrived at destination port / airport",
+        "location": "USLAX Los Angeles port",
+        "planned": "2026-12-02T08:13",
+        "estimated": "2026-12-02T11:41",
+        "actual": "2026-12-05T22:55",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-05T23:39",
+        "zone": "destination local",
+        "order": 3
+      },
+      {
+        "name": "Customs cleared",
+        "location": "USLAX Los Angeles port",
+        "planned": "2026-12-04T17:49",
+        "estimated": "2026-12-08T08:31",
+        "actual": "2026-12-08T10:50",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-08T17:39",
+        "zone": "destination local",
+        "order": 4
+      },
+      {
+        "name": "Departed destination port / airport (on-carriage)",
+        "location": "USLAX Los Angeles port",
+        "planned": "2026-12-06T13:01",
+        "estimated": "2026-12-10T06:02",
+        "actual": "2026-12-10T07:46",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-10T07:57",
+        "zone": "destination local",
+        "order": 5
+      },
+      {
+        "name": "Out for delivery to DC",
+        "location": "Columbus, OH",
+        "planned": "2026-12-09T20:13",
+        "estimated": "2026-12-13T14:58",
+        "actual": "2026-12-13T18:10",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-13T18:25",
+        "zone": "destination local",
+        "order": 6
+      }
+    ],
+    "evidence": [
+      {
+        "description": "En Route to Delivery Location",
+        "location": "Columbus, OH",
+        "source": "BMLU",
+        "occurred": "2026-12-14T01:18",
+        "received": "2026-12-14T02:03",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "USLAX Los Angeles port",
+        "source": "BMLU",
+        "occurred": "2026-12-12T03:05",
+        "received": "2026-12-12T03:16",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "USLAX Los Angeles port",
+        "source": "BMLU",
+        "occurred": "2026-12-10T07:09",
+        "received": "2026-12-10T08:01",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "USLAX Los Angeles port",
+        "source": "BMLU",
+        "occurred": "2026-12-06T22:53",
+        "received": "2026-12-07T00:35",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-05T04:16",
+        "received": "2026-12-05T11:50",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USLAX Los Angeles port"
+    ]
+  },
+  "0001001564": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Ningbo Arcwell Hardware Co., Ningbo, CN",
+        "planned": "2026-11-27T11:02",
+        "estimated": "2026-11-27T11:02",
+        "actual": "2026-11-27T11:02",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-27T13:17",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNNGB Ningbo port",
+        "planned": "2026-12-01T01:25",
+        "estimated": "2026-12-01T01:25",
+        "actual": "2026-12-01T21:47",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-01T22:20",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Shipment Delayed",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-12T09:31",
+        "received": "2026-12-12T11:34",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-09T08:49",
+        "received": "2026-12-09T10:19",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-06T09:10",
+        "received": "2026-12-06T14:43",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-03T07:02",
+        "received": "2026-12-03T08:11",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "Ningbo Arcwell Hardware Co., Ningbo, CN",
+        "source": "TWOF",
+        "occurred": "2026-11-30T00:27",
+        "received": "2026-11-30T01:40",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNNGB Ningbo port",
+      "USSAV Savannah port"
+    ]
+  },
+  "0001001580": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-12-04T19:49",
+        "estimated": "2026-12-04T19:49",
+        "actual": "2026-12-05T13:38",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-05T14:23",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-13T15:51",
+        "received": "2026-12-13T18:24",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-10T06:15",
+        "received": "2026-12-10T07:32",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-08T01:50",
+        "received": "2026-12-08T02:25",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-05T18:42",
+        "received": "2026-12-05T19:02",
+        "zone": "destination local"
+      },
+      {
+        "description": "Arrived at Pickup Location",
+        "location": "Lumora Components Co. (Shanghai), Shanghai, CN",
+        "source": "TWOF",
+        "occurred": "2026-12-02T11:44",
+        "received": "2026-12-02T15:50",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USOAK Oakland port"
+    ]
+  },
+  "0001001531": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Ningbo Arcwell Hardware Co., Ningbo, CN",
+        "planned": "2026-11-20T07:35",
+        "estimated": "2026-11-20T07:35",
+        "actual": "2026-11-20T07:35",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-20T10:05",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNNGB Ningbo port",
+        "planned": "2026-11-23T21:58",
+        "estimated": "2026-11-23T21:58",
+        "actual": "2026-11-24T19:53",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-24T20:34",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNNGB Ningbo port",
+        "source": "BMLU",
+        "occurred": "2026-12-12T13:01",
+        "received": "2026-12-12T13:11",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNNGB Ningbo port",
+        "source": "BMLU",
+        "occurred": "2026-12-10T08:20",
+        "received": "2026-12-10T08:49",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNNGB Ningbo port",
+        "source": "BMLU",
+        "occurred": "2026-12-08T01:22",
+        "received": "2026-12-08T02:18",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNNGB Ningbo port",
+        "source": "BMLU",
+        "occurred": "2026-12-04T13:30",
+        "received": "2026-12-04T13:59",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNNGB Ningbo port",
+        "source": "BMLU",
+        "occurred": "2026-12-01T15:58",
+        "received": "2026-12-01T16:29",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNNGB Ningbo port",
+      "USSAV Savannah port"
+    ]
+  },
+  "0001001532": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Lumora Components Co. (Shanghai), Shanghai, CN",
+        "planned": "2026-11-20T15:24",
+        "estimated": "2026-11-20T15:24",
+        "actual": "2026-11-20T15:24",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-20T16:21",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-11-22T22:07",
+        "estimated": "2026-11-22T22:07",
+        "actual": "2026-11-23T05:57",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-23T06:08",
+        "zone": "destination local",
+        "order": 2
+      },
+      {
+        "name": "Arrived at destination port / airport",
+        "location": "USOAK Oakland port",
+        "planned": "2026-12-03T22:36",
+        "estimated": "2026-12-04T06:25",
+        "actual": "2026-12-09T22:08",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-09T22:32",
+        "zone": "destination local",
+        "order": 3
+      },
+      {
+        "name": "Customs cleared",
+        "location": "USOAK Oakland port",
+        "planned": "2026-12-05T11:04",
+        "estimated": "2026-12-11T10:36",
+        "actual": "2026-12-11T15:50",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-11T16:41",
+        "zone": "destination local",
+        "order": 4
+      },
+      {
+        "name": "Departed destination port / airport (on-carriage)",
+        "location": "USOAK Oakland port",
+        "planned": "2026-12-06T14:26",
+        "estimated": "2026-12-12T19:11",
+        "actual": "2026-12-12T23:06",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-13T00:25",
+        "zone": "destination local",
+        "order": 5
+      }
+    ],
+    "evidence": [
+      {
+        "description": "En Route to Delivery Location",
+        "location": "USOAK Oakland port",
+        "source": "BMLU",
+        "occurred": "2026-12-13T19:42",
+        "received": "2026-12-13T20:01",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "USOAK Oakland port",
+        "source": "BMLU",
+        "occurred": "2026-12-10T13:37",
+        "received": "2026-12-10T14:26",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-08T03:29",
+        "received": "2026-12-08T03:45",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-04T16:17",
+        "received": "2026-12-04T16:38",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-01T04:33",
+        "received": "2026-12-01T04:40",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USOAK Oakland port"
+    ]
+  },
+  "0001001525": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "planned": "2026-11-18T13:54",
+        "estimated": "2026-11-18T13:54",
+        "actual": "2026-11-18T13:54",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-18T16:28",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-11-22T04:17",
+        "estimated": "2026-11-22T04:17",
+        "actual": "2026-11-22T01:24",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-22T01:40",
+        "zone": "destination local",
+        "order": 2
+      },
+      {
+        "name": "Arrived at destination port / airport",
+        "location": "USLAX Los Angeles port",
+        "planned": "2026-12-09T13:54",
+        "estimated": "2026-12-09T11:00",
+        "actual": "2026-12-12T14:07",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-12T14:19",
+        "zone": "destination local",
+        "order": 3
+      }
+    ],
+    "evidence": [
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-12T13:02",
+        "received": "2026-12-12T14:38",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-10T01:11",
+        "received": "2026-12-10T02:50",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-06T19:00",
+        "received": "2026-12-07T01:37",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-04T07:07",
+        "received": "2026-12-04T07:35",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-01T18:40",
+        "received": "2026-12-01T18:56",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USLAX Los Angeles port"
+    ]
+  },
+  "0001001569": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Vanderholt Machinery B.V., Rotterdam, NL",
+        "planned": "2026-11-28T11:11",
+        "estimated": "2026-11-28T11:11",
+        "actual": "2026-11-28T11:11",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-28T11:45",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "NLRTM Rotterdam port",
+        "planned": "2026-11-30T20:46",
+        "estimated": "2026-11-30T20:46",
+        "actual": "2026-12-01T00:56",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-01T06:08",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "En Route to Delivery Location",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-14T02:37",
+        "received": "2026-12-14T02:51",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-12T10:49",
+        "received": "2026-12-12T11:16",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-10T04:13",
+        "received": "2026-12-10T04:51",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-07T06:18",
+        "received": "2026-12-07T06:33",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-03T18:59",
+        "received": "2026-12-03T20:21",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "NLRTM Rotterdam port",
+      "USNYC New York/New Jersey port"
+    ]
+  },
+  "0001001555": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Saigon Riverbend Textiles JSC, Ho Chi Minh City, VN",
+        "planned": "2026-11-25T13:34",
+        "estimated": "2026-11-25T13:34",
+        "actual": "2026-11-25T13:34",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-25T14:24",
+        "zone": "destination local",
+        "order": 1
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Shipment Delayed",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "BMLU",
+        "occurred": "2026-12-11T07:52",
+        "received": "2026-12-11T08:03",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "BMLU",
+        "occurred": "2026-12-09T17:22",
+        "received": "2026-12-09T17:30",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "BMLU",
+        "occurred": "2026-12-07T01:21",
+        "received": "2026-12-07T02:09",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "BMLU",
+        "occurred": "2026-12-04T03:19",
+        "received": "2026-12-04T03:21",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "BMLU",
+        "occurred": "2026-11-30T16:59",
+        "received": "2026-11-30T18:04",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "VNSGN Ho Chi Minh port",
+      "USLGB Long Beach port"
+    ]
+  },
+  "0001001565": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "planned": "2026-11-27T07:18",
+        "estimated": "2026-11-27T07:18",
+        "actual": "2026-11-27T07:18",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-27T09:51",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-11-30T21:41",
+        "estimated": "2026-11-30T21:41",
+        "actual": "2026-12-01T03:00",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-01T04:13",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-13T18:28",
+        "received": "2026-12-13T19:07",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-11T11:09",
+        "received": "2026-12-11T11:55",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-08T13:01",
+        "received": "2026-12-08T14:06",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-05T18:52",
+        "received": "2026-12-05T21:41",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-03T17:23",
+        "received": "2026-12-03T17:58",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USLAX Los Angeles port"
+    ]
+  },
+  "0001001585": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "planned": "2026-12-04T16:02",
+        "estimated": "2026-12-04T16:02",
+        "actual": "2026-12-04T16:02",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-12-04T16:23",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-12-08T06:25",
+        "estimated": "2026-12-08T06:25",
+        "actual": "2026-12-08T08:50",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-08T11:55",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-11T11:36",
+        "received": "2026-12-11T12:46",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-09T16:35",
+        "received": "2026-12-09T16:47",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "source": "BMLU",
+        "occurred": "2026-12-08T02:46",
+        "received": "2026-12-08T03:24",
+        "zone": "destination local"
+      },
+      {
+        "description": "Carrier Departed Pickup Location with Shipment",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "source": "BMLU",
+        "occurred": "2026-12-04T16:40",
+        "received": "2026-12-04T16:55",
+        "zone": "destination local"
+      },
+      {
+        "description": "Arrived at Pickup Location",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "source": "BMLU",
+        "occurred": "2026-12-04T14:31",
+        "received": "2026-12-04T15:02",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USLAX Los Angeles port"
+    ]
+  },
+  "0001001551": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Lumora Components Co. (Shanghai), Shanghai, CN",
+        "planned": "2026-11-25T06:53",
+        "estimated": "2026-11-25T06:53",
+        "actual": "2026-11-25T06:53",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-25T08:25",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-11-27T13:36",
+        "estimated": "2026-11-27T13:36",
+        "actual": "2026-11-28T11:14",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-28T17:02",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-13T18:36",
+        "received": "2026-12-13T19:34",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-11T17:15",
+        "received": "2026-12-11T18:24",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-09T02:47",
+        "received": "2026-12-09T16:13",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-07T04:00",
+        "received": "2026-12-07T04:13",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-05T03:59",
+        "received": "2026-12-05T07:12",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USOAK Oakland port"
+    ]
+  },
+  "0002000008": {
+    "legs": [
+      {
+        "sequence": 1,
+        "type": "LINEHAUL",
+        "from": "Monterrey",
+        "to": "Laredo",
+        "mode": "ROAD",
+        "status": "IN_TRANSIT",
+        "planned": "2026-12-15T00:00:00Z",
+        "estimated": "2026-12-16T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      },
+      {
+        "sequence": 2,
+        "type": "CUSTOMS_HANDLING",
+        "from": "Laredo",
+        "to": "Laredo",
+        "mode": "HANDLING",
+        "status": "PENDING",
+        "planned": "2026-12-16T00:00:00Z",
+        "estimated": "2026-12-17T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      },
+      {
+        "sequence": 3,
+        "type": "INLAND",
+        "from": "Laredo",
+        "to": "Atlanta DC",
+        "mode": "ROAD",
+        "status": "PENDING",
+        "planned": "2026-12-16T00:00:00Z",
+        "estimated": "2026-12-18T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      }
+    ],
+    "milestones": [
+      {
+        "name": "Customs Cleared",
+        "location": "Laredo",
+        "planned": "2026-12-16T00:00:00Z",
+        "estimated": "2026-12-17T00:00:00Z",
+        "actual": "",
+        "status": "PENDING",
+        "source": "SYNTHETIC_FORECAST",
+        "updated": "2026-12-14T05:00:00Z",
+        "zone": "UTC",
+        "order": 0
+      }
+    ],
+    "evidence": [],
+    "ports": [
+      "USLRD Laredo"
+    ]
+  },
+  "0001001573": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Vanderholt Machinery B.V., Rotterdam, NL",
+        "planned": "2026-11-29T06:27",
+        "estimated": "2026-11-29T06:27",
+        "actual": "2026-11-29T06:27",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-29T06:54",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "NLRTM Rotterdam port",
+        "planned": "2026-12-01T16:02",
+        "estimated": "2026-12-01T16:02",
+        "actual": "2026-12-01T22:32",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-02T00:28",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Shipment Delayed",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-12T16:05",
+        "received": "2026-12-12T16:44",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-11T02:40",
+        "received": "2026-12-11T03:03",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-08T11:20",
+        "received": "2026-12-08T12:05",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-06T05:20",
+        "received": "2026-12-06T05:31",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-03T16:42",
+        "received": "2026-12-03T17:08",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "NLRTM Rotterdam port",
+      "USNYC New York/New Jersey port"
+    ]
+  },
+  "0001001515": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Saigon Riverbend Textiles JSC, Ho Chi Minh City, VN",
+        "planned": "2026-11-14T11:08",
+        "estimated": "2026-11-14T11:08",
+        "actual": "2026-11-14T11:08",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-14T11:17",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "VNSGN Ho Chi Minh port",
+        "planned": "2026-11-17T14:00",
+        "estimated": "2026-11-17T14:00",
+        "actual": "2026-11-17T17:19",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-17T18:06",
+        "zone": "destination local",
+        "order": 2
+      },
+      {
+        "name": "Arrived at destination port / airport",
+        "location": "USLGB Long Beach port",
+        "planned": "2026-12-02T15:55",
+        "estimated": "2026-12-02T19:15",
+        "actual": "2026-12-06T14:57",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-06T15:57",
+        "zone": "destination local",
+        "order": 3
+      },
+      {
+        "name": "Customs cleared",
+        "location": "USLGB Long Beach port",
+        "planned": "2026-12-04T17:51",
+        "estimated": "2026-12-08T16:52",
+        "actual": "2026-12-08T19:05",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-08T23:56",
+        "zone": "destination local",
+        "order": 4
+      },
+      {
+        "name": "Departed destination port / airport (on-carriage)",
+        "location": "USLGB Long Beach port",
+        "planned": "2026-12-06T07:17",
+        "estimated": "2026-12-10T08:31",
+        "actual": "2026-12-10T10:11",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-10T10:36",
+        "zone": "destination local",
+        "order": 5
+      },
+      {
+        "name": "Out for delivery to DC",
+        "location": "Reno, NV",
+        "planned": "2026-12-09T03:56",
+        "estimated": "2026-12-13T06:49",
+        "actual": "2026-12-13T09:52",
+        "status": "REPORTED",
+        "source": "FORWARDER_PORTAL",
+        "updated": "2026-12-13T10:27",
+        "zone": "destination local",
+        "order": 6
+      }
+    ],
+    "evidence": [
+      {
+        "description": "En Route to Delivery Location",
+        "location": "USLGB Long Beach port",
+        "source": "BMLU",
+        "occurred": "2026-12-11T02:56",
+        "received": "2026-12-11T03:47",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "USLGB Long Beach port",
+        "source": "BMLU",
+        "occurred": "2026-12-07T17:10",
+        "received": "2026-12-07T17:49",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "BMLU",
+        "occurred": "2026-12-05T02:07",
+        "received": "2026-12-05T03:39",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "BMLU",
+        "occurred": "2026-12-02T16:25",
+        "received": "2026-12-02T16:29",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "BMLU",
+        "occurred": "2026-11-30T02:33",
+        "received": "2026-11-30T04:00",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "VNSGN Ho Chi Minh port",
+      "USLGB Long Beach port"
+    ]
+  },
+  "0001001590": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "planned": "2026-12-06T17:09",
+        "estimated": "2026-12-06T17:09",
+        "actual": "2026-12-06T17:09",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-12-06T17:16",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-12-10T07:32",
+        "estimated": "2026-12-10T07:32",
+        "actual": "2026-12-10T17:43",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-10T18:25",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-12T11:54",
+        "received": "2026-12-12T13:03",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "source": "BMLU",
+        "occurred": "2026-12-09T12:14",
+        "received": "2026-12-09T13:05",
+        "zone": "destination local"
+      },
+      {
+        "description": "Carrier Departed Pickup Location with Shipment",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "source": "BMLU",
+        "occurred": "2026-12-06T17:44",
+        "received": "2026-12-06T17:56",
+        "zone": "destination local"
+      },
+      {
+        "description": "Arrived at Pickup Location",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "source": "BMLU",
+        "occurred": "2026-12-06T15:03",
+        "received": "2026-12-06T15:37",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USLAX Los Angeles port"
+    ]
+  },
+  "0001001526": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Lumora Components Co. (Shanghai), Shanghai, CN",
+        "planned": "2026-11-19T11:20",
+        "estimated": "2026-11-19T11:20",
+        "actual": "2026-11-19T11:20",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-19T13:08",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-11-21T18:03",
+        "estimated": "2026-11-21T18:03",
+        "actual": "2026-11-22T11:53",
+        "status": "REPORTED",
+        "source": "FORWARDER_PORTAL",
+        "updated": "2026-11-22T12:19",
+        "zone": "destination local",
+        "order": 2
+      },
+      {
+        "name": "Arrived at destination port / airport",
+        "location": "USOAK Oakland port",
+        "planned": "2026-12-02T18:32",
+        "estimated": "2026-12-03T12:22",
+        "actual": "2026-12-10T07:32",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-10T09:14",
+        "zone": "destination local",
+        "order": 3
+      },
+      {
+        "name": "Departed destination port / airport (on-carriage)",
+        "location": "USOAK Oakland port",
+        "planned": "2026-12-05T10:22",
+        "estimated": "2026-12-12T23:23",
+        "actual": "2026-12-13T20:11",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-13T22:13",
+        "zone": "destination local",
+        "order": 5
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "USOAK Oakland port",
+        "source": "TWOF",
+        "occurred": "2026-12-12T04:12",
+        "received": "2026-12-12T04:24",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-10T02:11",
+        "received": "2026-12-10T02:44",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-08T06:21",
+        "received": "2026-12-08T06:44",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-05T11:00",
+        "received": "2026-12-05T14:07",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-03T09:21",
+        "received": "2026-12-03T09:59",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USOAK Oakland port"
+    ]
+  },
+  "0001001562": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Vanderholt Machinery B.V., Rotterdam, NL",
+        "planned": "2026-11-26T13:29",
+        "estimated": "2026-11-26T13:29",
+        "actual": "2026-11-26T13:29",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-26T13:52",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "NLRTM Rotterdam port",
+        "planned": "2026-11-28T23:04",
+        "estimated": "2026-11-28T23:04",
+        "actual": "2026-11-29T05:06",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-29T09:54",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Shipment Delayed",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-13T04:55",
+        "received": "2026-12-13T05:18",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-11T15:48",
+        "received": "2026-12-11T16:47",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-10T03:17",
+        "received": "2026-12-10T04:06",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-07T07:27",
+        "received": "2026-12-07T09:26",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-04T20:05",
+        "received": "2026-12-04T21:16",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "NLRTM Rotterdam port",
+      "USNYC New York/New Jersey port"
+    ]
+  },
+  "0001001546": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Ningbo Arcwell Hardware Co., Ningbo, CN",
+        "planned": "2026-11-23T14:10",
+        "estimated": "2026-11-23T14:10",
+        "actual": "2026-11-23T14:10",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-23T15:19",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNNGB Ningbo port",
+        "planned": "2026-11-27T04:33",
+        "estimated": "2026-11-27T04:33",
+        "actual": "2026-11-28T06:06",
+        "status": "REPORTED",
+        "source": "FORWARDER_PORTAL",
+        "updated": "2026-11-28T08:13",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-13T01:05",
+        "received": "2026-12-13T02:37",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-09T20:35",
+        "received": "2026-12-09T21:38",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-07T17:53",
+        "received": "2026-12-07T18:12",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-04T19:54",
+        "received": "2026-12-04T20:33",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-01T23:52",
+        "received": "2026-12-02T00:34",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNNGB Ningbo port",
+      "USSAV Savannah port"
+    ]
+  },
+  "0001001576": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Vanderholt Machinery B.V., Rotterdam, NL",
+        "planned": "2026-11-30T06:11",
+        "estimated": "2026-11-30T06:11",
+        "actual": "2026-11-30T06:11",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-30T08:33",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "NLRTM Rotterdam port",
+        "planned": "2026-12-02T15:46",
+        "estimated": "2026-12-02T15:46",
+        "actual": "2026-12-02T17:40",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-02T21:20",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Shipment Delayed",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-12T14:51",
+        "received": "2026-12-12T16:18",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-09T18:16",
+        "received": "2026-12-09T19:13",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-06T12:33",
+        "received": "2026-12-06T12:45",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-03T22:25",
+        "received": "2026-12-04T00:38",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "Vanderholt Machinery B.V., Rotterdam, NL",
+        "source": "TWOF",
+        "occurred": "2026-12-02T09:57",
+        "received": "2026-12-02T10:44",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "NLRTM Rotterdam port",
+      "USNYC New York/New Jersey port"
+    ]
+  },
+  "0002000003": {
+    "legs": [
+      {
+        "sequence": 1,
+        "type": "LINEHAUL",
+        "from": "Shanghai Port",
+        "to": "Oakland Port",
+        "mode": "OCEAN",
+        "status": "IN_TRANSIT",
+        "planned": "2026-12-13T00:00:00Z",
+        "estimated": "2026-12-19T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      },
+      {
+        "sequence": 2,
+        "type": "CUSTOMS_HANDLING",
+        "from": "Oakland Port",
+        "to": "Oakland Port",
+        "mode": "HANDLING",
+        "status": "PENDING",
+        "planned": "2026-12-14T00:00:00Z",
+        "estimated": "2026-12-20T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      },
+      {
+        "sequence": 3,
+        "type": "INLAND",
+        "from": "Oakland Port",
+        "to": "Reno DC",
+        "mode": "ROAD",
+        "status": "PENDING",
+        "planned": "2026-12-15T00:00:00Z",
+        "estimated": "2026-12-21T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      }
+    ],
+    "milestones": [
+      {
+        "name": "Customs Cleared",
+        "location": "Oakland Port",
+        "planned": "2026-12-14T00:00:00Z",
+        "estimated": "2026-12-20T00:00:00Z",
+        "actual": "",
+        "status": "PENDING",
+        "source": "SYNTHETIC_FORECAST",
+        "updated": "2026-12-14T05:00:00Z",
+        "zone": "UTC",
+        "order": 0
+      }
+    ],
+    "evidence": [],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USOAK Oakland port"
+    ]
+  },
+  "0001001566": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Vanderholt Machinery B.V., Rotterdam, NL",
+        "planned": "2026-11-27T08:18",
+        "estimated": "2026-11-27T08:18",
+        "actual": "2026-11-27T08:18",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-27T09:26",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "NLRTM Rotterdam port",
+        "planned": "2026-11-29T17:53",
+        "estimated": "2026-11-29T17:53",
+        "actual": "2026-11-29T19:13",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-29T21:17",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "NLRTM Rotterdam port",
+        "source": "BMLU",
+        "occurred": "2026-12-12T10:00",
+        "received": "2026-12-12T10:16",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "NLRTM Rotterdam port",
+        "source": "BMLU",
+        "occurred": "2026-12-10T01:39",
+        "received": "2026-12-10T03:07",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "NLRTM Rotterdam port",
+        "source": "BMLU",
+        "occurred": "2026-12-07T02:55",
+        "received": "2026-12-07T04:17",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "NLRTM Rotterdam port",
+        "source": "BMLU",
+        "occurred": "2026-12-03T23:25",
+        "received": "2026-12-03T23:28",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "NLRTM Rotterdam port",
+        "source": "BMLU",
+        "occurred": "2026-11-30T15:00",
+        "received": "2026-11-30T16:52",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "NLRTM Rotterdam port",
+      "USNYC New York/New Jersey port"
+    ]
+  },
+  "0001001520": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Saigon Riverbend Textiles JSC, Ho Chi Minh City, VN",
+        "planned": "2026-11-16T08:37",
+        "estimated": "2026-11-16T08:37",
+        "actual": "2026-11-16T08:37",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-17T00:58",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "VNSGN Ho Chi Minh port",
+        "planned": "2026-11-19T11:29",
+        "estimated": "2026-11-19T11:29",
+        "actual": "2026-11-20T00:29",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-20T01:17",
+        "zone": "destination local",
+        "order": 2
+      },
+      {
+        "name": "Arrived at destination port / airport",
+        "location": "USLGB Long Beach port",
+        "planned": "2026-12-04T13:24",
+        "estimated": "2026-12-05T02:24",
+        "actual": "2026-12-10T02:32",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-10T03:42",
+        "zone": "destination local",
+        "order": 3
+      },
+      {
+        "name": "Customs cleared",
+        "location": "USLGB Long Beach port",
+        "planned": "2026-12-06T15:20",
+        "estimated": "2026-12-12T04:27",
+        "actual": "2026-12-12T13:07",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-12T17:59",
+        "zone": "destination local",
+        "order": 4
+      }
+    ],
+    "evidence": [
+      {
+        "description": "En Route to Delivery Location",
+        "location": "USLGB Long Beach port",
+        "source": "TWOF",
+        "occurred": "2026-12-13T13:07",
+        "received": "2026-12-13T14:01",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "USLGB Long Beach port",
+        "source": "TWOF",
+        "occurred": "2026-12-11T23:46",
+        "received": "2026-12-12T00:39",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "TWOF",
+        "occurred": "2026-12-09T04:03",
+        "received": "2026-12-09T04:45",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "TWOF",
+        "occurred": "2026-12-06T20:22",
+        "received": "2026-12-06T20:51",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "VNSGN Ho Chi Minh port",
+        "source": "TWOF",
+        "occurred": "2026-12-05T03:35",
+        "received": "2026-12-05T06:21",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "VNSGN Ho Chi Minh port",
+      "USLGB Long Beach port"
+    ]
+  },
+  "0002000009": {
+    "legs": [
+      {
+        "sequence": 1,
+        "type": "LINEHAUL",
+        "from": "Shanghai Port",
+        "to": "Oakland Port",
+        "mode": "OCEAN",
+        "status": "IN_TRANSIT",
+        "planned": "2027-01-13T00:00:00Z",
+        "estimated": "2027-01-19T00:00:00Z",
+        "actual": "",
+        "updated": "2027-01-14T05:00:00Z"
+      },
+      {
+        "sequence": 2,
+        "type": "CUSTOMS_HANDLING",
+        "from": "Oakland Port",
+        "to": "Oakland Port",
+        "mode": "HANDLING",
+        "status": "PENDING",
+        "planned": "2027-01-14T00:00:00Z",
+        "estimated": "2027-01-20T00:00:00Z",
+        "actual": "",
+        "updated": "2027-01-14T05:00:00Z"
+      },
+      {
+        "sequence": 3,
+        "type": "INLAND",
+        "from": "Oakland Port",
+        "to": "Reno DC",
+        "mode": "ROAD",
+        "status": "PENDING",
+        "planned": "2027-01-15T00:00:00Z",
+        "estimated": "2027-01-21T00:00:00Z",
+        "actual": "",
+        "updated": "2027-01-14T05:00:00Z"
+      }
+    ],
+    "milestones": [
+      {
+        "name": "Customs Cleared",
+        "location": "Oakland Port",
+        "planned": "2027-01-14T00:00:00Z",
+        "estimated": "2027-01-20T00:00:00Z",
+        "actual": "",
+        "status": "PENDING",
+        "source": "SYNTHETIC_FORECAST",
+        "updated": "2027-01-14T05:00:00Z",
+        "zone": "UTC",
+        "order": 0
+      }
+    ],
+    "evidence": [],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USOAK Oakland port"
+    ]
+  },
+  "0001001593": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Vanderholt Machinery B.V., Rotterdam, NL",
+        "planned": "2026-12-08T06:35",
+        "estimated": "2026-12-08T06:35",
+        "actual": "2026-12-08T06:35",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-12-08T11:08",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "NLRTM Rotterdam port",
+        "planned": "2026-12-10T16:10",
+        "estimated": "2026-12-10T16:10",
+        "actual": "2026-12-11T03:37",
+        "status": "REPORTED",
+        "source": "FORWARDER_PORTAL",
+        "updated": "2026-12-11T06:58",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "En Route to Delivery Location",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-12T01:43",
+        "received": "2026-12-12T06:56",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "Vanderholt Machinery B.V., Rotterdam, NL",
+        "source": "TWOF",
+        "occurred": "2026-12-10T07:39",
+        "received": "2026-12-10T09:09",
+        "zone": "destination local"
+      },
+      {
+        "description": "Arrived at Pickup Location",
+        "location": "Vanderholt Machinery B.V., Rotterdam, NL",
+        "source": "TWOF",
+        "occurred": "2026-12-08T05:52",
+        "received": "2026-12-08T06:04",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "NLRTM Rotterdam port",
+      "USNYC New York/New Jersey port"
+    ]
+  },
+  "0001001596": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "planned": "2026-12-08T12:46",
+        "estimated": "2026-12-08T12:46",
+        "actual": "2026-12-08T12:46",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-12-08T13:48",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-12-12T03:09",
+        "estimated": "2026-12-12T03:09",
+        "actual": "2026-12-12T06:07",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-12T07:46",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "En Route to Delivery Location",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "source": "TWOF",
+        "occurred": "2026-12-11T10:03",
+        "received": "2026-12-11T12:17",
+        "zone": "destination local"
+      },
+      {
+        "description": "Carrier Departed Pickup Location with Shipment",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "source": "TWOF",
+        "occurred": "2026-12-08T13:15",
+        "received": "2026-12-08T15:38",
+        "zone": "destination local"
+      },
+      {
+        "description": "Arrived at Pickup Location",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "source": "TWOF",
+        "occurred": "2026-12-08T10:34",
+        "received": "2026-12-08T11:35",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USLAX Los Angeles port"
+    ]
+  },
+  "0001001584": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "planned": "2026-12-04T16:12",
+        "estimated": "2026-12-04T16:12",
+        "actual": "2026-12-04T16:12",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-12-04T18:24",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-12-08T06:35",
+        "estimated": "2026-12-08T06:35",
+        "actual": "2026-12-08T18:13",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-08T19:48",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Shipment Delayed",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-13T09:05",
+        "received": "2026-12-13T12:10",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-11T16:26",
+        "received": "2026-12-11T16:43",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-09T06:20",
+        "received": "2026-12-09T12:26",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "source": "TWOF",
+        "occurred": "2026-12-06T14:19",
+        "received": "2026-12-06T16:18",
+        "zone": "destination local"
+      },
+      {
+        "description": "Carrier Departed Pickup Location with Shipment",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "source": "TWOF",
+        "occurred": "2026-12-04T16:36",
+        "received": "2026-12-04T16:53",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USLAX Los Angeles port"
+    ]
+  },
+  "0002000002": {
+    "legs": [
+      {
+        "sequence": 1,
+        "type": "LINEHAUL",
+        "from": "Shanghai Port",
+        "to": "Oakland Port",
+        "mode": "OCEAN",
+        "status": "IN_TRANSIT",
+        "planned": "2026-12-13T00:00:00Z",
+        "estimated": "2026-12-19T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      },
+      {
+        "sequence": 2,
+        "type": "CUSTOMS_HANDLING",
+        "from": "Oakland Port",
+        "to": "Oakland Port",
+        "mode": "HANDLING",
+        "status": "PENDING",
+        "planned": "2026-12-14T00:00:00Z",
+        "estimated": "2026-12-20T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      },
+      {
+        "sequence": 3,
+        "type": "INLAND",
+        "from": "Oakland Port",
+        "to": "Reno DC",
+        "mode": "ROAD",
+        "status": "PENDING",
+        "planned": "2026-12-15T00:00:00Z",
+        "estimated": "2026-12-21T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      }
+    ],
+    "milestones": [
+      {
+        "name": "Customs Cleared",
+        "location": "Oakland Port",
+        "planned": "2026-12-14T00:00:00Z",
+        "estimated": "2026-12-20T00:00:00Z",
+        "actual": "",
+        "status": "PENDING",
+        "source": "SYNTHETIC_FORECAST",
+        "updated": "2026-12-14T05:00:00Z",
+        "zone": "UTC",
+        "order": 0
+      }
+    ],
+    "evidence": [],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USOAK Oakland port"
+    ]
+  },
+  "0001001577": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Lumora Components Co. (Shanghai), Shanghai, CN",
+        "planned": "2026-11-30T11:30",
+        "estimated": "2026-11-30T11:30",
+        "actual": "2026-11-30T11:30",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-30T11:40",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-12-02T18:13",
+        "estimated": "2026-12-02T18:13",
+        "actual": "2026-12-03T08:41",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-03T10:07",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Shipment Delayed",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-13T03:16",
+        "received": "2026-12-13T04:56",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-10T06:18",
+        "received": "2026-12-10T06:28",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-07T23:07",
+        "received": "2026-12-08T00:02",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-05T08:00",
+        "received": "2026-12-05T08:04",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "Lumora Components Co. (Shanghai), Shanghai, CN",
+        "source": "BMLU",
+        "occurred": "2026-12-02T20:20",
+        "received": "2026-12-02T20:41",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USOAK Oakland port"
+    ]
+  },
+  "0001001560": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "planned": "2026-11-26T06:10",
+        "estimated": "2026-11-26T06:10",
+        "actual": "2026-11-26T06:10",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-26T07:42",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-11-29T20:33",
+        "estimated": "2026-11-29T20:33",
+        "actual": "2026-11-30T11:56",
+        "status": "REPORTED",
+        "source": "FORWARDER_PORTAL",
+        "updated": "2026-11-30T17:12",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-11T21:52",
+        "received": "2026-12-11T22:29",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-09T10:08",
+        "received": "2026-12-09T15:45",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-07T03:37",
+        "received": "2026-12-07T04:34",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-04T19:17",
+        "received": "2026-12-04T19:38",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "TWOF",
+        "occurred": "2026-12-02T22:03",
+        "received": "2026-12-02T22:31",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USLAX Los Angeles port"
+    ]
+  },
+  "0001001574": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Vanderholt Machinery B.V., Rotterdam, NL",
+        "planned": "2026-11-30T07:41",
+        "estimated": "2026-11-30T07:41",
+        "actual": "2026-11-30T07:41",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-30T10:15",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "NLRTM Rotterdam port",
+        "planned": "2026-12-02T17:16",
+        "estimated": "2026-12-02T17:16",
+        "actual": "2026-12-03T01:51",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-03T05:32",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Shipment Delayed",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-12T20:23",
+        "received": "2026-12-12T20:31",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-09T09:51",
+        "received": "2026-12-09T10:47",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-07T11:23",
+        "received": "2026-12-07T12:03",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "NLRTM Rotterdam port",
+        "source": "TWOF",
+        "occurred": "2026-12-05T11:06",
+        "received": "2026-12-05T12:03",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "Vanderholt Machinery B.V., Rotterdam, NL",
+        "source": "TWOF",
+        "occurred": "2026-12-02T19:44",
+        "received": "2026-12-02T22:08",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "NLRTM Rotterdam port",
+      "USNYC New York/New Jersey port"
+    ]
+  },
+  "0002000001": {
+    "legs": [
+      {
+        "sequence": 1,
+        "type": "LINEHAUL",
+        "from": "Shanghai Port",
+        "to": "Oakland Port",
+        "mode": "OCEAN",
+        "status": "IN_TRANSIT",
+        "planned": "2026-12-13T00:00:00Z",
+        "estimated": "2026-12-14T12:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      },
+      {
+        "sequence": 2,
+        "type": "CUSTOMS_HANDLING",
+        "from": "Oakland Port",
+        "to": "Oakland Port",
+        "mode": "HANDLING",
+        "status": "PENDING",
+        "planned": "2026-12-14T00:00:00Z",
+        "estimated": "2026-12-14T18:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      },
+      {
+        "sequence": 3,
+        "type": "INLAND",
+        "from": "Oakland Port",
+        "to": "Reno DC",
+        "mode": "ROAD",
+        "status": "PENDING",
+        "planned": "2026-12-15T00:00:00Z",
+        "estimated": "2026-12-15T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      }
+    ],
+    "milestones": [
+      {
+        "name": "Customs Cleared",
+        "location": "Oakland Port",
+        "planned": "2026-12-14T00:00:00Z",
+        "estimated": "2026-12-14T18:00:00Z",
+        "actual": "",
+        "status": "PENDING",
+        "source": "SYNTHETIC_FORECAST",
+        "updated": "2026-12-14T05:00:00Z",
+        "zone": "UTC",
+        "order": 0
+      }
+    ],
+    "evidence": [],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USOAK Oakland port"
+    ]
+  },
+  "0001001536": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "planned": "2026-11-21T10:17",
+        "estimated": "2026-11-21T10:17",
+        "actual": "2026-11-21T10:17",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-21T11:31",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-11-25T00:40",
+        "estimated": "2026-11-25T00:40",
+        "actual": "2026-11-25T05:56",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-25T06:14",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-13T18:15",
+        "received": "2026-12-13T18:28",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-11T09:17",
+        "received": "2026-12-11T09:28",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-09T10:08",
+        "received": "2026-12-09T10:48",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-07T15:28",
+        "received": "2026-12-07T19:07",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-07T15:28",
+        "received": "2026-12-07T16:16",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USLAX Los Angeles port"
+    ]
+  },
+  "0001001541": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Ningbo Arcwell Hardware Co., Ningbo, CN",
+        "planned": "2026-11-22T11:22",
+        "estimated": "2026-11-22T11:22",
+        "actual": "2026-11-22T11:22",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-22T11:40",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNNGB Ningbo port",
+        "planned": "2026-11-26T01:45",
+        "estimated": "2026-11-26T01:45",
+        "actual": "2026-11-26T21:00",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-26T22:00",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNNGB Ningbo port",
+        "source": "BMLU",
+        "occurred": "2026-12-12T17:22",
+        "received": "2026-12-12T18:58",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNNGB Ningbo port",
+        "source": "BMLU",
+        "occurred": "2026-12-07T21:46",
+        "received": "2026-12-07T21:53",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNNGB Ningbo port",
+        "source": "BMLU",
+        "occurred": "2026-12-04T20:10",
+        "received": "2026-12-04T20:42",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNNGB Ningbo port",
+        "source": "BMLU",
+        "occurred": "2026-12-01T23:39",
+        "received": "2026-12-01T23:44",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNNGB Ningbo port",
+        "source": "BMLU",
+        "occurred": "2026-11-29T17:21",
+        "received": "2026-11-29T22:20",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNNGB Ningbo port",
+      "USSAV Savannah port"
+    ]
+  },
+  "0002000004": {
+    "legs": [
+      {
+        "sequence": 1,
+        "type": "LINEHAUL",
+        "from": "Shanghai Port",
+        "to": "Oakland Port",
+        "mode": "OCEAN",
+        "status": "IN_TRANSIT",
+        "planned": "2026-12-13T00:00:00Z",
+        "estimated": "2026-12-19T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      },
+      {
+        "sequence": 2,
+        "type": "CUSTOMS_HANDLING",
+        "from": "Oakland Port",
+        "to": "Oakland Port",
+        "mode": "HANDLING",
+        "status": "PENDING",
+        "planned": "2026-12-14T00:00:00Z",
+        "estimated": "2026-12-20T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      },
+      {
+        "sequence": 3,
+        "type": "INLAND",
+        "from": "Oakland Port",
+        "to": "Reno DC",
+        "mode": "ROAD",
+        "status": "PENDING",
+        "planned": "2026-12-15T00:00:00Z",
+        "estimated": "2026-12-21T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      }
+    ],
+    "milestones": [
+      {
+        "name": "Customs Cleared",
+        "location": "Oakland Port",
+        "planned": "2026-12-14T00:00:00Z",
+        "estimated": "2026-12-20T00:00:00Z",
+        "actual": "",
+        "status": "PENDING",
+        "source": "SYNTHETIC_FORECAST",
+        "updated": "2026-12-14T05:00:00Z",
+        "zone": "UTC",
+        "order": 0
+      }
+    ],
+    "evidence": [],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USOAK Oakland port"
+    ]
+  },
+  "0001001501": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNNGB Ningbo port",
+        "planned": "2026-11-15T00:52",
+        "estimated": "2026-11-15T00:52",
+        "actual": "2026-11-15T22:12",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-16T00:55",
+        "zone": "destination local",
+        "order": 2
+      },
+      {
+        "name": "Arrived at destination port / airport",
+        "location": "USSAV Savannah port",
+        "planned": "2026-12-02T10:29",
+        "estimated": "2026-12-03T07:48",
+        "actual": "2026-12-10T12:30",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-10T16:35",
+        "zone": "destination local",
+        "order": 3
+      },
+      {
+        "name": "Customs cleared",
+        "location": "USSAV Savannah port",
+        "planned": "2026-12-04T20:05",
+        "estimated": "2026-12-12T22:06",
+        "actual": "2026-12-13T12:19",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-13T13:29",
+        "zone": "destination local",
+        "order": 4
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "USSAV Savannah port",
+        "source": "TWOF",
+        "occurred": "2026-12-12T15:59",
+        "received": "2026-12-12T16:49",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "USSAV Savannah port",
+        "source": "TWOF",
+        "occurred": "2026-12-10T13:20",
+        "received": "2026-12-10T13:42",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-07T13:44",
+        "received": "2026-12-07T15:12",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-05T22:23",
+        "received": "2026-12-05T23:21",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-02T11:40",
+        "received": "2026-12-02T11:49",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNNGB Ningbo port",
+      "USSAV Savannah port"
+    ]
+  },
+  "0001001492": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNNGB Ningbo port",
+        "planned": "2026-11-12T22:22",
+        "estimated": "2026-11-12T22:22",
+        "actual": "2026-11-14T01:41",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-14T22:29",
+        "zone": "destination local",
+        "order": 2
+      },
+      {
+        "name": "Arrived at destination port / airport",
+        "location": "USSAV Savannah port",
+        "planned": "2026-11-30T07:59",
+        "estimated": "2026-12-01T11:17",
+        "actual": "2026-12-09T11:11",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-12-09T12:49",
+        "zone": "destination local",
+        "order": 3
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "USSAV Savannah port",
+        "source": "TWOF",
+        "occurred": "2026-12-12T16:30",
+        "received": "2026-12-12T18:21",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-09T09:06",
+        "received": "2026-12-09T09:24",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-06T02:36",
+        "received": "2026-12-06T04:32",
+        "zone": "destination local"
+      },
+      {
+        "description": "Shipment Delayed",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-06T02:36",
+        "received": "2026-12-06T03:40",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNNGB Ningbo port",
+        "source": "TWOF",
+        "occurred": "2026-12-02T14:40",
+        "received": "2026-12-02T15:15",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNNGB Ningbo port",
+      "USSAV Savannah port"
+    ]
+  },
+  "0002000005": {
+    "legs": [
+      {
+        "sequence": 1,
+        "type": "LINEHAUL",
+        "from": "Shanghai Port",
+        "to": "Oakland Port",
+        "mode": "OCEAN",
+        "status": "IN_TRANSIT",
+        "planned": "2026-12-13T00:00:00Z",
+        "estimated": "2026-12-19T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      },
+      {
+        "sequence": 2,
+        "type": "CUSTOMS_HANDLING",
+        "from": "Oakland Port",
+        "to": "Oakland Port",
+        "mode": "HANDLING",
+        "status": "PENDING",
+        "planned": "2026-12-14T00:00:00Z",
+        "estimated": "2026-12-20T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      },
+      {
+        "sequence": 3,
+        "type": "INLAND",
+        "from": "Oakland Port",
+        "to": "Reno DC",
+        "mode": "ROAD",
+        "status": "PENDING",
+        "planned": "2026-12-15T00:00:00Z",
+        "estimated": "2026-12-21T00:00:00Z",
+        "actual": "",
+        "updated": "2026-12-14T05:00:00Z"
+      }
+    ],
+    "milestones": [
+      {
+        "name": "Customs Cleared",
+        "location": "Oakland Port",
+        "planned": "2026-12-14T00:00:00Z",
+        "estimated": "2026-12-20T00:00:00Z",
+        "actual": "",
+        "status": "PENDING",
+        "source": "SYNTHETIC_FORECAST",
+        "updated": "2026-12-14T05:00:00Z",
+        "zone": "UTC",
+        "order": 0
+      }
+    ],
+    "evidence": [],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USOAK Oakland port"
+    ]
+  },
+  "0001001561": {
+    "legs": [],
+    "milestones": [
+      {
+        "name": "Picked up at supplier",
+        "location": "Jinhai Precision Plastics Ltd., Shanghai, CN",
+        "planned": "2026-11-26T13:55",
+        "estimated": "2026-11-26T13:55",
+        "actual": "2026-11-26T13:55",
+        "status": "REPORTED",
+        "source": "SUPPLIER_PORTAL",
+        "updated": "2026-11-26T16:54",
+        "zone": "destination local",
+        "order": 1
+      },
+      {
+        "name": "Departed origin (port / airport / shipper)",
+        "location": "CNSHA Shanghai port",
+        "planned": "2026-11-30T04:18",
+        "estimated": "2026-11-30T04:18",
+        "actual": "2026-11-30T07:18",
+        "status": "REPORTED",
+        "source": "CARRIER_EDI",
+        "updated": "2026-11-30T08:14",
+        "zone": "destination local",
+        "order": 2
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Shipment Delayed",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-13T03:12",
+        "received": "2026-12-13T03:48",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-11T09:17",
+        "received": "2026-12-11T10:43",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-09T03:17",
+        "received": "2026-12-09T08:53",
+        "zone": "destination local"
+      },
+      {
+        "description": "En Route to Delivery Location",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-07T04:27",
+        "received": "2026-12-07T04:44",
+        "zone": "destination local"
+      },
+      {
+        "description": "Estimated Delivery (ETA revised)",
+        "location": "CNSHA Shanghai port",
+        "source": "BMLU",
+        "occurred": "2026-12-05T04:42",
+        "received": "2026-12-05T04:55",
+        "zone": "destination local"
+      }
+    ],
+    "ports": [
+      "CNSHA Shanghai port",
+      "USLAX Los Angeles port"
+    ]
+  }
+}
