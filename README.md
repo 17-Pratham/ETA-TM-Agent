@@ -4,14 +4,19 @@ Initial React/TypeScript and FastAPI foundation. The final functional specificat
 
 ## Prerequisites
 
-Python 3.13 and Node.js 24 were used for this setup. Use a Node version supported by the Vite version in `frontend/package.json`.
+Python 3.13 and Node.js 24 were used for this setup. Use a Node version supported by the Vite version in `frontend/package.json`. First clone the repository and enter its directory:
+
+```powershell
+git clone https://github.com/17-Pratham/ETA-TM-Agent.git
+Set-Location ETA-TM-Agent
+```
 
 ## Backend (PowerShell, from the project root)
 
 ```powershell
 python -m venv backend\.venv
 backend\.venv\Scripts\Activate.ps1
-python -m pip install -r backend\requirements.txt
+python -m pip install -r requirements.txt
 Set-Location backend
 python -m uvicorn app.main:app --reload
 ```
@@ -44,6 +49,8 @@ Invoke-RestMethod http://127.0.0.1:8000/health
 ```
 
 The endpoint returns `{"status":"ok"}`. Shipment list and detail endpoints serve synthetic data from the generated bundle; see [shipment data](docs/shipment-data.md) for regeneration, API, and proxy setup. No live external integrations are implemented.
+
+The root requirements file also installs the Python dependency used by the spreadsheet scripts. Frontend dependencies are installed separately with npm.
 
 The selected-shipment assistant can use Amazon Bedrock after backend-only configuration. See [assistant setup and limitations](docs/assistant.md).
 
