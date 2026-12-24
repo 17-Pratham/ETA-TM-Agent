@@ -10,8 +10,9 @@ export function AssistantText({ content }: { content: string }) {
 type Conversation = { messages: AssistantMessage[]; loading: boolean; error: string; pending: string }
 const empty = (): Conversation => ({ messages: [], loading: false, error: '', pending: '' })
 
-export default function AssistantPanel({ shipmentId, open, onClose, explanation }: { shipmentId: string | null; open: boolean; onClose: () => void; explanation?: { shipmentId: string; nonce: number } | null }) {
+export default function AssistantPanel({ shipmentId, open, onClose, explanation, diagnosticContext }: { shipmentId: string | null; open: boolean; onClose: () => void; explanation?: { shipmentId: string; nonce: number } | null; diagnosticContext?: string }) {
   const handledExplanation = useRef(0)
+  const handledDiagnostic = useRef('')
   const [conversations, setConversations] = useState<Record<string, Conversation>>({})
   const [drafts, setDrafts] = useState<Record<string, string>>({})
   const conversation = shipmentId ? conversations[shipmentId] ?? empty() : empty()
@@ -38,9 +39,20 @@ export default function AssistantPanel({ shipmentId, open, onClose, explanation 
     void send(explanation.shipmentId, 'Explain the retrieved weather and traffic evidence and both backend ETA assessments, including their limitations.')
   })
 
-  return <aside id="assistant-panel" className="assistant-panel" aria-labelledby="assistant-title" hidden={!open}>
-    <div className="assistant-heading"><Icon name="sparkle" className="assistant-icon" /><div><h2 id="assistant-title">Inbound Assistant</h2><p>{shipmentId ? `Shipment ${shipmentId} · synthetic data` : 'Select a shipment to ask questions'}</p></div><button onClick={onClose} aria-label="Close assistant">×</button></div>
-    <div className="assistant-conversation" aria-live="polite">{shipmentId ? <>{conversation.messages.length === 0 && <div className="assistant-message"><p>Ask about the available shipment evidence. Responses depend on the configured Bedrock service.</p></div>}{conversation.messages.map((message, i) => <div className="assistant-message" key={i}><strong>{message.role === 'user' ? 'You' : 'Assistant'}</strong>{message.role === 'assistant' ? <AssistantText content={message.content} /> : <p className="assistant-answer">{message.content}</p>}</div>)}{conversation.loading && <p className="assistant-status" role="status">Preparing response…</p>}{conversation.error && <div className="assistant-message" role="alert"><p>{conversation.error}</p><button type="button" onClick={() => send(shipmentId, conversation.pending, true)}>Retry</button></div>}</> : <div className="assistant-message"><p>Open a shipment to use the assistant.</p></div>}</div>
+  useEffect(() => {
+    if (!shipmentId || !diagnosticContext || handledDiagnostic.current === `${shipmentId}:${diagnosticContext}`) return
+    handledDiagnostic.current = `${shipmentId}:${diagnosticContext}`
+    update(shipmentId, previous => ({
+      ...previous,
+      messages: previous.messages.some(message => message.content === diagnosticContext)
+        ? previous.messages
+        : [...previous.messages, { role: 'assistant', content: diagnosticContext }]
+    }))
+  }, [shipmentId, diagnosticContext])
+
+  return <aside id="assistant-panel" className="assistant-panel floating-assistant" aria-labelledby="assistant-title" hidden={!open}>
+    <div className="assistant-heading"><span className="assistant-avatar"><Icon name="sparkle" className="assistant-icon" /></span><div><h2 id="assistant-title">Inbound Assistant</h2><p><span className="online-dot" /> Online · {shipmentId ? `Shipment ${shipmentId}` : 'Select a shipment'}</p></div><div className="assistant-window-actions"><button type="button" onClick={onClose} aria-label="Minimize assistant" title="Minimize">−</button><button type="button" onClick={onClose} aria-label="Close assistant" title="Close">×</button></div></div>
+    <div className="assistant-conversation" aria-live="polite">{shipmentId ? <>{conversation.messages.length === 0 && <div className="assistant-message assistant-message-assistant"><p>Ask about the available shipment evidence. Responses depend on the configured Bedrock service.</p></div>}{conversation.messages.map((message, i) => <div className={`assistant-message ${message.role === 'user' ? 'assistant-message-user' : 'assistant-message-assistant'}`} key={i}><strong>{message.role === 'user' ? 'You' : 'Assistant'}</strong>{message.role === 'assistant' ? <AssistantText content={message.content} /> : <p className="assistant-answer">{message.content}</p>}</div>)}{conversation.loading && <div className="typing-indicator" role="status" aria-label="Assistant is typing"><i /><i /><i /></div>}{conversation.error && <div className="assistant-message" role="alert"><p>{conversation.error}</p><button type="button" onClick={() => send(shipmentId, conversation.pending, true)}>Retry</button></div>}</> : <div className="assistant-message assistant-message-assistant"><p>Open a shipment to use the assistant.</p></div>}</div>
     <form className="assistant-input" onSubmit={event => { event.preventDefault(); if (shipmentId) void send(shipmentId, draft.trim()) }}><label htmlFor="assistant-question">Ask about this shipment</label><input id="assistant-question" placeholder="Ask about your shipment..." maxLength={4000} value={draft} disabled={!shipmentId || conversation.loading || !!conversation.error} onChange={event => { if (shipmentId) setDrafts(current => ({ ...current, [shipmentId]: event.target.value })) }} /><button type="submit" disabled={!shipmentId || conversation.loading || !!conversation.error || !draft.trim()}>Send</button></form>
   </aside>
 }
