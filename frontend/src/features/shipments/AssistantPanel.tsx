@@ -1,7 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
 import Icon from './Icon'
+import type { EtaAssessment, PocAssessment } from './investigationData'
 import Markdown from 'react-markdown'
 import { askShipmentAssistant, type AssistantMessage } from './assistantService'
+
+export function AssistantEvidence({ content }: { content: string }) {
+  return <details className="assistant-evidence"><summary>View evidence</summary><AssistantText content={content} /></details>
+}
 
 export function AssistantText({ content }: { content: string }) {
   return <div className="assistant-answer"><Markdown skipHtml components={{ img: () => null, a: ({ href, children }) => <a href={href} target="_blank" rel="noopener noreferrer">{children}</a> }}>{content}</Markdown></div>
@@ -10,7 +15,7 @@ export function AssistantText({ content }: { content: string }) {
 type Conversation = { messages: AssistantMessage[]; loading: boolean; error: string; pending: string }
 const empty = (): Conversation => ({ messages: [], loading: false, error: '', pending: '' })
 
-export default function AssistantPanel({ shipmentId, open, onClose, explanation }: { shipmentId: string | null; open: boolean; onClose: () => void; explanation?: { shipmentId: string; nonce: number } | null }) {
+export default function AssistantPanel({ shipmentId, open, onClose, explanation, onInvestigation }: { onInvestigation?: (id: string, assessment: EtaAssessment, poc: PocAssessment) => void; shipmentId: string | null; open: boolean; onClose: () => void; explanation?: { shipmentId: string; nonce: number } | null }) {
   const handledExplanation = useRef(0)
   const [conversations, setConversations] = useState<Record<string, Conversation>>({})
   const [drafts, setDrafts] = useState<Record<string, string>>({})
@@ -25,8 +30,9 @@ export default function AssistantPanel({ shipmentId, open, onClose, explanation 
     update(id, previous => ({ ...previous, messages: retry ? previous.messages : [...previous.messages, { role: 'user', content: question }], pending: question, loading: true, error: '' }))
     setDrafts(current => ({ ...current, [id]: '' }))
     try {
-      const answer = await askShipmentAssistant(id, question, prior)
-      update(id, previous => ({ ...previous, messages: [...previous.messages, { role: 'assistant', content: answer }], pending: '', loading: false }))
+      const result = await askShipmentAssistant(id, question, prior)
+      update(id, previous => ({ ...previous, messages: [...previous.messages, { role: 'assistant', content: result.answer, evidenceText: result.evidenceText }], pending: '', loading: false }))
+      if (result.assessments) onInvestigation?.(id, result.assessments.etaAssessment, result.assessments.pocAssessment)
     } catch {
       update(id, previous => ({ ...previous, loading: false, error: 'The assistant is unavailable. Check backend configuration and model access, then retry.' }))
     }
@@ -40,7 +46,7 @@ export default function AssistantPanel({ shipmentId, open, onClose, explanation 
 
   return <aside id="assistant-panel" className="assistant-panel" aria-labelledby="assistant-title" hidden={!open}>
     <div className="assistant-heading"><Icon name="sparkle" className="assistant-icon" /><div><h2 id="assistant-title">Inbound Assistant</h2><p>{shipmentId ? `Shipment ${shipmentId} · synthetic data` : 'Select a shipment to ask questions'}</p></div><button onClick={onClose} aria-label="Close assistant">×</button></div>
-    <div className="assistant-conversation" aria-live="polite">{shipmentId ? <>{conversation.messages.length === 0 && <div className="assistant-message"><p>Ask about the available shipment evidence. Responses depend on the configured Bedrock service.</p></div>}{conversation.messages.map((message, i) => <div className="assistant-message" key={i}><strong>{message.role === 'user' ? 'You' : 'Assistant'}</strong>{message.role === 'assistant' ? <AssistantText content={message.content} /> : <p className="assistant-answer">{message.content}</p>}</div>)}{conversation.loading && <p className="assistant-status" role="status">Preparing response…</p>}{conversation.error && <div className="assistant-message" role="alert"><p>{conversation.error}</p><button type="button" onClick={() => send(shipmentId, conversation.pending, true)}>Retry</button></div>}</> : <div className="assistant-message"><p>Open a shipment to use the assistant.</p></div>}</div>
+    <div className="assistant-conversation" aria-live="polite">{shipmentId ? <>{conversation.messages.length === 0 && <div className="assistant-message"><p>Ask about the available shipment evidence. Responses depend on the configured Bedrock service.</p></div>}{conversation.messages.map((message, i) => <div className="assistant-message" key={i}><strong>{message.role === 'user' ? 'You' : 'Assistant'}</strong>{message.role === 'assistant' ? <><AssistantText content={message.content} />{message.evidenceText && <AssistantEvidence content={message.evidenceText} />}</> : <p className="assistant-answer">{message.content}</p>}</div>)}{conversation.loading && <p className="assistant-status" role="status">Checking shipment updates and relevant route conditions; preparing the ETA explanation...</p>}{conversation.error && <div className="assistant-message" role="alert"><p>{conversation.error}</p><button type="button" onClick={() => send(shipmentId, conversation.pending, true)}>Retry</button></div>}</> : <div className="assistant-message"><p>Open a shipment to use the assistant.</p></div>}</div>
     <form className="assistant-input" onSubmit={event => { event.preventDefault(); if (shipmentId) void send(shipmentId, draft.trim()) }}><label htmlFor="assistant-question">Ask about this shipment</label><input id="assistant-question" placeholder="Ask about your shipment..." maxLength={4000} value={draft} disabled={!shipmentId || conversation.loading || !!conversation.error} onChange={event => { if (shipmentId) setDrafts(current => ({ ...current, [shipmentId]: event.target.value })) }} /><button type="submit" disabled={!shipmentId || conversation.loading || !!conversation.error || !draft.trim()}>Send</button></form>
   </aside>
 }

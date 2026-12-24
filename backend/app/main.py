@@ -6,6 +6,7 @@ from .eta_assessment import assess
 from .poc_eta import poc_assess
 from .recommendation import recommend
 from .shipments import ShipmentDataUnavailable, ShipmentRepository, get_repository
+from .history import historical_evidence
 
 app = FastAPI(title="Smart Inbound Intelligence")
 
@@ -31,8 +32,9 @@ def shipment_detail(shipment_id: str, repository: ShipmentRepository = Depends(g
         raise HTTPException(status_code=503, detail="Shipment data is unavailable.") from None
     if result is None:
         raise HTTPException(status_code=404, detail="Shipment not found.")
-    result['recommendation'] = recommend(result['shipment'], result['investigation'])
     external = cached_evidence(shipment_id, result)
+    result['historicalEvidence'] = historical_evidence(result)
+    result['recommendation'] = recommend(result['shipment'], result['investigation'])
     result['etaAssessment'] = assess(result, external)
     result['pocAssessment'] = poc_assess(result, external)
     return result

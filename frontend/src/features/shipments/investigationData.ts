@@ -1,8 +1,10 @@
 export interface Leg { sequence: number; type: string; from: string; to: string; mode: string; status: string; planned: string; estimated: string; actual: string; updated: string }
-export interface Milestone { name: string; location: string; planned: string; estimated: string; actual: string; status: string; source: string; updated: string; zone: string; order: number }
+export interface Milestone { name: string; location: string; planned: string; estimated: string; actual: string; status: string; source: string; updated: string; zone: string; order: number; eventCode?: string; locationId?: string; recordKind?: string }
 export interface Evidence { description: string; location: string; source: string; occurred: string; received: string; zone: string }
 export interface SourceEta { source: string; value: string; timeKind: string; scope: string; received: string; zone: string; scenarioId: string; reference: string; derived: boolean; stale: boolean | null }
-export interface Investigation { legs: Leg[]; milestones: Milestone[]; evidence: Evidence[]; ports: string[]; sourceEtas?: SourceEta[] }
+export interface Investigation { legs: Leg[]; milestones: Milestone[]; evidence: Evidence[]; ports: string[]; sourceEtas?: SourceEta[]; referenceTime?: string }
+
+export interface HistoricalEvidence { status: string; dataType: string; asOf: string | null; sampleSize: number; minimumSample: number; excluded: Record<string, number>; matching: { origin: string | null; destination: string | null; mode: string | null; carrier: string | null }; metrics: { medianTransitCalendarDays: number; lateCount: number; latePercent: number; medianLateCalendarDays: number | null } | null; reason?: string; limitations: string[] }
 
 export interface Recommendation { status: string; method: string; ruleVersion: string; arrival: string | null; scope: string; destination: string; referenceTime: string | null; reasons: string[]; warnings: string[]; sourcesUsed: { source: string; value: string; received: string; scope: string; zone: string }[]; plannedReference: { value: string; zone: string; scope: string } | null; confirmedMilestone: { name: string; location: string; actual: string; zone: string } | null }
 

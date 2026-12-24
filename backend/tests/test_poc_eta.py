@@ -37,6 +37,11 @@ class PocEtaTests(unittest.TestCase):
     def test_proxy_is_explicitly_opt_in(self):
         self.assertIn('disabled', self.run_assessment(False)['missing'][0])
 
+    def test_old_replay_cannot_use_current_traffic(self):
+        self.record['investigation']['referenceTime'] = '2026-12-23T15:00:00Z'
+        self.evidence['scenarioTime'] = '2026-12-23T15:00:00Z'
+        self.assertIn('more than 30 minutes', self.run_assessment()['missing'][0])
+
     def test_missing_or_wrong_inputs(self):
         for change in ('weather', 'traffic', 'route', 'departure', 'expired', 'shipment'):
             with self.subTest(change=change):
@@ -56,6 +61,29 @@ class PocEtaTests(unittest.TestCase):
     def test_already_departed(self):
         self.leg['actualDeparture'] = '2026-12-23T15:00:00Z'
         self.assertIn('current position', self.run_assessment()['missing'][0])
+
+    def test_recent_linked_synthetic_checkpoint(self):
+        point = {'name': 'Checkpoint', 'latitude': 1.5, 'longitude': 2.5}
+        self.leg.update(status='IN_TRANSIT', actualDeparture='2026-12-23T15:30:00Z')
+        self.record['investigation']['milestones'] = [{'checkpointType': 'ROAD_CHECKPOINT', 'legSequence': 1, 'checkpointLocation': point, 'location': 'Checkpoint', 'actual': '2026-12-23T15:59:00Z', 'updated': '2026-12-23T16:00:00Z', 'source': 'MOCK', 'zone': 'UTC'}]
+        self.evidence['traffic']['from'] = point
+        result = self.run_assessment(False)
+        self.assertEqual(result['arrival'], '2026-12-23T16:32:00+00:00')
+        self.assertEqual(result['start']['kind'], 'Synthetic last-reported checkpoint')
+        self.assertTrue(any('not live tracking' in warning for warning in result['warnings']))
+        self.assertIsNone(result['weatherAdjustmentSeconds'])
+        self.record['investigation']['milestones'][0]['legSequence'] = 2
+        self.assertIsNone(self.run_assessment()['arrival'])
+
+    def test_old_or_ambiguous_checkpoint_does_not_calculate(self):
+        point = {'name': 'Checkpoint', 'latitude': 1.5, 'longitude': 2.5}
+        event = {'checkpointType': 'ROAD_CHECKPOINT', 'legSequence': 1, 'checkpointLocation': point, 'location': 'Checkpoint', 'actual': '2026-12-23T15:00:00Z', 'updated': '2026-12-23T15:00:00Z', 'source': 'MOCK', 'zone': 'UTC'}
+        self.leg.update(status='IN_TRANSIT', actualDeparture='2026-12-23T14:00:00Z')
+        self.record['investigation']['milestones'] = [event]
+        self.assertIsNone(self.run_assessment()['arrival'])
+        event.update(actual='2026-12-23T15:59:00Z', updated='2026-12-23T16:00:00Z')
+        self.record['investigation']['milestones'].append(copy.deepcopy(event))
+        self.assertIsNone(self.run_assessment()['arrival'])
 
     def test_weather_outside_window(self):
         self.evidence['weather']['validFrom'] = '2026-12-23T19:00:00Z'

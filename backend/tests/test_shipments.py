@@ -22,6 +22,17 @@ class ShipmentApiTests(unittest.TestCase):
         app.dependency_overrides.clear()
         self.client.close()
 
+    def use_planned_only_fixture(self):
+        record = repository.get_shipment('0001001599')
+        record['shipment']['latestEta'] = ''
+        record['investigation']['legs'] = []
+        record['investigation']['referenceTime'] = ''
+        record['investigation']['sourceEtas'] = [{'source': 'ECC', 'value': '2026-12-25', 'scope': 'Shipment destination', 'zone': 'date only', 'timeKind': 'PLANNED'}]
+        class FixtureRepository:
+            def get_shipment(self, identifier): return copy.deepcopy(record) if identifier == '0001001599' else None
+            def list_shipments(self): return [record['shipment']]
+        app.dependency_overrides[get_repository] = lambda: FixtureRepository()
+
     def test_health_list_detail_and_unknown(self):
         self.assertEqual(self.client.get('/health').json(), {'status': 'ok'})
         response = self.client.get('/api/shipments')
@@ -35,6 +46,7 @@ class ShipmentApiTests(unittest.TestCase):
             self.assertEqual(result['shipment'], item)
             self.assertEqual(result['investigation'], self.bundle['investigations'][item['id']])
         self.assertEqual(self.client.get('/api/shipments/no-such-id').status_code, 404)
+        self.use_planned_only_fixture()
         legacy = self.client.get('/api/shipments/0001001599').json()
         self.assertEqual(legacy['investigation']['legs'], [])
         self.assertEqual(legacy['shipment']['latestEta'], '')
@@ -47,9 +59,18 @@ class ShipmentApiTests(unittest.TestCase):
             self.assertEqual(response.json()['investigation']['sourceEtas'], expected['sourceEtas'])
             rows = {row['source']: row for row in response.json()['investigation']['sourceEtas']}
             self.assertTrue(rows['JDA_DERIVED']['derived'])
-            if identifier == '0001001599':
-                self.assertFalse(rows['JDA_DERIVED']['value'])
-                self.assertEqual(rows['ECC']['zone'], 'date only')
+
+    def test_historical_evidence_is_shipment_specific_and_separate(self):
+        for identifier in ('0002000001', '0001001599'):
+            response = self.client.get('/api/shipments/' + identifier)
+            self.assertEqual(response.status_code, 200)
+            data = response.json()
+            history = data['historicalEvidence']
+            self.assertEqual(history['matching']['origin'], data['shipment']['origin'])
+            self.assertEqual(history['matching']['destination'], data['shipment']['destination'])
+            self.assertEqual(history['asOf'], data['investigation']['referenceTime'])
+            self.assertEqual(history['dataType'], 'synthetic historical data')
+            self.assertEqual(data['recommendation']['method'], 'Rule-based')
 
     def test_recommendation_api_and_replay_time(self):
         supported = self.client.get('/api/shipments/0002000001').json()
@@ -58,6 +79,7 @@ class ShipmentApiTests(unittest.TestCase):
         self.assertEqual(rec['referenceTime'], supported['investigation']['referenceTime'])
         self.assertEqual(len(rec['sourcesUsed']), 2)
         self.assertTrue(all(source['received'] for source in rec['sourcesUsed']))
+        self.use_planned_only_fixture()
         legacy = self.client.get('/api/shipments/0001001599').json()['recommendation']
         self.assertEqual(legacy['status'], 'Unable to recommend')
         self.assertTrue(legacy['reasons'])

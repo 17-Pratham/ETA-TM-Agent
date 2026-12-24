@@ -7,13 +7,13 @@
       "destination": "Atlanta DC",
       "mode": "ROAD_FTL",
       "carrier": "Keystone Transport",
-      "plannedEta": "2026-12-21",
+      "plannedEta": "2026-12-25",
       "status": "5 - Shipment start (in transit)",
-      "latestEta": "",
-      "etaSource": "",
-      "etaReceived": "",
-      "etaFresh": false,
-      "arrivalStatus": "Not assessed"
+      "latestEta": "2026-12-25T13:02:00Z",
+      "etaSource": "FORWARDER / SAP_EM",
+      "etaReceived": "2026-12-24T08:12:00Z",
+      "etaFresh": true,
+      "arrivalStatus": "On track"
     },
     {
       "id": "0002000001",
@@ -23,9 +23,9 @@
       "carrier": "Blue Meridian Lines",
       "plannedEta": "2026-12-24",
       "status": "5 - Shipment start (in transit)",
-      "latestEta": "2026-12-24T09:45:33Z",
+      "latestEta": "2026-12-24T16:20:01Z",
       "etaSource": "FORWARDER / SAP_EM",
-      "etaReceived": "2026-12-24T03:20:33Z",
+      "etaReceived": "2026-12-24T09:55:01Z",
       "etaFresh": true,
       "arrivalStatus": "On track"
     },
@@ -37,11 +37,11 @@
       "carrier": "Blue Meridian Lines",
       "plannedEta": "2026-12-24",
       "status": "5 - Shipment start (in transit)",
-      "latestEta": "2026-12-30T10:00:00Z",
+      "latestEta": "2026-12-31T02:17:00Z",
       "etaSource": "FORWARDER / SAP_EM",
-      "etaReceived": "2026-12-23T15:10:00Z",
+      "etaReceived": "2026-12-24T07:27:00Z",
       "etaFresh": true,
-      "arrivalStatus": "Delayed"
+      "arrivalStatus": "Not assessed"
     },
     {
       "id": "0002000003",
@@ -51,11 +51,11 @@
       "carrier": "Blue Meridian Lines",
       "plannedEta": "2026-12-24",
       "status": "5 - Shipment start (in transit)",
-      "latestEta": "2026-12-30T10:00:00Z",
+      "latestEta": "2026-12-24T15:02:00Z",
       "etaSource": "FORWARDER / SAP_EM",
-      "etaReceived": "2026-12-23T15:20:00Z",
+      "etaReceived": "2026-12-24T08:12:00Z",
       "etaFresh": true,
-      "arrivalStatus": "Delayed"
+      "arrivalStatus": "On track"
     },
     {
       "id": "0002000004",
@@ -65,11 +65,11 @@
       "carrier": "Blue Meridian Lines",
       "plannedEta": "2026-12-24",
       "status": "5 - Shipment start (in transit)",
-      "latestEta": "2026-12-30T10:00:00Z",
+      "latestEta": "2026-12-31T02:17:00Z",
       "etaSource": "FORWARDER / SAP_EM",
-      "etaReceived": "2026-12-23T15:25:00Z",
+      "etaReceived": "2026-12-24T07:42:00Z",
       "etaFresh": true,
-      "arrivalStatus": "Delayed"
+      "arrivalStatus": "Not assessed"
     },
     {
       "id": "0002000005",
@@ -79,11 +79,11 @@
       "carrier": "Blue Meridian Lines",
       "plannedEta": "2026-12-24",
       "status": "5 - Shipment start (in transit)",
-      "latestEta": "2026-12-30T10:00:00Z",
+      "latestEta": "2026-12-24T15:02:00Z",
       "etaSource": "FORWARDER / SAP_EM",
-      "etaReceived": "2026-12-23T15:30:00Z",
+      "etaReceived": "2026-12-24T08:12:00Z",
       "etaFresh": true,
-      "arrivalStatus": "Delayed"
+      "arrivalStatus": "On track"
     },
     {
       "id": "0002000006",
@@ -93,11 +93,11 @@
       "carrier": "Blue Meridian Lines",
       "plannedEta": "2026-12-24",
       "status": "5 - Shipment start (in transit)",
-      "latestEta": "2026-12-30T10:00:00Z",
+      "latestEta": "2026-12-31T02:17:00Z",
       "etaSource": "FORWARDER / SAP_EM",
-      "etaReceived": "2026-12-23T15:35:00Z",
+      "etaReceived": "2026-12-24T07:52:00Z",
       "etaFresh": true,
-      "arrivalStatus": "Delayed"
+      "arrivalStatus": "Not assessed"
     },
     {
       "id": "0002000007",
@@ -107,11 +107,11 @@
       "carrier": "Keystone Transport",
       "plannedEta": "2026-12-25",
       "status": "5 - Shipment start (in transit)",
-      "latestEta": "2026-12-28T10:00:00Z",
+      "latestEta": "2026-12-25T13:02:00Z",
       "etaSource": "FORWARDER / SAP_EM",
-      "etaReceived": "2026-12-20T14:00:00Z",
-      "etaFresh": false,
-      "arrivalStatus": "Not assessed"
+      "etaReceived": "2026-12-24T08:12:00Z",
+      "etaFresh": true,
+      "arrivalStatus": "On track"
     },
     {
       "id": "0002000008",
@@ -121,11 +121,11 @@
       "carrier": "Keystone Transport",
       "plannedEta": "2026-12-25",
       "status": "5 - Shipment start (in transit)",
-      "latestEta": "2026-12-27T10:00:00Z",
+      "latestEta": "2026-12-25T13:02:00Z",
       "etaSource": "FORWARDER / SAP_EM",
-      "etaReceived": "2026-12-23T15:45:00Z",
+      "etaReceived": "2026-12-24T08:12:00Z",
       "etaFresh": true,
-      "arrivalStatus": "Delayed"
+      "arrivalStatus": "On track"
     },
     {
       "id": "0002000009",
@@ -135,15 +135,15 @@
       "carrier": "Blue Meridian Lines",
       "plannedEta": "2026-12-24",
       "status": "5 - Shipment start (in transit)",
-      "latestEta": "2026-12-29T10:00:00Z",
+      "latestEta": "2026-12-30T02:17:00Z",
       "etaSource": "FORWARDER",
-      "etaReceived": "2026-12-23T15:00:00Z",
+      "etaReceived": "2026-12-24T07:17:00Z",
       "etaFresh": true,
-      "arrivalStatus": "Delayed"
+      "arrivalStatus": "Not assessed"
     }
   ],
   "investigations": {
-    "0002000002": {
+    "0002000005": {
       "legs": [
         {
           "sequence": 1,
@@ -151,13 +151,13 @@
           "from": "Shanghai Port",
           "to": "Oakland Port",
           "mode": "OCEAN",
-          "status": "IN_TRANSIT",
-          "plannedDeparture": "2026-11-30T10:00:00Z",
-          "actualDeparture": "2026-11-30T10:00:00Z",
-          "planned": "2026-12-22T10:00:00Z",
-          "estimated": "2026-12-28T10:00:00Z",
-          "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
+          "status": "COMPLETED",
+          "plannedDeparture": "2026-12-01T02:17:00Z",
+          "actualDeparture": "2026-12-01T02:17:00Z",
+          "planned": "2026-12-23T02:17:00Z",
+          "estimated": "2026-12-24T06:17:00Z",
+          "actual": "2026-12-24T06:17:00Z",
+          "updated": "2026-12-24T06:17:00Z",
           "fromLocation": {
             "name": "Shanghai Port",
             "latitude": 31.2304,
@@ -179,13 +179,13 @@
           "from": "Oakland Port",
           "to": "Oakland Port",
           "mode": "HANDLING",
-          "status": "PENDING",
-          "plannedDeparture": "2026-12-22T10:00:00Z",
-          "actualDeparture": "",
-          "planned": "2026-12-23T10:00:00Z",
-          "estimated": "2026-12-29T10:00:00Z",
-          "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
+          "status": "COMPLETED",
+          "plannedDeparture": "2026-12-24T06:17:00Z",
+          "actualDeparture": "2026-12-24T06:17:00Z",
+          "planned": "2026-12-24T07:52:00Z",
+          "estimated": "2026-12-24T07:52:00Z",
+          "actual": "2026-12-24T07:52:00Z",
+          "updated": "2026-12-24T07:52:00Z",
           "fromLocation": {
             "name": "Oakland Port",
             "latitude": 37.8044,
@@ -208,12 +208,12 @@
           "to": "Reno DC",
           "mode": "ROAD",
           "status": "PENDING",
-          "plannedDeparture": "2026-12-23T10:00:00Z",
+          "plannedDeparture": "2026-12-24T09:02:00Z",
           "actualDeparture": "",
-          "planned": "2026-12-24T10:00:00Z",
-          "estimated": "2026-12-30T10:00:00Z",
+          "planned": "2026-12-24T15:02:00Z",
+          "estimated": "2026-12-24T15:02:00Z",
           "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
+          "updated": "2026-12-24T08:12:00Z",
           "fromLocation": {
             "name": "Oakland Port",
             "latitude": 37.8044,
@@ -234,35 +234,71 @@
         {
           "name": "Customs Cleared",
           "location": "Oakland Port",
-          "planned": "2026-12-23T10:00:00Z",
-          "estimated": "2026-12-29T10:00:00Z",
-          "actual": "",
-          "status": "PENDING",
-          "source": "SYNTHETIC_FORECAST",
-          "updated": "2026-12-23T15:00:00Z",
-          "zone": "UTC",
-          "order": 0
-        },
-        {
-          "name": "DEPART_ORIGIN",
-          "location": "Shanghai, CN",
-          "planned": "2026-11-21 00:00:00",
-          "estimated": "2026-11-21 00:00:00",
-          "actual": "2026-11-30 10:00:00",
+          "planned": "2026-12-24T07:52:00Z",
+          "estimated": "2026-12-24T07:52:00Z",
+          "actual": "2026-12-24T07:52:00Z",
           "status": "REPORTED",
           "source": "POC_SYNTHETIC",
-          "updated": "2026-11-30 10:00:00",
+          "updated": "2026-12-24T07:52:00Z",
           "zone": "UTC",
-          "order": 1
+          "order": 0,
+          "eventCode": "CUSTOMS_CLEARED",
+          "locationId": "USOAK",
+          "recordKind": "scenario"
+        },
+        {
+          "name": "DEPART_ORIGIN - synthetic POC",
+          "location": "CNSHA",
+          "planned": "2026-12-01 02:17:00",
+          "estimated": "2026-12-01 02:17:00",
+          "actual": "2026-12-01 02:17:00",
+          "status": "REPORTED",
+          "source": "POC_SYNTHETIC",
+          "updated": "2026-12-01 02:17:00",
+          "zone": "UTC",
+          "order": 1,
+          "eventCode": "DEPART_ORIGIN",
+          "locationId": "CNSHA",
+          "recordKind": "EM"
+        },
+        {
+          "name": "ARRIVE_PORT - synthetic POC",
+          "location": "USOAK",
+          "planned": "2026-12-24 06:17:00",
+          "estimated": "2026-12-24 06:17:00",
+          "actual": "2026-12-24 06:17:00",
+          "status": "REPORTED",
+          "source": "POC_SYNTHETIC",
+          "updated": "2026-12-24 06:17:00",
+          "zone": "UTC",
+          "order": 2,
+          "eventCode": "ARRIVE_PORT",
+          "locationId": "USOAK",
+          "recordKind": "EM"
+        },
+        {
+          "name": "CUSTOMS_CLEARED - synthetic POC",
+          "location": "USOAK",
+          "planned": "2026-12-24 07:52:00",
+          "estimated": "2026-12-24 07:52:00",
+          "actual": "2026-12-24 07:52:00",
+          "status": "REPORTED",
+          "source": "POC_SYNTHETIC",
+          "updated": "2026-12-24 07:52:00",
+          "zone": "UTC",
+          "order": 3,
+          "eventCode": "CUSTOMS_CLEARED",
+          "locationId": "USOAK",
+          "recordKind": "EM"
         }
       ],
       "evidence": [
         {
-          "description": "En route - synthetic",
-          "location": "Shanghai, CN",
+          "description": "At intermediate location; pending road departure - synthetic",
+          "location": "USOAK",
           "source": "BMLU",
-          "occurred": "2026-12-23 15:10:00",
-          "received": "2026-12-23 15:10:00",
+          "occurred": "2026-12-24 07:52:00",
+          "received": "2026-12-24 07:52:00",
           "zone": "UTC"
         }
       ],
@@ -273,58 +309,436 @@
       "sourceEtas": [
         {
           "source": "ECC",
-          "value": "2026-12-24T10:00:00Z",
+          "value": "2026-12-24T15:02:00Z",
           "timeKind": "PLANNED",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-10T10:00:00Z",
+          "received": "2026-12-23T08:17:00Z",
           "zone": "UTC",
-          "scenarioId": "SC02",
-          "reference": "ECC-0002000002",
+          "scenarioId": "SC05",
+          "reference": "ECC-0002000005",
           "derived": false,
           "stale": null,
           "reason": ""
         },
         {
           "source": "SAP_EM",
-          "value": "2026-12-30T10:00:00Z",
+          "value": "2026-12-24T15:02:00Z",
           "timeKind": "ESTIMATED",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:10:00Z",
+          "received": "2026-12-24T08:12:00Z",
           "zone": "UTC",
-          "scenarioId": "SC02",
-          "reference": "SAP_EM-0002000002",
+          "scenarioId": "SC05",
+          "reference": "SAP_EM-0002000005",
           "derived": false,
           "stale": false,
           "reason": ""
         },
         {
           "source": "FORWARDER",
-          "value": "2026-12-30T10:00:00Z",
+          "value": "2026-12-24T15:02:00Z",
           "timeKind": "ESTIMATED",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:10:00Z",
+          "received": "2026-12-24T08:12:00Z",
           "zone": "UTC",
-          "scenarioId": "SC02",
-          "reference": "FORWARDER-0002000002",
+          "scenarioId": "SC05",
+          "reference": "FORWARDER-0002000005",
           "derived": false,
           "stale": false,
           "reason": ""
         },
         {
           "source": "JDA_DERIVED",
-          "value": "2026-12-24T10:00:00Z",
+          "value": "2026-12-24T00:00:00Z",
           "timeKind": "DERIVED_PLANNING_DATE",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:00:00Z",
+          "received": "2026-12-24T08:12:00Z",
           "zone": "UTC",
-          "scenarioId": "SC02",
-          "reference": "Calendar-day ship date + effective JDA lead time; provisional POC logic; see JDA_LeadTimes",
+          "scenarioId": "SC05",
+          "reference": "Synthetic calendar-day derivation from LT000002; planned, not direct JDA ETA.",
           "derived": true,
           "stale": null,
           "reason": ""
         }
       ],
-      "referenceTime": "2026-12-23T16:00:00Z"
+      "referenceTime": "2026-12-24T08:17:00Z"
+    },
+    "0002000006": {
+      "legs": [
+        {
+          "sequence": 1,
+          "type": "LINEHAUL",
+          "from": "Shanghai Port",
+          "to": "Oakland Port",
+          "mode": "OCEAN",
+          "status": "IN_TRANSIT",
+          "plannedDeparture": "2026-12-01T02:17:00Z",
+          "actualDeparture": "2026-12-01T02:17:00Z",
+          "planned": "2026-12-23T02:17:00Z",
+          "estimated": "2026-12-29T02:17:00Z",
+          "actual": "",
+          "updated": "2026-12-24T07:17:00Z",
+          "fromLocation": {
+            "name": "Shanghai Port",
+            "latitude": 31.2304,
+            "longitude": 121.4737,
+            "timezone": "Asia/Shanghai",
+            "provenance": "City-level approximate; not an actual facility"
+          },
+          "toLocation": {
+            "name": "Oakland Port",
+            "latitude": 37.8044,
+            "longitude": -122.2712,
+            "timezone": "America/Los_Angeles",
+            "provenance": "City-level approximate; not an actual facility"
+          }
+        },
+        {
+          "sequence": 2,
+          "type": "CUSTOMS_HANDLING",
+          "from": "Oakland Port",
+          "to": "Oakland Port",
+          "mode": "HANDLING",
+          "status": "PENDING",
+          "plannedDeparture": "2026-12-23T02:17:00Z",
+          "actualDeparture": "",
+          "planned": "2026-12-24T02:17:00Z",
+          "estimated": "2026-12-30T02:17:00Z",
+          "actual": "",
+          "updated": "2026-12-24T07:17:00Z",
+          "fromLocation": {
+            "name": "Oakland Port",
+            "latitude": 37.8044,
+            "longitude": -122.2712,
+            "timezone": "America/Los_Angeles",
+            "provenance": "City-level approximate; not an actual facility"
+          },
+          "toLocation": {
+            "name": "Oakland Port",
+            "latitude": 37.8044,
+            "longitude": -122.2712,
+            "timezone": "America/Los_Angeles",
+            "provenance": "City-level approximate; not an actual facility"
+          }
+        },
+        {
+          "sequence": 3,
+          "type": "INLAND",
+          "from": "Oakland Port",
+          "to": "Reno DC",
+          "mode": "ROAD",
+          "status": "PENDING",
+          "plannedDeparture": "2026-12-24T02:17:00Z",
+          "actualDeparture": "",
+          "planned": "2026-12-25T02:17:00Z",
+          "estimated": "2026-12-31T02:17:00Z",
+          "actual": "",
+          "updated": "2026-12-24T07:17:00Z",
+          "fromLocation": {
+            "name": "Oakland Port",
+            "latitude": 37.8044,
+            "longitude": -122.2712,
+            "timezone": "America/Los_Angeles",
+            "provenance": "City-level approximate; not an actual facility"
+          },
+          "toLocation": {
+            "name": "Reno DC",
+            "latitude": 39.5296,
+            "longitude": -119.8138,
+            "timezone": "America/Los_Angeles",
+            "provenance": "City-level approximate; not an actual facility"
+          }
+        }
+      ],
+      "milestones": [
+        {
+          "name": "Customs Cleared",
+          "location": "Oakland Port",
+          "planned": "2026-12-24T02:17:00Z",
+          "estimated": "2026-12-30T02:17:00Z",
+          "actual": "",
+          "status": "PENDING",
+          "source": "SYNTHETIC_FORECAST",
+          "updated": "2026-12-24T07:17:00Z",
+          "zone": "UTC",
+          "order": 0,
+          "eventCode": "CUSTOMS_CLEARED",
+          "locationId": "USOAK",
+          "recordKind": "scenario"
+        },
+        {
+          "name": "DEPART_ORIGIN",
+          "location": "Shanghai, CN",
+          "planned": "2026-11-21 16:17:00",
+          "estimated": "2026-11-21 16:17:00",
+          "actual": "2026-12-01 02:17:00",
+          "status": "REPORTED",
+          "source": "POC_SYNTHETIC",
+          "updated": "2026-12-01 02:17:00",
+          "zone": "UTC",
+          "order": 1,
+          "eventCode": "DEPART_ORIGIN",
+          "locationId": "CNSHA",
+          "recordKind": "EM"
+        }
+      ],
+      "evidence": [
+        {
+          "description": "En route - synthetic",
+          "location": "Shanghai, CN",
+          "source": "BMLU",
+          "occurred": "2026-12-24 07:52:00",
+          "received": "2026-12-24 07:52:00",
+          "zone": "UTC"
+        }
+      ],
+      "ports": [
+        "CNSHA Shanghai port",
+        "USOAK Oakland port"
+      ],
+      "sourceEtas": [
+        {
+          "source": "ECC",
+          "value": "2026-12-25T02:17:00Z",
+          "timeKind": "PLANNED",
+          "scope": "DC_ARRIVAL",
+          "received": "2026-12-11T02:17:00Z",
+          "zone": "UTC",
+          "scenarioId": "SC06",
+          "reference": "ECC-0002000006",
+          "derived": false,
+          "stale": null,
+          "reason": ""
+        },
+        {
+          "source": "SAP_EM",
+          "value": "2026-12-31T02:17:00Z",
+          "timeKind": "ESTIMATED",
+          "scope": "DC_ARRIVAL",
+          "received": "2026-12-24T07:52:00Z",
+          "zone": "UTC",
+          "scenarioId": "SC06",
+          "reference": "SAP_EM-0002000006",
+          "derived": false,
+          "stale": false,
+          "reason": ""
+        },
+        {
+          "source": "FORWARDER",
+          "value": "2026-12-31T02:17:00Z",
+          "timeKind": "ESTIMATED",
+          "scope": "DC_ARRIVAL",
+          "received": "2026-12-24T07:52:00Z",
+          "zone": "UTC",
+          "scenarioId": "SC06",
+          "reference": "FORWARDER-0002000006",
+          "derived": false,
+          "stale": false,
+          "reason": ""
+        },
+        {
+          "source": "JDA_DERIVED",
+          "value": "2026-12-24T00:00:00Z",
+          "timeKind": "DERIVED_PLANNING_DATE",
+          "scope": "DC_ARRIVAL",
+          "received": "2026-12-24T07:17:00Z",
+          "zone": "UTC",
+          "scenarioId": "SC06",
+          "reference": "Synthetic calendar-day derivation from LT000002; planned, not direct JDA ETA.",
+          "derived": true,
+          "stale": null,
+          "reason": ""
+        }
+      ],
+      "referenceTime": "2026-12-24T08:17:00Z"
+    },
+    "0002000004": {
+      "legs": [
+        {
+          "sequence": 1,
+          "type": "LINEHAUL",
+          "from": "Shanghai Port",
+          "to": "Oakland Port",
+          "mode": "OCEAN",
+          "status": "IN_TRANSIT",
+          "plannedDeparture": "2026-12-01T02:17:00Z",
+          "actualDeparture": "2026-12-01T02:17:00Z",
+          "planned": "2026-12-23T02:17:00Z",
+          "estimated": "2026-12-29T02:17:00Z",
+          "actual": "",
+          "updated": "2026-12-24T07:17:00Z",
+          "fromLocation": {
+            "name": "Shanghai Port",
+            "latitude": 31.2304,
+            "longitude": 121.4737,
+            "timezone": "Asia/Shanghai",
+            "provenance": "City-level approximate; not an actual facility"
+          },
+          "toLocation": {
+            "name": "Oakland Port",
+            "latitude": 37.8044,
+            "longitude": -122.2712,
+            "timezone": "America/Los_Angeles",
+            "provenance": "City-level approximate; not an actual facility"
+          }
+        },
+        {
+          "sequence": 2,
+          "type": "CUSTOMS_HANDLING",
+          "from": "Oakland Port",
+          "to": "Oakland Port",
+          "mode": "HANDLING",
+          "status": "PENDING",
+          "plannedDeparture": "2026-12-23T02:17:00Z",
+          "actualDeparture": "",
+          "planned": "2026-12-24T02:17:00Z",
+          "estimated": "2026-12-30T02:17:00Z",
+          "actual": "",
+          "updated": "2026-12-24T07:17:00Z",
+          "fromLocation": {
+            "name": "Oakland Port",
+            "latitude": 37.8044,
+            "longitude": -122.2712,
+            "timezone": "America/Los_Angeles",
+            "provenance": "City-level approximate; not an actual facility"
+          },
+          "toLocation": {
+            "name": "Oakland Port",
+            "latitude": 37.8044,
+            "longitude": -122.2712,
+            "timezone": "America/Los_Angeles",
+            "provenance": "City-level approximate; not an actual facility"
+          }
+        },
+        {
+          "sequence": 3,
+          "type": "INLAND",
+          "from": "Oakland Port",
+          "to": "Reno DC",
+          "mode": "ROAD",
+          "status": "PENDING",
+          "plannedDeparture": "2026-12-24T02:17:00Z",
+          "actualDeparture": "",
+          "planned": "2026-12-25T02:17:00Z",
+          "estimated": "2026-12-31T02:17:00Z",
+          "actual": "",
+          "updated": "2026-12-24T07:17:00Z",
+          "fromLocation": {
+            "name": "Oakland Port",
+            "latitude": 37.8044,
+            "longitude": -122.2712,
+            "timezone": "America/Los_Angeles",
+            "provenance": "City-level approximate; not an actual facility"
+          },
+          "toLocation": {
+            "name": "Reno DC",
+            "latitude": 39.5296,
+            "longitude": -119.8138,
+            "timezone": "America/Los_Angeles",
+            "provenance": "City-level approximate; not an actual facility"
+          }
+        }
+      ],
+      "milestones": [
+        {
+          "name": "Customs Cleared",
+          "location": "Oakland Port",
+          "planned": "2026-12-24T02:17:00Z",
+          "estimated": "2026-12-30T02:17:00Z",
+          "actual": "",
+          "status": "PENDING",
+          "source": "SYNTHETIC_FORECAST",
+          "updated": "2026-12-24T07:17:00Z",
+          "zone": "UTC",
+          "order": 0,
+          "eventCode": "CUSTOMS_CLEARED",
+          "locationId": "USOAK",
+          "recordKind": "scenario"
+        },
+        {
+          "name": "DEPART_ORIGIN",
+          "location": "Shanghai, CN",
+          "planned": "2026-11-21 16:17:00",
+          "estimated": "2026-11-21 16:17:00",
+          "actual": "2026-12-01 02:17:00",
+          "status": "REPORTED",
+          "source": "POC_SYNTHETIC",
+          "updated": "2026-12-01 02:17:00",
+          "zone": "UTC",
+          "order": 1,
+          "eventCode": "DEPART_ORIGIN",
+          "locationId": "CNSHA",
+          "recordKind": "EM"
+        }
+      ],
+      "evidence": [
+        {
+          "description": "En route - synthetic",
+          "location": "Shanghai, CN",
+          "source": "BMLU",
+          "occurred": "2026-12-24 07:42:00",
+          "received": "2026-12-24 07:42:00",
+          "zone": "UTC"
+        }
+      ],
+      "ports": [
+        "CNSHA Shanghai port",
+        "USOAK Oakland port"
+      ],
+      "sourceEtas": [
+        {
+          "source": "ECC",
+          "value": "2026-12-25T02:17:00Z",
+          "timeKind": "PLANNED",
+          "scope": "DC_ARRIVAL",
+          "received": "2026-12-11T02:17:00Z",
+          "zone": "UTC",
+          "scenarioId": "SC04",
+          "reference": "ECC-0002000004",
+          "derived": false,
+          "stale": null,
+          "reason": ""
+        },
+        {
+          "source": "SAP_EM",
+          "value": "2026-12-31T02:17:00Z",
+          "timeKind": "ESTIMATED",
+          "scope": "DC_ARRIVAL",
+          "received": "2026-12-24T07:42:00Z",
+          "zone": "UTC",
+          "scenarioId": "SC04",
+          "reference": "SAP_EM-0002000004",
+          "derived": false,
+          "stale": false,
+          "reason": ""
+        },
+        {
+          "source": "FORWARDER",
+          "value": "2026-12-31T02:17:00Z",
+          "timeKind": "ESTIMATED",
+          "scope": "DC_ARRIVAL",
+          "received": "2026-12-24T07:42:00Z",
+          "zone": "UTC",
+          "scenarioId": "SC04",
+          "reference": "FORWARDER-0002000004",
+          "derived": false,
+          "stale": false,
+          "reason": ""
+        },
+        {
+          "source": "JDA_DERIVED",
+          "value": "2026-12-24T00:00:00Z",
+          "timeKind": "DERIVED_PLANNING_DATE",
+          "scope": "DC_ARRIVAL",
+          "received": "2026-12-24T07:17:00Z",
+          "zone": "UTC",
+          "scenarioId": "SC04",
+          "reference": "Synthetic calendar-day derivation from LT000002; planned, not direct JDA ETA.",
+          "derived": true,
+          "stale": null,
+          "reason": ""
+        }
+      ],
+      "referenceTime": "2026-12-24T08:17:00Z"
     },
     "0002000001": {
       "legs": [
@@ -337,10 +751,10 @@
           "status": "COMPLETED",
           "plannedDeparture": "2026-11-30T10:00:00Z",
           "actualDeparture": "2026-11-30T10:00:00Z",
-          "planned": "2026-12-24T02:35:33Z",
-          "estimated": "2026-12-24T02:35:33Z",
-          "actual": "2026-12-24T02:35:33Z",
-          "updated": "2026-12-24T02:35:33Z",
+          "planned": "2026-12-24T09:10:01Z",
+          "estimated": "2026-12-24T09:10:01Z",
+          "actual": "2026-12-24T09:10:01Z",
+          "updated": "2026-12-24T09:10:01Z",
           "fromLocation": {
             "name": "Shanghai Port",
             "latitude": 31.2304,
@@ -363,12 +777,12 @@
           "to": "Oakland Port",
           "mode": "HANDLING",
           "status": "COMPLETED",
-          "plannedDeparture": "2026-12-24T02:35:33Z",
-          "actualDeparture": "2026-12-24T02:35:33Z",
-          "planned": "2026-12-24T03:05:33Z",
-          "estimated": "2026-12-24T03:05:33Z",
-          "actual": "2026-12-24T03:05:33Z",
-          "updated": "2026-12-24T03:05:33Z",
+          "plannedDeparture": "2026-12-24T09:10:01Z",
+          "actualDeparture": "2026-12-24T09:10:01Z",
+          "planned": "2026-12-24T09:40:01Z",
+          "estimated": "2026-12-24T09:40:01Z",
+          "actual": "2026-12-24T09:40:01Z",
+          "updated": "2026-12-24T09:40:01Z",
           "fromLocation": {
             "name": "Oakland Port",
             "latitude": 37.8044,
@@ -391,12 +805,12 @@
           "to": "Reno DC",
           "mode": "ROAD",
           "status": "PENDING",
-          "plannedDeparture": "2026-12-24T03:45:33Z",
+          "plannedDeparture": "2026-12-24T10:20:01Z",
           "actualDeparture": "",
-          "planned": "2026-12-24T09:45:33Z",
-          "estimated": "2026-12-24T09:45:33Z",
+          "planned": "2026-12-24T16:20:01Z",
+          "estimated": "2026-12-24T16:20:01Z",
           "actual": "",
-          "updated": "2026-12-24T03:20:33Z",
+          "updated": "2026-12-24T09:55:01Z",
           "fromLocation": {
             "name": "Oakland Port",
             "latitude": 37.8044,
@@ -417,62 +831,77 @@
         {
           "name": "Customs Cleared",
           "location": "Oakland Port",
-          "planned": "2026-12-24T03:05:33Z",
-          "estimated": "2026-12-24T03:05:33Z",
-          "actual": "2026-12-24T03:05:33Z",
+          "planned": "2026-12-24T09:40:01Z",
+          "estimated": "2026-12-24T09:40:01Z",
+          "actual": "2026-12-24T09:40:01Z",
           "status": "REPORTED",
           "source": "POC_SYNTHETIC",
-          "updated": "2026-12-24T03:05:33Z",
+          "updated": "2026-12-24T09:40:01Z",
           "zone": "UTC",
-          "order": 0
+          "order": 0,
+          "eventCode": "CUSTOMS_CLEARED",
+          "locationId": "USOAK",
+          "recordKind": "scenario"
         },
         {
-          "name": "DEPART_ORIGIN",
-          "location": "Shanghai, CN",
-          "planned": "2026-11-30T10:00",
-          "estimated": "2026-11-30T10:00",
-          "actual": "2026-11-30T10:00",
+          "name": "DEPART_ORIGIN - synthetic POC",
+          "location": "CNSHA",
+          "planned": "2026-11-30T10:00:00",
+          "estimated": "2026-11-30T10:00:00",
+          "actual": "2026-11-30T10:00:00",
           "status": "REPORTED",
           "source": "POC_SYNTHETIC",
-          "updated": "2026-11-30T10:00",
+          "updated": "2026-11-30T10:00:00",
           "zone": "UTC",
-          "order": 1
+          "order": 1,
+          "eventCode": "DEPART_ORIGIN",
+          "locationId": "CNSHA",
+          "recordKind": "EM"
         },
         {
-          "name": "ARRIVE_PORT",
+          "name": "ARRIVE_PORT - synthetic POC",
           "location": "USOAK",
-          "planned": "2026-12-24T02:35",
-          "estimated": "2026-12-24T02:35",
-          "actual": "2026-12-24T02:35",
+          "planned": "2026-12-24T09:10:01",
+          "estimated": "2026-12-24T09:10:01",
+          "actual": "2026-12-24T09:10:01",
           "status": "REPORTED",
           "source": "POC_SYNTHETIC",
-          "updated": "2026-12-24T02:35",
+          "updated": "2026-12-24T09:10:01",
           "zone": "UTC",
-          "order": 2
+          "order": 2,
+          "eventCode": "ARRIVE_PORT",
+          "locationId": "USOAK",
+          "recordKind": "EM"
         },
         {
-          "name": "ARRIVED_DC",
-          "location": "Reno DC",
-          "planned": "2026-12-24T09:45",
-          "estimated": "2026-12-24T09:45",
+          "name": "CUSTOMS_CLEARED - synthetic POC",
+          "location": "USOAK",
+          "planned": "2026-12-24T09:40:01",
+          "estimated": "2026-12-24T09:40:01",
+          "actual": "2026-12-24T09:40:01",
+          "status": "REPORTED",
+          "source": "POC_SYNTHETIC",
+          "updated": "2026-12-24T09:40:01",
+          "zone": "UTC",
+          "order": 3,
+          "eventCode": "CUSTOMS_CLEARED",
+          "locationId": "USOAK",
+          "recordKind": "EM"
+        },
+        {
+          "name": "ARRIVED_DC - synthetic POC",
+          "location": "USRENO",
+          "planned": "2026-12-24T16:20:01",
+          "estimated": "2026-12-24T16:20:01",
           "actual": "",
           "status": "PLANNED",
           "source": "POC_SYNTHETIC",
-          "updated": "2026-12-24T03:20",
+          "updated": "2026-12-24T09:55:01",
           "zone": "UTC",
-          "order": 3
-        },
-        {
-          "name": "Inland road departure - planned synthetic",
-          "location": "Oakland Port",
-          "planned": "2026-12-24T03:45",
-          "estimated": "2026-12-24T03:45",
-          "actual": "",
-          "status": "PLANNED",
-          "source": "POC_SYNTHETIC",
-          "updated": "2026-12-24T03:20",
-          "zone": "UTC",
-          "order": 4
+          "order": 4,
+          "eventCode": "ARRIVED_DC",
+          "locationId": "USRENO",
+          "recordKind": "EM"
         }
       ],
       "evidence": [
@@ -480,8 +909,8 @@
           "description": "Arrived at pickup location - synthetic",
           "location": "Oakland Port (synthetic)",
           "source": "BMLU",
-          "occurred": "2026-12-24T03:20",
-          "received": "2026-12-24T03:20",
+          "occurred": "2026-12-24T09:55:01",
+          "received": "2026-12-24T09:55:01",
           "zone": "UTC"
         }
       ],
@@ -492,10 +921,10 @@
       "sourceEtas": [
         {
           "source": "ECC",
-          "value": "2026-12-24T09:45:33Z",
+          "value": "2026-12-24T16:20:01Z",
           "timeKind": "PLANNED",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T03:25:33Z",
+          "received": "2026-12-23T10:00:01Z",
           "zone": "UTC",
           "scenarioId": "SC01",
           "reference": "ECC-0002000001",
@@ -505,10 +934,10 @@
         },
         {
           "source": "SAP_EM",
-          "value": "2026-12-24T09:45:33Z",
+          "value": "2026-12-24T16:20:01Z",
           "timeKind": "ESTIMATED",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-24T03:20:33Z",
+          "received": "2026-12-24T09:55:01Z",
           "zone": "UTC",
           "scenarioId": "SC01",
           "reference": "SAP_EM-0002000001",
@@ -518,10 +947,10 @@
         },
         {
           "source": "FORWARDER",
-          "value": "2026-12-24T09:45:33Z",
+          "value": "2026-12-24T16:20:01Z",
           "timeKind": "ESTIMATED",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-24T03:20:33Z",
+          "received": "2026-12-24T09:55:01Z",
           "zone": "UTC",
           "scenarioId": "SC01",
           "reference": "FORWARDER-0002000001",
@@ -534,171 +963,18 @@
           "value": "2026-12-24T10:00:00Z",
           "timeKind": "DERIVED_PLANNING_DATE",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-24T03:20:33Z",
+          "received": "2026-12-24T09:55:01Z",
           "zone": "UTC",
           "scenarioId": "SC01",
-          "reference": "Calendar-day ship date + effective JDA lead time; provisional POC logic; see JDA_LeadTimes",
+          "reference": "Synthetic calendar-day derivation from LT000002; planned, not direct JDA ETA.",
           "derived": true,
           "stale": null,
           "reason": ""
         }
       ],
-      "referenceTime": "2026-12-24T03:25:33Z"
+      "referenceTime": "2026-12-24T10:00:01Z"
     },
-    "0001001599": {
-      "legs": [],
-      "milestones": [
-        {
-          "name": "Picked up at supplier",
-          "location": "Sierra Norte Metales S.A. de C.V., Monterrey, MX",
-          "planned": "2026-12-09 15:30:00",
-          "estimated": "2026-12-09 15:30:00",
-          "actual": "2026-12-19 01:30:00",
-          "status": "REPORTED",
-          "source": "SUPPLIER_PORTAL",
-          "updated": "2026-12-19 02:18:00",
-          "zone": "destination local",
-          "order": 1
-        },
-        {
-          "name": "Departed origin (port / airport / shipper)",
-          "location": "Sierra Norte Metales S.A. de C.V., Monterrey, MX",
-          "planned": "2026-12-09 18:22:00",
-          "estimated": "2026-12-09 18:22:00",
-          "actual": "2026-12-19 05:56:00",
-          "status": "REPORTED",
-          "source": "FORWARDER_PORTAL",
-          "updated": "2026-12-19 06:10:00",
-          "zone": "destination local",
-          "order": 2
-        },
-        {
-          "name": "Arrived at border crossing",
-          "location": "Laredo, TX border crossing",
-          "planned": "2026-12-10 13:05:00",
-          "estimated": "2026-12-10 14:39:00",
-          "actual": "2026-12-20 10:47:00",
-          "status": "REPORTED",
-          "source": "FORWARDER_PORTAL",
-          "updated": "2026-12-20 17:31:00",
-          "zone": "destination local",
-          "order": 3
-        },
-        {
-          "name": "Out for delivery to DC",
-          "location": "Atlanta, GA",
-          "planned": "2026-12-12 06:51:00",
-          "estimated": "2026-12-12 18:32:00",
-          "actual": "2026-12-23 03:08:00",
-          "status": "REPORTED",
-          "source": "CARRIER_EDI",
-          "updated": "2026-12-23 03:29:00",
-          "zone": "destination local",
-          "order": 5
-        }
-      ],
-      "evidence": [
-        {
-          "description": "En Route to Delivery Location",
-          "location": "Atlanta, GA",
-          "source": "KSTR",
-          "occurred": "2026-12-23 08:47:00",
-          "received": "2026-12-23 09:12:00",
-          "zone": "destination local"
-        },
-        {
-          "description": "En Route to Delivery Location",
-          "location": "Laredo, TX border crossing",
-          "source": "KSTR",
-          "occurred": "2026-12-22 23:16:00",
-          "received": "2026-12-22 23:42:00",
-          "zone": "destination local"
-        },
-        {
-          "description": "En Route to Delivery Location",
-          "location": "Laredo, TX border crossing",
-          "source": "KSTR",
-          "occurred": "2026-12-22 16:35:00",
-          "received": "2026-12-22 16:56:00",
-          "zone": "destination local"
-        },
-        {
-          "description": "En Route to Delivery Location",
-          "location": "Laredo, TX border crossing",
-          "source": "KSTR",
-          "occurred": "2026-12-22 11:23:00",
-          "received": "2026-12-22 12:52:00",
-          "zone": "destination local"
-        },
-        {
-          "description": "En Route to Delivery Location",
-          "location": "Laredo, TX border crossing",
-          "source": "KSTR",
-          "occurred": "2026-12-22 01:14:00",
-          "received": "2026-12-22 01:39:00",
-          "zone": "destination local"
-        }
-      ],
-      "ports": [
-        "Laredo, TX border crossing"
-      ],
-      "sourceEtas": [
-        {
-          "source": "ECC",
-          "value": "2026-12-21",
-          "timeKind": "PLANNED",
-          "scope": "Shipment destination",
-          "received": "",
-          "zone": "date only",
-          "scenarioId": "",
-          "reference": "",
-          "derived": false,
-          "stale": null,
-          "reason": ""
-        },
-        {
-          "source": "SAP_EM",
-          "value": "",
-          "timeKind": "",
-          "scope": "",
-          "received": "",
-          "zone": "",
-          "scenarioId": "",
-          "reference": "",
-          "derived": false,
-          "stale": null,
-          "reason": ""
-        },
-        {
-          "source": "FORWARDER",
-          "value": "",
-          "timeKind": "",
-          "scope": "",
-          "received": "",
-          "zone": "",
-          "scenarioId": "",
-          "reference": "",
-          "derived": false,
-          "stale": null,
-          "reason": ""
-        },
-        {
-          "source": "JDA_DERIVED",
-          "value": "",
-          "timeKind": "",
-          "scope": "",
-          "received": "",
-          "zone": "",
-          "scenarioId": "",
-          "reference": "",
-          "derived": true,
-          "stale": null,
-          "reason": ""
-        }
-      ],
-      "referenceTime": ""
-    },
-    "0002000006": {
+    "0002000002": {
       "legs": [
         {
           "sequence": 1,
@@ -707,12 +983,12 @@
           "to": "Oakland Port",
           "mode": "OCEAN",
           "status": "IN_TRANSIT",
-          "plannedDeparture": "2026-11-30T10:00:00Z",
-          "actualDeparture": "2026-11-30T10:00:00Z",
-          "planned": "2026-12-22T10:00:00Z",
-          "estimated": "2026-12-28T10:00:00Z",
+          "plannedDeparture": "2026-12-01T02:17:00Z",
+          "actualDeparture": "2026-12-01T02:17:00Z",
+          "planned": "2026-12-23T02:17:00Z",
+          "estimated": "2026-12-29T02:17:00Z",
           "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
+          "updated": "2026-12-24T07:17:00Z",
           "fromLocation": {
             "name": "Shanghai Port",
             "latitude": 31.2304,
@@ -735,12 +1011,12 @@
           "to": "Oakland Port",
           "mode": "HANDLING",
           "status": "PENDING",
-          "plannedDeparture": "2026-12-22T10:00:00Z",
+          "plannedDeparture": "2026-12-23T02:17:00Z",
           "actualDeparture": "",
-          "planned": "2026-12-23T10:00:00Z",
-          "estimated": "2026-12-29T10:00:00Z",
+          "planned": "2026-12-24T02:17:00Z",
+          "estimated": "2026-12-30T02:17:00Z",
           "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
+          "updated": "2026-12-24T07:17:00Z",
           "fromLocation": {
             "name": "Oakland Port",
             "latitude": 37.8044,
@@ -763,12 +1039,12 @@
           "to": "Reno DC",
           "mode": "ROAD",
           "status": "PENDING",
-          "plannedDeparture": "2026-12-23T10:00:00Z",
+          "plannedDeparture": "2026-12-24T02:17:00Z",
           "actualDeparture": "",
-          "planned": "2026-12-24T10:00:00Z",
-          "estimated": "2026-12-30T10:00:00Z",
+          "planned": "2026-12-25T02:17:00Z",
+          "estimated": "2026-12-31T02:17:00Z",
           "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
+          "updated": "2026-12-24T07:17:00Z",
           "fromLocation": {
             "name": "Oakland Port",
             "latitude": 37.8044,
@@ -789,26 +1065,32 @@
         {
           "name": "Customs Cleared",
           "location": "Oakland Port",
-          "planned": "2026-12-23T10:00:00Z",
-          "estimated": "2026-12-29T10:00:00Z",
+          "planned": "2026-12-24T02:17:00Z",
+          "estimated": "2026-12-30T02:17:00Z",
           "actual": "",
           "status": "PENDING",
           "source": "SYNTHETIC_FORECAST",
-          "updated": "2026-12-23T15:00:00Z",
+          "updated": "2026-12-24T07:17:00Z",
           "zone": "UTC",
-          "order": 0
+          "order": 0,
+          "eventCode": "CUSTOMS_CLEARED",
+          "locationId": "USOAK",
+          "recordKind": "scenario"
         },
         {
           "name": "DEPART_ORIGIN",
           "location": "Shanghai, CN",
-          "planned": "2026-11-21 00:00:00",
-          "estimated": "2026-11-21 00:00:00",
-          "actual": "2026-11-30 10:00:00",
+          "planned": "2026-11-21 16:17:00",
+          "estimated": "2026-11-21 16:17:00",
+          "actual": "2026-12-01 02:17:00",
           "status": "REPORTED",
           "source": "POC_SYNTHETIC",
-          "updated": "2026-11-30 10:00:00",
+          "updated": "2026-12-01 02:17:00",
           "zone": "UTC",
-          "order": 1
+          "order": 1,
+          "eventCode": "DEPART_ORIGIN",
+          "locationId": "CNSHA",
+          "recordKind": "EM"
         }
       ],
       "evidence": [
@@ -816,8 +1098,8 @@
           "description": "En route - synthetic",
           "location": "Shanghai, CN",
           "source": "BMLU",
-          "occurred": "2026-12-23 15:35:00",
-          "received": "2026-12-23 15:35:00",
+          "occurred": "2026-12-24 07:27:00",
+          "received": "2026-12-24 07:27:00",
           "zone": "UTC"
         }
       ],
@@ -828,606 +1110,58 @@
       "sourceEtas": [
         {
           "source": "ECC",
-          "value": "2026-12-24T10:00:00Z",
+          "value": "2026-12-25T02:17:00Z",
           "timeKind": "PLANNED",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-10T10:00:00Z",
+          "received": "2026-12-11T02:17:00Z",
           "zone": "UTC",
-          "scenarioId": "SC06",
-          "reference": "ECC-0002000006",
+          "scenarioId": "SC02",
+          "reference": "ECC-0002000002",
           "derived": false,
           "stale": null,
           "reason": ""
         },
         {
           "source": "SAP_EM",
-          "value": "2026-12-30T10:00:00Z",
+          "value": "2026-12-31T02:17:00Z",
           "timeKind": "ESTIMATED",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:35:00Z",
+          "received": "2026-12-24T07:27:00Z",
           "zone": "UTC",
-          "scenarioId": "SC06",
-          "reference": "SAP_EM-0002000006",
+          "scenarioId": "SC02",
+          "reference": "SAP_EM-0002000002",
           "derived": false,
           "stale": false,
           "reason": ""
         },
         {
           "source": "FORWARDER",
-          "value": "2026-12-30T10:00:00Z",
+          "value": "2026-12-31T02:17:00Z",
           "timeKind": "ESTIMATED",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:35:00Z",
+          "received": "2026-12-24T07:27:00Z",
           "zone": "UTC",
-          "scenarioId": "SC06",
-          "reference": "FORWARDER-0002000006",
+          "scenarioId": "SC02",
+          "reference": "FORWARDER-0002000002",
           "derived": false,
           "stale": false,
           "reason": ""
         },
         {
           "source": "JDA_DERIVED",
-          "value": "2026-12-24T10:00:00Z",
+          "value": "2026-12-24T00:00:00Z",
           "timeKind": "DERIVED_PLANNING_DATE",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:00:00Z",
+          "received": "2026-12-24T07:17:00Z",
           "zone": "UTC",
-          "scenarioId": "SC06",
-          "reference": "Calendar-day ship date + effective JDA lead time; provisional POC logic; see JDA_LeadTimes",
+          "scenarioId": "SC02",
+          "reference": "Synthetic calendar-day derivation from LT000002; planned, not direct JDA ETA.",
           "derived": true,
           "stale": null,
           "reason": ""
         }
       ],
-      "referenceTime": "2026-12-23T16:00:00Z"
-    },
-    "0002000004": {
-      "legs": [
-        {
-          "sequence": 1,
-          "type": "LINEHAUL",
-          "from": "Shanghai Port",
-          "to": "Oakland Port",
-          "mode": "OCEAN",
-          "status": "IN_TRANSIT",
-          "plannedDeparture": "2026-11-30T10:00:00Z",
-          "actualDeparture": "2026-11-30T10:00:00Z",
-          "planned": "2026-12-22T10:00:00Z",
-          "estimated": "2026-12-28T10:00:00Z",
-          "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
-          "fromLocation": {
-            "name": "Shanghai Port",
-            "latitude": 31.2304,
-            "longitude": 121.4737,
-            "timezone": "Asia/Shanghai",
-            "provenance": "City-level approximate; not an actual facility"
-          },
-          "toLocation": {
-            "name": "Oakland Port",
-            "latitude": 37.8044,
-            "longitude": -122.2712,
-            "timezone": "America/Los_Angeles",
-            "provenance": "City-level approximate; not an actual facility"
-          }
-        },
-        {
-          "sequence": 2,
-          "type": "CUSTOMS_HANDLING",
-          "from": "Oakland Port",
-          "to": "Oakland Port",
-          "mode": "HANDLING",
-          "status": "PENDING",
-          "plannedDeparture": "2026-12-22T10:00:00Z",
-          "actualDeparture": "",
-          "planned": "2026-12-23T10:00:00Z",
-          "estimated": "2026-12-29T10:00:00Z",
-          "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
-          "fromLocation": {
-            "name": "Oakland Port",
-            "latitude": 37.8044,
-            "longitude": -122.2712,
-            "timezone": "America/Los_Angeles",
-            "provenance": "City-level approximate; not an actual facility"
-          },
-          "toLocation": {
-            "name": "Oakland Port",
-            "latitude": 37.8044,
-            "longitude": -122.2712,
-            "timezone": "America/Los_Angeles",
-            "provenance": "City-level approximate; not an actual facility"
-          }
-        },
-        {
-          "sequence": 3,
-          "type": "INLAND",
-          "from": "Oakland Port",
-          "to": "Reno DC",
-          "mode": "ROAD",
-          "status": "PENDING",
-          "plannedDeparture": "2026-12-23T10:00:00Z",
-          "actualDeparture": "",
-          "planned": "2026-12-24T10:00:00Z",
-          "estimated": "2026-12-30T10:00:00Z",
-          "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
-          "fromLocation": {
-            "name": "Oakland Port",
-            "latitude": 37.8044,
-            "longitude": -122.2712,
-            "timezone": "America/Los_Angeles",
-            "provenance": "City-level approximate; not an actual facility"
-          },
-          "toLocation": {
-            "name": "Reno DC",
-            "latitude": 39.5296,
-            "longitude": -119.8138,
-            "timezone": "America/Los_Angeles",
-            "provenance": "City-level approximate; not an actual facility"
-          }
-        }
-      ],
-      "milestones": [
-        {
-          "name": "Customs Cleared",
-          "location": "Oakland Port",
-          "planned": "2026-12-23T10:00:00Z",
-          "estimated": "2026-12-29T10:00:00Z",
-          "actual": "",
-          "status": "PENDING",
-          "source": "SYNTHETIC_FORECAST",
-          "updated": "2026-12-23T15:00:00Z",
-          "zone": "UTC",
-          "order": 0
-        },
-        {
-          "name": "DEPART_ORIGIN",
-          "location": "Shanghai, CN",
-          "planned": "2026-11-21 00:00:00",
-          "estimated": "2026-11-21 00:00:00",
-          "actual": "2026-11-30 10:00:00",
-          "status": "REPORTED",
-          "source": "POC_SYNTHETIC",
-          "updated": "2026-11-30 10:00:00",
-          "zone": "UTC",
-          "order": 1
-        }
-      ],
-      "evidence": [
-        {
-          "description": "En route - synthetic",
-          "location": "Shanghai, CN",
-          "source": "BMLU",
-          "occurred": "2026-12-23 15:25:00",
-          "received": "2026-12-23 15:25:00",
-          "zone": "UTC"
-        }
-      ],
-      "ports": [
-        "CNSHA Shanghai port",
-        "USOAK Oakland port"
-      ],
-      "sourceEtas": [
-        {
-          "source": "ECC",
-          "value": "2026-12-24T10:00:00Z",
-          "timeKind": "PLANNED",
-          "scope": "DC_ARRIVAL",
-          "received": "2026-12-10T10:00:00Z",
-          "zone": "UTC",
-          "scenarioId": "SC04",
-          "reference": "ECC-0002000004",
-          "derived": false,
-          "stale": null,
-          "reason": ""
-        },
-        {
-          "source": "SAP_EM",
-          "value": "2026-12-30T10:00:00Z",
-          "timeKind": "ESTIMATED",
-          "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:25:00Z",
-          "zone": "UTC",
-          "scenarioId": "SC04",
-          "reference": "SAP_EM-0002000004",
-          "derived": false,
-          "stale": false,
-          "reason": ""
-        },
-        {
-          "source": "FORWARDER",
-          "value": "2026-12-30T10:00:00Z",
-          "timeKind": "ESTIMATED",
-          "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:25:00Z",
-          "zone": "UTC",
-          "scenarioId": "SC04",
-          "reference": "FORWARDER-0002000004",
-          "derived": false,
-          "stale": false,
-          "reason": ""
-        },
-        {
-          "source": "JDA_DERIVED",
-          "value": "2026-12-24T10:00:00Z",
-          "timeKind": "DERIVED_PLANNING_DATE",
-          "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:00:00Z",
-          "zone": "UTC",
-          "scenarioId": "SC04",
-          "reference": "Calendar-day ship date + effective JDA lead time; provisional POC logic; see JDA_LeadTimes",
-          "derived": true,
-          "stale": null,
-          "reason": ""
-        }
-      ],
-      "referenceTime": "2026-12-23T16:00:00Z"
-    },
-    "0002000005": {
-      "legs": [
-        {
-          "sequence": 1,
-          "type": "LINEHAUL",
-          "from": "Shanghai Port",
-          "to": "Oakland Port",
-          "mode": "OCEAN",
-          "status": "IN_TRANSIT",
-          "plannedDeparture": "2026-11-30T10:00:00Z",
-          "actualDeparture": "2026-11-30T10:00:00Z",
-          "planned": "2026-12-22T10:00:00Z",
-          "estimated": "2026-12-28T10:00:00Z",
-          "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
-          "fromLocation": {
-            "name": "Shanghai Port",
-            "latitude": 31.2304,
-            "longitude": 121.4737,
-            "timezone": "Asia/Shanghai",
-            "provenance": "City-level approximate; not an actual facility"
-          },
-          "toLocation": {
-            "name": "Oakland Port",
-            "latitude": 37.8044,
-            "longitude": -122.2712,
-            "timezone": "America/Los_Angeles",
-            "provenance": "City-level approximate; not an actual facility"
-          }
-        },
-        {
-          "sequence": 2,
-          "type": "CUSTOMS_HANDLING",
-          "from": "Oakland Port",
-          "to": "Oakland Port",
-          "mode": "HANDLING",
-          "status": "PENDING",
-          "plannedDeparture": "2026-12-22T10:00:00Z",
-          "actualDeparture": "",
-          "planned": "2026-12-23T10:00:00Z",
-          "estimated": "2026-12-29T10:00:00Z",
-          "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
-          "fromLocation": {
-            "name": "Oakland Port",
-            "latitude": 37.8044,
-            "longitude": -122.2712,
-            "timezone": "America/Los_Angeles",
-            "provenance": "City-level approximate; not an actual facility"
-          },
-          "toLocation": {
-            "name": "Oakland Port",
-            "latitude": 37.8044,
-            "longitude": -122.2712,
-            "timezone": "America/Los_Angeles",
-            "provenance": "City-level approximate; not an actual facility"
-          }
-        },
-        {
-          "sequence": 3,
-          "type": "INLAND",
-          "from": "Oakland Port",
-          "to": "Reno DC",
-          "mode": "ROAD",
-          "status": "PENDING",
-          "plannedDeparture": "2026-12-23T10:00:00Z",
-          "actualDeparture": "",
-          "planned": "2026-12-24T10:00:00Z",
-          "estimated": "2026-12-30T10:00:00Z",
-          "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
-          "fromLocation": {
-            "name": "Oakland Port",
-            "latitude": 37.8044,
-            "longitude": -122.2712,
-            "timezone": "America/Los_Angeles",
-            "provenance": "City-level approximate; not an actual facility"
-          },
-          "toLocation": {
-            "name": "Reno DC",
-            "latitude": 39.5296,
-            "longitude": -119.8138,
-            "timezone": "America/Los_Angeles",
-            "provenance": "City-level approximate; not an actual facility"
-          }
-        }
-      ],
-      "milestones": [
-        {
-          "name": "Customs Cleared",
-          "location": "Oakland Port",
-          "planned": "2026-12-23T10:00:00Z",
-          "estimated": "2026-12-29T10:00:00Z",
-          "actual": "",
-          "status": "PENDING",
-          "source": "SYNTHETIC_FORECAST",
-          "updated": "2026-12-23T15:00:00Z",
-          "zone": "UTC",
-          "order": 0
-        },
-        {
-          "name": "DEPART_ORIGIN",
-          "location": "Shanghai, CN",
-          "planned": "2026-11-21 00:00:00",
-          "estimated": "2026-11-21 00:00:00",
-          "actual": "2026-11-30 10:00:00",
-          "status": "REPORTED",
-          "source": "POC_SYNTHETIC",
-          "updated": "2026-11-30 10:00:00",
-          "zone": "UTC",
-          "order": 1
-        }
-      ],
-      "evidence": [
-        {
-          "description": "En route - synthetic",
-          "location": "Shanghai, CN",
-          "source": "BMLU",
-          "occurred": "2026-12-23 15:30:00",
-          "received": "2026-12-23 15:30:00",
-          "zone": "UTC"
-        }
-      ],
-      "ports": [
-        "CNSHA Shanghai port",
-        "USOAK Oakland port"
-      ],
-      "sourceEtas": [
-        {
-          "source": "ECC",
-          "value": "2026-12-24T10:00:00Z",
-          "timeKind": "PLANNED",
-          "scope": "DC_ARRIVAL",
-          "received": "2026-12-10T10:00:00Z",
-          "zone": "UTC",
-          "scenarioId": "SC05",
-          "reference": "ECC-0002000005",
-          "derived": false,
-          "stale": null,
-          "reason": ""
-        },
-        {
-          "source": "SAP_EM",
-          "value": "2026-12-30T10:00:00Z",
-          "timeKind": "ESTIMATED",
-          "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:30:00Z",
-          "zone": "UTC",
-          "scenarioId": "SC05",
-          "reference": "SAP_EM-0002000005",
-          "derived": false,
-          "stale": false,
-          "reason": ""
-        },
-        {
-          "source": "FORWARDER",
-          "value": "2026-12-30T10:00:00Z",
-          "timeKind": "ESTIMATED",
-          "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:30:00Z",
-          "zone": "UTC",
-          "scenarioId": "SC05",
-          "reference": "FORWARDER-0002000005",
-          "derived": false,
-          "stale": false,
-          "reason": ""
-        },
-        {
-          "source": "JDA_DERIVED",
-          "value": "2026-12-24T10:00:00Z",
-          "timeKind": "DERIVED_PLANNING_DATE",
-          "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:00:00Z",
-          "zone": "UTC",
-          "scenarioId": "SC05",
-          "reference": "Calendar-day ship date + effective JDA lead time; provisional POC logic; see JDA_LeadTimes",
-          "derived": true,
-          "stale": null,
-          "reason": ""
-        }
-      ],
-      "referenceTime": "2026-12-23T16:00:00Z"
-    },
-    "0002000007": {
-      "legs": [
-        {
-          "sequence": 1,
-          "type": "LINEHAUL",
-          "from": "Monterrey",
-          "to": "Laredo",
-          "mode": "ROAD",
-          "status": "IN_TRANSIT",
-          "plannedDeparture": "2026-12-20T10:00:00Z",
-          "actualDeparture": "2026-12-20T10:00:00Z",
-          "planned": "2026-12-24T10:00:00Z",
-          "estimated": "2026-12-25T10:00:00Z",
-          "actual": "",
-          "updated": "2026-12-20T14:00:00Z",
-          "fromLocation": {
-            "name": "Monterrey",
-            "latitude": 25.6866,
-            "longitude": -100.3161,
-            "timezone": "America/Monterrey",
-            "provenance": "City-level approximate; not an actual facility"
-          },
-          "toLocation": {
-            "name": "Laredo",
-            "latitude": 27.5036,
-            "longitude": -99.5075,
-            "timezone": "America/Chicago",
-            "provenance": "City-level approximate; not an actual facility"
-          }
-        },
-        {
-          "sequence": 2,
-          "type": "CUSTOMS_HANDLING",
-          "from": "Laredo",
-          "to": "Laredo",
-          "mode": "HANDLING",
-          "status": "PENDING",
-          "plannedDeparture": "2026-12-24T10:00:00Z",
-          "actualDeparture": "",
-          "planned": "2026-12-25T10:00:00Z",
-          "estimated": "2026-12-26T10:00:00Z",
-          "actual": "",
-          "updated": "2026-12-20T14:00:00Z",
-          "fromLocation": {
-            "name": "Laredo",
-            "latitude": 27.5036,
-            "longitude": -99.5075,
-            "timezone": "America/Chicago",
-            "provenance": "City-level approximate; not an actual facility"
-          },
-          "toLocation": {
-            "name": "Laredo",
-            "latitude": 27.5036,
-            "longitude": -99.5075,
-            "timezone": "America/Chicago",
-            "provenance": "City-level approximate; not an actual facility"
-          }
-        },
-        {
-          "sequence": 3,
-          "type": "INLAND",
-          "from": "Laredo",
-          "to": "Atlanta DC",
-          "mode": "ROAD",
-          "status": "PENDING",
-          "plannedDeparture": "2026-12-25T10:00:00Z",
-          "actualDeparture": "",
-          "planned": "2026-12-25T10:00:00Z",
-          "estimated": "2026-12-28T10:00:00Z",
-          "actual": "",
-          "updated": "2026-12-20T14:00:00Z",
-          "fromLocation": {
-            "name": "Laredo",
-            "latitude": 27.5036,
-            "longitude": -99.5075,
-            "timezone": "America/Chicago",
-            "provenance": "City-level approximate; not an actual facility"
-          },
-          "toLocation": {
-            "name": "Atlanta DC",
-            "latitude": 33.749,
-            "longitude": -84.388,
-            "timezone": "America/New_York",
-            "provenance": "City-level approximate; not an actual facility"
-          }
-        }
-      ],
-      "milestones": [
-        {
-          "name": "Customs Cleared",
-          "location": "Laredo",
-          "planned": "2026-12-25T10:00:00Z",
-          "estimated": "2026-12-26T10:00:00Z",
-          "actual": "",
-          "status": "PENDING",
-          "source": "SYNTHETIC_FORECAST",
-          "updated": "2026-12-23T15:00:00Z",
-          "zone": "UTC",
-          "order": 0
-        },
-        {
-          "name": "DEPART_ORIGIN",
-          "location": "Monterrey, MX",
-          "planned": "2026-12-11 00:00:00",
-          "estimated": "2026-12-11 00:00:00",
-          "actual": "2026-12-20 10:00:00",
-          "status": "REPORTED",
-          "source": "POC_SYNTHETIC",
-          "updated": "2026-12-20 10:00:00",
-          "zone": "UTC",
-          "order": 1
-        }
-      ],
-      "evidence": [
-        {
-          "description": "En route - synthetic",
-          "location": "Monterrey, MX",
-          "source": "KSTR",
-          "occurred": "2026-12-20 14:00:00",
-          "received": "2026-12-20 14:00:00",
-          "zone": "UTC"
-        }
-      ],
-      "ports": [
-        "USLRD Laredo"
-      ],
-      "sourceEtas": [
-        {
-          "source": "ECC",
-          "value": "2026-12-25T10:00:00Z",
-          "timeKind": "PLANNED",
-          "scope": "DC_ARRIVAL",
-          "received": "2026-12-10T10:00:00Z",
-          "zone": "UTC",
-          "scenarioId": "SC07",
-          "reference": "ECC-0002000007",
-          "derived": false,
-          "stale": null,
-          "reason": ""
-        },
-        {
-          "source": "SAP_EM",
-          "value": "2026-12-28T10:00:00Z",
-          "timeKind": "ESTIMATED",
-          "scope": "DC_ARRIVAL",
-          "received": "2026-12-20T14:00:00Z",
-          "zone": "UTC",
-          "scenarioId": "SC07",
-          "reference": "SAP_EM-0002000007",
-          "derived": false,
-          "stale": true,
-          "reason": ""
-        },
-        {
-          "source": "FORWARDER",
-          "value": "2026-12-28T10:00:00Z",
-          "timeKind": "ESTIMATED",
-          "scope": "DC_ARRIVAL",
-          "received": "2026-12-20T14:00:00Z",
-          "zone": "UTC",
-          "scenarioId": "SC07",
-          "reference": "FORWARDER-0002000007",
-          "derived": false,
-          "stale": true,
-          "reason": ""
-        },
-        {
-          "source": "JDA_DERIVED",
-          "value": "2026-12-25T10:00:00Z",
-          "timeKind": "DERIVED_PLANNING_DATE",
-          "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:00:00Z",
-          "zone": "UTC",
-          "scenarioId": "SC07",
-          "reference": "Calendar-day ship date + effective JDA lead time; provisional POC logic; see JDA_LeadTimes",
-          "derived": true,
-          "stale": null,
-          "reason": ""
-        }
-      ],
-      "referenceTime": "2026-12-23T16:00:00Z"
+      "referenceTime": "2026-12-24T08:17:00Z"
     },
     "0002000008": {
       "legs": [
@@ -1437,13 +1171,13 @@
           "from": "Monterrey",
           "to": "Laredo",
           "mode": "ROAD",
-          "status": "IN_TRANSIT",
-          "plannedDeparture": "2026-12-20T10:00:00Z",
-          "actualDeparture": "2026-12-20T10:00:00Z",
-          "planned": "2026-12-24T10:00:00Z",
-          "estimated": "2026-12-25T10:00:00Z",
-          "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
+          "status": "COMPLETED",
+          "plannedDeparture": "2026-12-21T02:17:00Z",
+          "actualDeparture": "2026-12-21T02:17:00Z",
+          "planned": "2026-12-25T02:17:00Z",
+          "estimated": "2026-12-24T06:17:00Z",
+          "actual": "2026-12-24T06:17:00Z",
+          "updated": "2026-12-24T06:17:00Z",
           "fromLocation": {
             "name": "Monterrey",
             "latitude": 25.6866,
@@ -1465,13 +1199,13 @@
           "from": "Laredo",
           "to": "Laredo",
           "mode": "HANDLING",
-          "status": "PENDING",
-          "plannedDeparture": "2026-12-24T10:00:00Z",
-          "actualDeparture": "",
-          "planned": "2026-12-25T10:00:00Z",
-          "estimated": "2026-12-26T10:00:00Z",
-          "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
+          "status": "COMPLETED",
+          "plannedDeparture": "2026-12-24T06:17:00Z",
+          "actualDeparture": "2026-12-24T06:17:00Z",
+          "planned": "2026-12-24T07:52:00Z",
+          "estimated": "2026-12-24T07:52:00Z",
+          "actual": "2026-12-24T07:52:00Z",
+          "updated": "2026-12-24T07:52:00Z",
           "fromLocation": {
             "name": "Laredo",
             "latitude": 27.5036,
@@ -1494,12 +1228,12 @@
           "to": "Atlanta DC",
           "mode": "ROAD",
           "status": "PENDING",
-          "plannedDeparture": "2026-12-25T10:00:00Z",
+          "plannedDeparture": "2026-12-24T09:02:00Z",
           "actualDeparture": "",
-          "planned": "2026-12-25T10:00:00Z",
-          "estimated": "2026-12-27T10:00:00Z",
+          "planned": "2026-12-25T13:02:00Z",
+          "estimated": "2026-12-25T13:02:00Z",
           "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
+          "updated": "2026-12-24T08:12:00Z",
           "fromLocation": {
             "name": "Laredo",
             "latitude": 27.5036,
@@ -1520,35 +1254,71 @@
         {
           "name": "Customs Cleared",
           "location": "Laredo",
-          "planned": "2026-12-25T10:00:00Z",
-          "estimated": "2026-12-26T10:00:00Z",
-          "actual": "",
-          "status": "PENDING",
-          "source": "SYNTHETIC_FORECAST",
-          "updated": "2026-12-23T15:00:00Z",
-          "zone": "UTC",
-          "order": 0
-        },
-        {
-          "name": "DEPART_ORIGIN",
-          "location": "Monterrey, MX",
-          "planned": "2026-12-11 00:00:00",
-          "estimated": "2026-12-11 00:00:00",
-          "actual": "2026-12-20 10:00:00",
+          "planned": "2026-12-24T07:52:00Z",
+          "estimated": "2026-12-24T07:52:00Z",
+          "actual": "2026-12-24T07:52:00Z",
           "status": "REPORTED",
           "source": "POC_SYNTHETIC",
-          "updated": "2026-12-20 10:00:00",
+          "updated": "2026-12-24T07:52:00Z",
           "zone": "UTC",
-          "order": 1
+          "order": 0,
+          "eventCode": "CUSTOMS_CLEARED",
+          "locationId": "USLRD",
+          "recordKind": "scenario"
+        },
+        {
+          "name": "DEPART_ORIGIN - synthetic POC",
+          "location": "MXMTY",
+          "planned": "2026-12-21 02:17:00",
+          "estimated": "2026-12-21 02:17:00",
+          "actual": "2026-12-21 02:17:00",
+          "status": "REPORTED",
+          "source": "POC_SYNTHETIC",
+          "updated": "2026-12-21 02:17:00",
+          "zone": "UTC",
+          "order": 1,
+          "eventCode": "DEPART_ORIGIN",
+          "locationId": "MXMTY",
+          "recordKind": "EM"
+        },
+        {
+          "name": "ARRIVE_BORDER - synthetic POC",
+          "location": "USLRD",
+          "planned": "2026-12-24 06:17:00",
+          "estimated": "2026-12-24 06:17:00",
+          "actual": "2026-12-24 06:17:00",
+          "status": "REPORTED",
+          "source": "POC_SYNTHETIC",
+          "updated": "2026-12-24 06:17:00",
+          "zone": "UTC",
+          "order": 2,
+          "eventCode": "ARRIVE_BORDER",
+          "locationId": "USLRD",
+          "recordKind": "EM"
+        },
+        {
+          "name": "CUSTOMS_CLEARED - synthetic POC",
+          "location": "USLRD",
+          "planned": "2026-12-24 07:52:00",
+          "estimated": "2026-12-24 07:52:00",
+          "actual": "2026-12-24 07:52:00",
+          "status": "REPORTED",
+          "source": "POC_SYNTHETIC",
+          "updated": "2026-12-24 07:52:00",
+          "zone": "UTC",
+          "order": 3,
+          "eventCode": "CUSTOMS_CLEARED",
+          "locationId": "USLRD",
+          "recordKind": "EM"
         }
       ],
       "evidence": [
         {
-          "description": "En route - synthetic",
-          "location": "Monterrey, MX",
+          "description": "At intermediate location; pending road departure - synthetic",
+          "location": "USLRD",
           "source": "KSTR",
-          "occurred": "2026-12-23 15:45:00",
-          "received": "2026-12-23 15:45:00",
+          "occurred": "2026-12-24 07:52:00",
+          "received": "2026-12-24 07:52:00",
           "zone": "UTC"
         }
       ],
@@ -1558,10 +1328,10 @@
       "sourceEtas": [
         {
           "source": "ECC",
-          "value": "2026-12-25T10:00:00Z",
+          "value": "2026-12-25T13:02:00Z",
           "timeKind": "PLANNED",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-10T10:00:00Z",
+          "received": "2026-12-23T08:17:00Z",
           "zone": "UTC",
           "scenarioId": "SC08",
           "reference": "ECC-0002000008",
@@ -1571,10 +1341,10 @@
         },
         {
           "source": "SAP_EM",
-          "value": "2026-12-27T10:00:00Z",
+          "value": "2026-12-25T13:02:00Z",
           "timeKind": "ESTIMATED",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:45:00Z",
+          "received": "2026-12-24T08:12:00Z",
           "zone": "UTC",
           "scenarioId": "SC08",
           "reference": "SAP_EM-0002000008",
@@ -1584,10 +1354,10 @@
         },
         {
           "source": "FORWARDER",
-          "value": "2026-12-27T10:00:00Z",
+          "value": "2026-12-25T13:02:00Z",
           "timeKind": "ESTIMATED",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:45:00Z",
+          "received": "2026-12-24T08:12:00Z",
           "zone": "UTC",
           "scenarioId": "SC08",
           "reference": "FORWARDER-0002000008",
@@ -1597,19 +1367,183 @@
         },
         {
           "source": "JDA_DERIVED",
-          "value": "2026-12-25T10:00:00Z",
+          "value": "2026-12-25T00:00:00Z",
           "timeKind": "DERIVED_PLANNING_DATE",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:00:00Z",
+          "received": "2026-12-24T08:12:00Z",
           "zone": "UTC",
           "scenarioId": "SC08",
-          "reference": "Calendar-day ship date + effective JDA lead time; provisional POC logic; see JDA_LeadTimes",
+          "reference": "Synthetic calendar-day derivation from LT000015; planned, not direct JDA ETA.",
           "derived": true,
           "stale": null,
           "reason": ""
         }
       ],
-      "referenceTime": "2026-12-23T16:00:00Z"
+      "referenceTime": "2026-12-24T08:17:00Z"
+    },
+    "0001001599": {
+      "legs": [
+        {
+          "sequence": 1,
+          "type": "LINEHAUL",
+          "from": "Monterrey",
+          "to": "Laredo",
+          "mode": "ROAD",
+          "status": "COMPLETED",
+          "plannedDeparture": "2026-12-23T23:17:00Z",
+          "actualDeparture": "2026-12-23T23:17:00Z",
+          "planned": "2026-12-24T06:17:00Z",
+          "estimated": "2026-12-24T06:17:00Z",
+          "actual": "2026-12-24T06:17:00Z",
+          "updated": "2026-12-24T06:17:00Z",
+          "fromLocation": {
+            "name": "Monterrey",
+            "latitude": 25.6866,
+            "longitude": -100.3161,
+            "timezone": "America/Monterrey",
+            "provenance": "City-level approximate; not an actual facility"
+          },
+          "toLocation": {
+            "name": "Laredo",
+            "latitude": 27.5036,
+            "longitude": -99.5075,
+            "timezone": "America/Chicago",
+            "provenance": "City-level approximate; not an actual facility"
+          }
+        },
+        {
+          "sequence": 2,
+          "type": "BORDER_HANDLING",
+          "from": "Laredo",
+          "to": "Laredo",
+          "mode": "HANDLING",
+          "status": "COMPLETED",
+          "plannedDeparture": "2026-12-24T06:17:00Z",
+          "actualDeparture": "2026-12-24T06:17:00Z",
+          "planned": "2026-12-24T07:52:00Z",
+          "estimated": "2026-12-24T07:52:00Z",
+          "actual": "2026-12-24T07:52:00Z",
+          "updated": "2026-12-24T07:52:00Z",
+          "fromLocation": {
+            "name": "Laredo",
+            "latitude": 27.5036,
+            "longitude": -99.5075,
+            "timezone": "America/Chicago",
+            "provenance": "City-level approximate; not an actual facility"
+          },
+          "toLocation": {
+            "name": "Laredo",
+            "latitude": 27.5036,
+            "longitude": -99.5075,
+            "timezone": "America/Chicago",
+            "provenance": "City-level approximate; not an actual facility"
+          }
+        },
+        {
+          "sequence": 3,
+          "type": "INLAND",
+          "from": "Laredo",
+          "to": "Atlanta DC",
+          "mode": "ROAD",
+          "status": "PENDING",
+          "plannedDeparture": "2026-12-24T09:02:00Z",
+          "actualDeparture": "",
+          "planned": "2026-12-25T13:02:00Z",
+          "estimated": "2026-12-25T13:02:00Z",
+          "actual": "",
+          "updated": "2026-12-24T08:12:00Z",
+          "fromLocation": {
+            "name": "Laredo",
+            "latitude": 27.5036,
+            "longitude": -99.5075,
+            "timezone": "America/Chicago",
+            "provenance": "City-level approximate; not an actual facility"
+          },
+          "toLocation": {
+            "name": "Atlanta DC",
+            "latitude": 33.749,
+            "longitude": -84.388,
+            "timezone": "America/New_York",
+            "provenance": "City-level approximate; not an actual facility"
+          }
+        }
+      ],
+      "milestones": [
+        {
+          "name": "Customs Cleared",
+          "location": "Laredo",
+          "planned": "2026-12-24T07:52:00Z",
+          "estimated": "2026-12-24T07:52:00Z",
+          "actual": "2026-12-24T07:52:00Z",
+          "status": "REPORTED",
+          "source": "POC_SYNTHETIC",
+          "updated": "2026-12-24T07:52:00Z",
+          "zone": "UTC",
+          "order": 0,
+          "eventCode": "CUSTOMS_CLEARED",
+          "locationId": "USLRD",
+          "recordKind": "scenario"
+        }
+      ],
+      "evidence": [],
+      "ports": [
+        "Laredo, TX border crossing"
+      ],
+      "sourceEtas": [
+        {
+          "source": "ECC",
+          "value": "2026-12-25T13:02:00Z",
+          "timeKind": "PLANNED",
+          "scope": "DC_ARRIVAL",
+          "received": "2026-12-23T08:17:00Z",
+          "zone": "UTC",
+          "scenarioId": "SC10",
+          "reference": "SYNTHETIC-ECC-SC10",
+          "derived": false,
+          "stale": null,
+          "reason": ""
+        },
+        {
+          "source": "SAP_EM",
+          "value": "2026-12-25T13:02:00Z",
+          "timeKind": "ESTIMATED",
+          "scope": "DC_ARRIVAL",
+          "received": "2026-12-24T08:12:00Z",
+          "zone": "UTC",
+          "scenarioId": "SC10",
+          "reference": "SYNTHETIC-SAP_EM-SC10",
+          "derived": false,
+          "stale": false,
+          "reason": ""
+        },
+        {
+          "source": "FORWARDER",
+          "value": "2026-12-25T13:02:00Z",
+          "timeKind": "ESTIMATED",
+          "scope": "DC_ARRIVAL",
+          "received": "2026-12-24T08:12:00Z",
+          "zone": "UTC",
+          "scenarioId": "SC10",
+          "reference": "SYNTHETIC-FORWARDER-SC10",
+          "derived": false,
+          "stale": false,
+          "reason": ""
+        },
+        {
+          "source": "JDA_DERIVED",
+          "value": "2026-12-23T00:00:00Z",
+          "timeKind": "DERIVED_PLANNING_DATE",
+          "scope": "DC_ARRIVAL",
+          "received": "2026-12-24T08:12:00Z",
+          "zone": "UTC",
+          "scenarioId": "SC10",
+          "reference": "Synthetic calendar-day derivation from LT000015; planned, not direct JDA ETA.",
+          "derived": true,
+          "stale": null,
+          "reason": ""
+        }
+      ],
+      "referenceTime": "2026-12-24T08:17:00Z"
     },
     "0002000009": {
       "legs": [
@@ -1620,12 +1554,12 @@
           "to": "Oakland Port",
           "mode": "OCEAN",
           "status": "IN_TRANSIT",
-          "plannedDeparture": "2026-11-29T10:00:00Z",
-          "actualDeparture": "2026-11-29T10:00:00Z",
-          "planned": "2026-12-22T10:00:00Z",
-          "estimated": "2026-12-28T10:00:00Z",
+          "plannedDeparture": "2026-11-30T02:17:00Z",
+          "actualDeparture": "2026-11-30T02:17:00Z",
+          "planned": "2026-12-23T02:17:00Z",
+          "estimated": "2026-12-29T02:17:00Z",
           "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
+          "updated": "2026-12-24T07:17:00Z",
           "fromLocation": {
             "name": "Shanghai Port",
             "latitude": 31.2304,
@@ -1648,12 +1582,12 @@
           "to": "Oakland Port",
           "mode": "HANDLING",
           "status": "PENDING",
-          "plannedDeparture": "2026-12-22T10:00:00Z",
+          "plannedDeparture": "2026-12-23T02:17:00Z",
           "actualDeparture": "",
-          "planned": "2026-12-23T10:00:00Z",
-          "estimated": "2026-12-29T10:00:00Z",
+          "planned": "2026-12-24T02:17:00Z",
+          "estimated": "2026-12-30T02:17:00Z",
           "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
+          "updated": "2026-12-24T07:17:00Z",
           "fromLocation": {
             "name": "Oakland Port",
             "latitude": 37.8044,
@@ -1676,12 +1610,12 @@
           "to": "Reno DC",
           "mode": "ROAD",
           "status": "PENDING",
-          "plannedDeparture": "2026-12-23T10:00:00Z",
+          "plannedDeparture": "2026-12-24T02:17:00Z",
           "actualDeparture": "",
-          "planned": "2026-12-24T10:00:00Z",
-          "estimated": "2026-12-30T10:00:00Z",
+          "planned": "2026-12-25T02:17:00Z",
+          "estimated": "2026-12-31T02:17:00Z",
           "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
+          "updated": "2026-12-24T07:17:00Z",
           "fromLocation": {
             "name": "Oakland Port",
             "latitude": 37.8044,
@@ -1702,26 +1636,32 @@
         {
           "name": "Customs Cleared",
           "location": "Oakland Port",
-          "planned": "2026-12-23T10:00:00Z",
-          "estimated": "2026-12-29T10:00:00Z",
+          "planned": "2026-12-24T02:17:00Z",
+          "estimated": "2026-12-30T02:17:00Z",
           "actual": "",
           "status": "PENDING",
           "source": "SYNTHETIC_FORECAST",
-          "updated": "2026-12-23T15:00:00Z",
+          "updated": "2026-12-24T07:17:00Z",
           "zone": "UTC",
-          "order": 0
+          "order": 0,
+          "eventCode": "CUSTOMS_CLEARED",
+          "locationId": "USOAK",
+          "recordKind": "scenario"
         },
         {
           "name": "DEPART_ORIGIN",
           "location": "Shanghai, CN",
-          "planned": "2026-12-21 00:00:00",
-          "estimated": "2026-12-21 00:00:00",
-          "actual": "2026-11-29 10:00:00",
+          "planned": "2026-12-21 16:17:00",
+          "estimated": "2026-12-21 16:17:00",
+          "actual": "2026-11-30 02:17:00",
           "status": "REPORTED",
           "source": "POC_SYNTHETIC",
-          "updated": "2026-11-29 10:00:00",
+          "updated": "2026-11-30 02:17:00",
           "zone": "UTC",
-          "order": 1
+          "order": 1,
+          "eventCode": "DEPART_ORIGIN",
+          "locationId": "CNSHA",
+          "recordKind": "EM"
         }
       ],
       "evidence": [
@@ -1729,8 +1669,8 @@
           "description": "En route - synthetic",
           "location": "Shanghai, CN",
           "source": "BMLU",
-          "occurred": "2026-12-23 15:30:00",
-          "received": "2026-12-23 15:30:00",
+          "occurred": "2026-12-24 07:47:00",
+          "received": "2026-12-24 07:47:00",
           "zone": "UTC"
         }
       ],
@@ -1741,10 +1681,10 @@
       "sourceEtas": [
         {
           "source": "ECC",
-          "value": "2026-12-24T10:00:00Z",
+          "value": "2026-12-25T02:17:00Z",
           "timeKind": "PLANNED",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-21T15:00:00Z",
+          "received": "2026-12-22T07:17:00Z",
           "zone": "UTC",
           "scenarioId": "SC09",
           "reference": "ECC-0002000009",
@@ -1754,10 +1694,10 @@
         },
         {
           "source": "SAP_EM",
-          "value": "2026-12-24T10:00:00Z",
+          "value": "2026-12-25T02:17:00Z",
           "timeKind": "ESTIMATED",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-21T15:00:00Z",
+          "received": "2026-12-22T07:17:00Z",
           "zone": "UTC",
           "scenarioId": "SC09",
           "reference": "SAP_EM-0002000009",
@@ -1767,10 +1707,10 @@
         },
         {
           "source": "FORWARDER",
-          "value": "2026-12-29T10:00:00Z",
+          "value": "2026-12-30T02:17:00Z",
           "timeKind": "ESTIMATED",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:00:00Z",
+          "received": "2026-12-24T07:17:00Z",
           "zone": "UTC",
           "scenarioId": "SC09",
           "reference": "FORWARDER-0002000009",
@@ -1780,19 +1720,237 @@
         },
         {
           "source": "JDA_DERIVED",
-          "value": "2026-12-25T10:00:00Z",
+          "value": "2026-12-25T00:00:00Z",
           "timeKind": "DERIVED_PLANNING_DATE",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:00:00Z",
+          "received": "2026-12-24T07:17:00Z",
           "zone": "UTC",
           "scenarioId": "SC09",
-          "reference": "Calendar-day ship date + effective JDA lead time; provisional POC logic; see JDA_LeadTimes",
+          "reference": "Synthetic calendar-day derivation from LT-POC-09; planned, not direct JDA ETA.",
           "derived": true,
           "stale": null,
           "reason": ""
         }
       ],
-      "referenceTime": "2026-12-23T16:00:00Z"
+      "referenceTime": "2026-12-24T08:17:00Z"
+    },
+    "0002000007": {
+      "legs": [
+        {
+          "sequence": 1,
+          "type": "LINEHAUL",
+          "from": "Monterrey",
+          "to": "Laredo",
+          "mode": "ROAD",
+          "status": "COMPLETED",
+          "plannedDeparture": "2026-12-21T02:17:00Z",
+          "actualDeparture": "2026-12-21T02:17:00Z",
+          "planned": "2026-12-25T02:17:00Z",
+          "estimated": "2026-12-24T06:17:00Z",
+          "actual": "2026-12-24T06:17:00Z",
+          "updated": "2026-12-24T06:17:00Z",
+          "fromLocation": {
+            "name": "Monterrey",
+            "latitude": 25.6866,
+            "longitude": -100.3161,
+            "timezone": "America/Monterrey",
+            "provenance": "City-level approximate; not an actual facility"
+          },
+          "toLocation": {
+            "name": "Laredo",
+            "latitude": 27.5036,
+            "longitude": -99.5075,
+            "timezone": "America/Chicago",
+            "provenance": "City-level approximate; not an actual facility"
+          }
+        },
+        {
+          "sequence": 2,
+          "type": "CUSTOMS_HANDLING",
+          "from": "Laredo",
+          "to": "Laredo",
+          "mode": "HANDLING",
+          "status": "COMPLETED",
+          "plannedDeparture": "2026-12-24T06:17:00Z",
+          "actualDeparture": "2026-12-24T06:17:00Z",
+          "planned": "2026-12-24T07:52:00Z",
+          "estimated": "2026-12-24T07:52:00Z",
+          "actual": "2026-12-24T07:52:00Z",
+          "updated": "2026-12-24T07:52:00Z",
+          "fromLocation": {
+            "name": "Laredo",
+            "latitude": 27.5036,
+            "longitude": -99.5075,
+            "timezone": "America/Chicago",
+            "provenance": "City-level approximate; not an actual facility"
+          },
+          "toLocation": {
+            "name": "Laredo",
+            "latitude": 27.5036,
+            "longitude": -99.5075,
+            "timezone": "America/Chicago",
+            "provenance": "City-level approximate; not an actual facility"
+          }
+        },
+        {
+          "sequence": 3,
+          "type": "INLAND",
+          "from": "Laredo",
+          "to": "Atlanta DC",
+          "mode": "ROAD",
+          "status": "PENDING",
+          "plannedDeparture": "2026-12-24T09:02:00Z",
+          "actualDeparture": "",
+          "planned": "2026-12-25T13:02:00Z",
+          "estimated": "2026-12-25T13:02:00Z",
+          "actual": "",
+          "updated": "2026-12-24T08:12:00Z",
+          "fromLocation": {
+            "name": "Laredo",
+            "latitude": 27.5036,
+            "longitude": -99.5075,
+            "timezone": "America/Chicago",
+            "provenance": "City-level approximate; not an actual facility"
+          },
+          "toLocation": {
+            "name": "Atlanta DC",
+            "latitude": 33.749,
+            "longitude": -84.388,
+            "timezone": "America/New_York",
+            "provenance": "City-level approximate; not an actual facility"
+          }
+        }
+      ],
+      "milestones": [
+        {
+          "name": "Customs Cleared",
+          "location": "Laredo",
+          "planned": "2026-12-24T07:52:00Z",
+          "estimated": "2026-12-24T07:52:00Z",
+          "actual": "2026-12-24T07:52:00Z",
+          "status": "REPORTED",
+          "source": "POC_SYNTHETIC",
+          "updated": "2026-12-24T07:52:00Z",
+          "zone": "UTC",
+          "order": 0,
+          "eventCode": "CUSTOMS_CLEARED",
+          "locationId": "USLRD",
+          "recordKind": "scenario"
+        },
+        {
+          "name": "DEPART_ORIGIN - synthetic POC",
+          "location": "MXMTY",
+          "planned": "2026-12-21 02:17:00",
+          "estimated": "2026-12-21 02:17:00",
+          "actual": "2026-12-21 02:17:00",
+          "status": "REPORTED",
+          "source": "POC_SYNTHETIC",
+          "updated": "2026-12-21 02:17:00",
+          "zone": "UTC",
+          "order": 1,
+          "eventCode": "DEPART_ORIGIN",
+          "locationId": "MXMTY",
+          "recordKind": "EM"
+        },
+        {
+          "name": "ARRIVE_BORDER - synthetic POC",
+          "location": "USLRD",
+          "planned": "2026-12-24 06:17:00",
+          "estimated": "2026-12-24 06:17:00",
+          "actual": "2026-12-24 06:17:00",
+          "status": "REPORTED",
+          "source": "POC_SYNTHETIC",
+          "updated": "2026-12-24 06:17:00",
+          "zone": "UTC",
+          "order": 2,
+          "eventCode": "ARRIVE_BORDER",
+          "locationId": "USLRD",
+          "recordKind": "EM"
+        },
+        {
+          "name": "CUSTOMS_CLEARED - synthetic POC",
+          "location": "USLRD",
+          "planned": "2026-12-24 07:52:00",
+          "estimated": "2026-12-24 07:52:00",
+          "actual": "2026-12-24 07:52:00",
+          "status": "REPORTED",
+          "source": "POC_SYNTHETIC",
+          "updated": "2026-12-24 07:52:00",
+          "zone": "UTC",
+          "order": 3,
+          "eventCode": "CUSTOMS_CLEARED",
+          "locationId": "USLRD",
+          "recordKind": "EM"
+        }
+      ],
+      "evidence": [
+        {
+          "description": "At intermediate location; pending road departure - synthetic",
+          "location": "USLRD",
+          "source": "KSTR",
+          "occurred": "2026-12-24 07:52:00",
+          "received": "2026-12-24 07:52:00",
+          "zone": "UTC"
+        }
+      ],
+      "ports": [
+        "USLRD Laredo"
+      ],
+      "sourceEtas": [
+        {
+          "source": "ECC",
+          "value": "2026-12-25T13:02:00Z",
+          "timeKind": "PLANNED",
+          "scope": "DC_ARRIVAL",
+          "received": "2026-12-23T08:17:00Z",
+          "zone": "UTC",
+          "scenarioId": "SC07",
+          "reference": "ECC-0002000007",
+          "derived": false,
+          "stale": null,
+          "reason": ""
+        },
+        {
+          "source": "SAP_EM",
+          "value": "2026-12-25T13:02:00Z",
+          "timeKind": "ESTIMATED",
+          "scope": "DC_ARRIVAL",
+          "received": "2026-12-24T08:12:00Z",
+          "zone": "UTC",
+          "scenarioId": "SC07",
+          "reference": "SAP_EM-0002000007",
+          "derived": false,
+          "stale": false,
+          "reason": ""
+        },
+        {
+          "source": "FORWARDER",
+          "value": "2026-12-25T13:02:00Z",
+          "timeKind": "ESTIMATED",
+          "scope": "DC_ARRIVAL",
+          "received": "2026-12-24T08:12:00Z",
+          "zone": "UTC",
+          "scenarioId": "SC07",
+          "reference": "FORWARDER-0002000007",
+          "derived": false,
+          "stale": false,
+          "reason": ""
+        },
+        {
+          "source": "JDA_DERIVED",
+          "value": "2026-12-25T00:00:00Z",
+          "timeKind": "DERIVED_PLANNING_DATE",
+          "scope": "DC_ARRIVAL",
+          "received": "2026-12-24T08:12:00Z",
+          "zone": "UTC",
+          "scenarioId": "SC07",
+          "reference": "Synthetic calendar-day derivation from LT000015; planned, not direct JDA ETA.",
+          "derived": true,
+          "stale": null,
+          "reason": ""
+        }
+      ],
+      "referenceTime": "2026-12-24T08:17:00Z"
     },
     "0002000003": {
       "legs": [
@@ -1802,13 +1960,13 @@
           "from": "Shanghai Port",
           "to": "Oakland Port",
           "mode": "OCEAN",
-          "status": "IN_TRANSIT",
-          "plannedDeparture": "2026-11-30T10:00:00Z",
-          "actualDeparture": "2026-11-30T10:00:00Z",
-          "planned": "2026-12-22T10:00:00Z",
-          "estimated": "2026-12-28T10:00:00Z",
-          "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
+          "status": "COMPLETED",
+          "plannedDeparture": "2026-12-01T02:17:00Z",
+          "actualDeparture": "2026-12-01T02:17:00Z",
+          "planned": "2026-12-23T02:17:00Z",
+          "estimated": "2026-12-24T06:17:00Z",
+          "actual": "2026-12-24T06:17:00Z",
+          "updated": "2026-12-24T06:17:00Z",
           "fromLocation": {
             "name": "Shanghai Port",
             "latitude": 31.2304,
@@ -1830,13 +1988,13 @@
           "from": "Oakland Port",
           "to": "Oakland Port",
           "mode": "HANDLING",
-          "status": "PENDING",
-          "plannedDeparture": "2026-12-22T10:00:00Z",
-          "actualDeparture": "",
-          "planned": "2026-12-23T10:00:00Z",
-          "estimated": "2026-12-29T10:00:00Z",
-          "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
+          "status": "COMPLETED",
+          "plannedDeparture": "2026-12-24T06:17:00Z",
+          "actualDeparture": "2026-12-24T06:17:00Z",
+          "planned": "2026-12-24T07:52:00Z",
+          "estimated": "2026-12-24T07:52:00Z",
+          "actual": "2026-12-24T07:52:00Z",
+          "updated": "2026-12-24T07:52:00Z",
           "fromLocation": {
             "name": "Oakland Port",
             "latitude": 37.8044,
@@ -1859,12 +2017,12 @@
           "to": "Reno DC",
           "mode": "ROAD",
           "status": "PENDING",
-          "plannedDeparture": "2026-12-23T10:00:00Z",
+          "plannedDeparture": "2026-12-24T09:02:00Z",
           "actualDeparture": "",
-          "planned": "2026-12-24T10:00:00Z",
-          "estimated": "2026-12-30T10:00:00Z",
+          "planned": "2026-12-24T15:02:00Z",
+          "estimated": "2026-12-24T15:02:00Z",
           "actual": "",
-          "updated": "2026-12-23T15:00:00Z",
+          "updated": "2026-12-24T08:12:00Z",
           "fromLocation": {
             "name": "Oakland Port",
             "latitude": 37.8044,
@@ -1885,35 +2043,71 @@
         {
           "name": "Customs Cleared",
           "location": "Oakland Port",
-          "planned": "2026-12-23T10:00:00Z",
-          "estimated": "2026-12-29T10:00:00Z",
-          "actual": "",
-          "status": "PENDING",
-          "source": "SYNTHETIC_FORECAST",
-          "updated": "2026-12-23T15:00:00Z",
-          "zone": "UTC",
-          "order": 0
-        },
-        {
-          "name": "DEPART_ORIGIN",
-          "location": "Shanghai, CN",
-          "planned": "2026-11-21 00:00:00",
-          "estimated": "2026-11-21 00:00:00",
-          "actual": "2026-11-30 10:00:00",
+          "planned": "2026-12-24T07:52:00Z",
+          "estimated": "2026-12-24T07:52:00Z",
+          "actual": "2026-12-24T07:52:00Z",
           "status": "REPORTED",
           "source": "POC_SYNTHETIC",
-          "updated": "2026-11-30 10:00:00",
+          "updated": "2026-12-24T07:52:00Z",
           "zone": "UTC",
-          "order": 1
+          "order": 0,
+          "eventCode": "CUSTOMS_CLEARED",
+          "locationId": "USOAK",
+          "recordKind": "scenario"
+        },
+        {
+          "name": "DEPART_ORIGIN - synthetic POC",
+          "location": "CNSHA",
+          "planned": "2026-12-01 02:17:00",
+          "estimated": "2026-12-01 02:17:00",
+          "actual": "2026-12-01 02:17:00",
+          "status": "REPORTED",
+          "source": "POC_SYNTHETIC",
+          "updated": "2026-12-01 02:17:00",
+          "zone": "UTC",
+          "order": 1,
+          "eventCode": "DEPART_ORIGIN",
+          "locationId": "CNSHA",
+          "recordKind": "EM"
+        },
+        {
+          "name": "ARRIVE_PORT - synthetic POC",
+          "location": "USOAK",
+          "planned": "2026-12-24 06:17:00",
+          "estimated": "2026-12-24 06:17:00",
+          "actual": "2026-12-24 06:17:00",
+          "status": "REPORTED",
+          "source": "POC_SYNTHETIC",
+          "updated": "2026-12-24 06:17:00",
+          "zone": "UTC",
+          "order": 2,
+          "eventCode": "ARRIVE_PORT",
+          "locationId": "USOAK",
+          "recordKind": "EM"
+        },
+        {
+          "name": "CUSTOMS_CLEARED - synthetic POC",
+          "location": "USOAK",
+          "planned": "2026-12-24 07:52:00",
+          "estimated": "2026-12-24 07:52:00",
+          "actual": "2026-12-24 07:52:00",
+          "status": "REPORTED",
+          "source": "POC_SYNTHETIC",
+          "updated": "2026-12-24 07:52:00",
+          "zone": "UTC",
+          "order": 3,
+          "eventCode": "CUSTOMS_CLEARED",
+          "locationId": "USOAK",
+          "recordKind": "EM"
         }
       ],
       "evidence": [
         {
-          "description": "En route - synthetic",
-          "location": "Shanghai, CN",
+          "description": "At intermediate location; pending road departure - synthetic",
+          "location": "USOAK",
           "source": "BMLU",
-          "occurred": "2026-12-23 15:20:00",
-          "received": "2026-12-23 15:20:00",
+          "occurred": "2026-12-24 07:52:00",
+          "received": "2026-12-24 07:52:00",
           "zone": "UTC"
         }
       ],
@@ -1924,10 +2118,10 @@
       "sourceEtas": [
         {
           "source": "ECC",
-          "value": "2026-12-24T10:00:00Z",
+          "value": "2026-12-24T15:02:00Z",
           "timeKind": "PLANNED",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-10T10:00:00Z",
+          "received": "2026-12-23T08:17:00Z",
           "zone": "UTC",
           "scenarioId": "SC03",
           "reference": "ECC-0002000003",
@@ -1937,10 +2131,10 @@
         },
         {
           "source": "SAP_EM",
-          "value": "2026-12-30T10:00:00Z",
+          "value": "2026-12-24T15:02:00Z",
           "timeKind": "ESTIMATED",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:20:00Z",
+          "received": "2026-12-24T08:12:00Z",
           "zone": "UTC",
           "scenarioId": "SC03",
           "reference": "SAP_EM-0002000003",
@@ -1950,10 +2144,10 @@
         },
         {
           "source": "FORWARDER",
-          "value": "2026-12-30T10:00:00Z",
+          "value": "2026-12-24T15:02:00Z",
           "timeKind": "ESTIMATED",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:20:00Z",
+          "received": "2026-12-24T08:12:00Z",
           "zone": "UTC",
           "scenarioId": "SC03",
           "reference": "FORWARDER-0002000003",
@@ -1963,19 +2157,19 @@
         },
         {
           "source": "JDA_DERIVED",
-          "value": "2026-12-24T10:00:00Z",
+          "value": "2026-12-24T00:00:00Z",
           "timeKind": "DERIVED_PLANNING_DATE",
           "scope": "DC_ARRIVAL",
-          "received": "2026-12-23T15:00:00Z",
+          "received": "2026-12-24T08:12:00Z",
           "zone": "UTC",
           "scenarioId": "SC03",
-          "reference": "Calendar-day ship date + effective JDA lead time; provisional POC logic; see JDA_LeadTimes",
+          "reference": "Synthetic calendar-day derivation from LT000002; planned, not direct JDA ETA.",
           "derived": true,
           "stale": null,
           "reason": ""
         }
       ],
-      "referenceTime": "2026-12-23T16:00:00Z"
+      "referenceTime": "2026-12-24T08:17:00Z"
     }
   }
 }

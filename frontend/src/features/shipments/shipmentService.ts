@@ -1,5 +1,5 @@
 import type { Shipment } from './types'
-import type { Investigation, Recommendation, EtaAssessment, PocAssessment } from './investigationData'
+import type { Investigation, Recommendation, EtaAssessment, PocAssessment, HistoricalEvidence } from './investigationData'
 
 export class ShipmentNotFound extends Error {}
 
@@ -11,4 +11,4 @@ async function request<T>(path: string, signal: AbortSignal): Promise<T> {
 }
 
 export const fetchShipments = (signal: AbortSignal) => request<Shipment[]>('/api/shipments', signal)
-export const fetchShipment = (id: string, signal: AbortSignal) => request<{ shipment: Shipment; investigation: Investigation; recommendation: Recommendation; etaAssessment: EtaAssessment; pocAssessment: PocAssessment }>(`/api/shipments/${encodeURIComponent(id)}`, signal)
+export const fetchShipment = (id: string, signal: AbortSignal) => request<{ shipment: Shipment; investigation: Investigation; recommendation: Recommendation; etaAssessment: EtaAssessment; pocAssessment: PocAssessment; historicalEvidence: HistoricalEvidence }>(`/api/shipments/${encodeURIComponent(id)}`, signal)

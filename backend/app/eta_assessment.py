@@ -4,6 +4,7 @@ import math
 
 from .external import iso
 from .recommendation import recommend
+from .milestones import same_milestone, provenance
 
 
 def assess(record, evidence, calculation_time=None):
@@ -39,10 +40,10 @@ def assess(record, evidence, calculation_time=None):
         return fail('A confirmed UTC milestone at or before the scenario time is required.')
     latest_time = max(t for t, _ in milestones)
     latest = [event for t, event in milestones if t == latest_time]
-    if len({(str(x.get('name', '')).strip().upper(), str(x.get('location', '')).strip().casefold()) for x in latest}) != 1:
+    if not same_milestone(latest):
         return fail('The latest confirmed milestone is ambiguous.')
     milestone = latest[0]
-    result['latestMilestone'] = {'name': milestone.get('name', ''), 'location': milestone.get('location', ''), 'actual': latest_time.isoformat()}
+    result['latestMilestone'] = {'name': milestone.get('name', ''), 'location': milestone.get('location', ''), 'actual': latest_time.isoformat(), 'reports': provenance(latest)}
     legs = detail.get('legs', [])
     if not legs or any(not isinstance(l.get('sequence'), int) or l['sequence'] <= 0 for l in legs) or len({l['sequence'] for l in legs}) != len(legs):
         return fail('Ordered shipment legs are missing or ambiguous.')

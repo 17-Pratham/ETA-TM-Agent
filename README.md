@@ -55,3 +55,5 @@ The root requirements file also installs the Python dependency used by the sprea
 The selected-shipment assistant can use Amazon Bedrock after backend-only configuration. See [assistant setup and limitations](docs/assistant.md).
 
 For current weather and road-route demonstration evidence, see [external evidence setup and limitations](docs/external-evidence.md).
+
+For matching rules, cutoffs and limitations of the synthetic historical summary, see [historical evidence](docs/historical-evidence.md).

@@ -15,7 +15,9 @@ try {
   const { default: List } = await vite.ssrLoadModule('/src/features/shipments/ShipmentList.tsx')
   const list = renderToStaticMarkup(React.createElement(List, { shipments: bundle.shipments, onSelect: () => {} }))
   assert.doesNotMatch(list, /Reported destination ETA|Source ETA comparison/)
-  const legacy = render('0001001599')
+  const legacyDetail = structuredClone(bundle.investigations['0001001599'])
+  legacyDetail.sourceEtas = legacyDetail.sourceEtas.map(row => row.source === 'ECC' ? { ...row, value: '2026-12-25', zone: 'date only', received: '' } : { ...row, value: '' })
+  const legacy = renderToStaticMarkup(React.createElement(Page, { shipment: bundle.shipments.find(s => s.id === '0001001599'), detail: legacyDetail }))
   assert.ok(legacy.includes('date only'))
   assert.ok(legacy.includes('Not available'))
   const recommendation = { status: 'Unable to recommend', method: 'Rule-based', ruleVersion: 'test', arrival: null, scope: 'DC_ARRIVAL', destination: 'Test', referenceTime: null, reasons: ['No recent source data'], warnings: ['Stale update'], sourcesUsed: [], plannedReference: null, confirmedMilestone: null }

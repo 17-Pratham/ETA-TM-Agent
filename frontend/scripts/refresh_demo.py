@@ -81,9 +81,14 @@ def update_workbook(workbook, identifier, current, minutes):
     for row in eta_rows:
         source = row[eh['source']-1].value
         set_values(eh, row, eta_utc=jda_arrival if source == 'JDA_DERIVED' else arrival, received_utc=clock-timedelta(days=1) if source == 'ECC' else clock-timedelta(minutes=5))
-    for code, loc, event_time in [('DEPART_ORIGIN', val(ocean, 'from_location_id'), ocean_depart), ('ARRIVE_PORT', val(ocean, 'to_location_id'), ocean_arrival), ('ARRIVED_DC', val(road, 'to_location_id'), arrival), ('DEPART_ORIGIN', val(road, 'from_location_id'), road_depart)]:
-        h, row = one(workbook, 'EM_Milestones', shipment_no=identifier, event_code=code, location_id=loc)
-        pending = loc in (val(road, 'from_location_id'), val(road, 'to_location_id')) and code != 'ARRIVE_PORT'
+    for code, loc, event_time in [('DEPART_ORIGIN', val(ocean, 'from_location_id'), ocean_depart), ('ARRIVE_PORT', val(ocean, 'to_location_id'), ocean_arrival), ('CUSTOMS_CLEARED', val(handling, 'to_location_id'), handling_end), ('ARRIVED_DC', val(road, 'to_location_id'), arrival), ('DEPART_ORIGIN', val(road, 'from_location_id'), road_depart)]:
+        h, matching = matches(workbook, 'EM_Milestones', shipment_no=identifier, event_code=code, location_id=loc)
+        if not matching and code in ('CUSTOMS_CLEARED', 'DEPART_ORIGIN') and loc == val(road, 'from_location_id'):
+            continue
+        if len(matching) != 1:
+            raise ValueError(f'EM_Milestones: expected one matching {code} record, found {len(matching)}')
+        row = matching[0]
+        pending = (code == 'ARRIVED_DC' and loc == val(road, 'to_location_id')) or (code == 'DEPART_ORIGIN' and loc == val(road, 'from_location_id'))
         set_values(h, row, expected_ts_initial=event_time, expected_ts_current=event_time, actual_event_ts=None if pending else event_time, reported_ts=clock-timedelta(minutes=5) if pending else event_time, event_status='PLANNED' if pending else 'REPORTED', reported_by='POC_SYNTHETIC')
         if pending and code == 'DEPART_ORIGIN': set_values(h, row, event_description='Inland road departure - planned synthetic')
     location_headers, road_origin = one(workbook, 'Scenario_Locations', location_id=val(road, 'from_location_id'))

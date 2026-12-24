@@ -29,6 +29,20 @@ class AssessmentTests(unittest.TestCase):
         self.assertIsNone(result['weather']['numericalAdjustmentSeconds'])
         self.assertTrue(result['weather']['matchedToRoadLeg'])
 
+    def test_same_event_code_and_location_id_preserves_both_reports(self):
+        event = self.record['investigation']['milestones'][0]
+        event.update(eventCode='DEPART_ORIGIN', locationId='AAA', source='Scenario', recordKind='scenario')
+        self.record['investigation']['milestones'].append({**event, 'name': 'DEPART_ORIGIN - synthetic', 'location': 'AAA', 'source': 'EM', 'recordKind': 'EM'})
+        result = self.result()
+        self.assertEqual(result['status'], 'Calculated')
+        self.assertEqual({report['source'] for report in result['latestMilestone']['reports']}, {'Scenario', 'EM'})
+
+    def test_conflicting_codes_at_same_time_remain_ambiguous(self):
+        event = self.record['investigation']['milestones'][0]
+        event.update(eventCode='DEPART_ORIGIN', locationId='AAA')
+        self.record['investigation']['milestones'].append({**event, 'eventCode': 'ARRIVE_PORT'})
+        self.assertIn('ambiguous', self.result()['missing'][0])
+
     def test_comparison_uses_compatible_source_and_does_not_add_eta(self):
         rows = self.record['investigation']['sourceEtas']
         rows.extend([{'source': source, 'value': '2026-12-23T18:00:00Z', 'timeKind': 'ESTIMATED', 'scope': 'DC_ARRIVAL', 'received': '2026-12-23T15:59:00Z', 'zone': 'UTC', 'scenarioId': 'S', 'stale': False} for source in ('SAP_EM', 'FORWARDER')])

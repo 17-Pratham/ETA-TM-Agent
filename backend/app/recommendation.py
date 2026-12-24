@@ -1,5 +1,6 @@
 ﻿"""Conservative, deterministic source-based POC recommendation."""
 from datetime import datetime, timedelta, timezone
+from .milestones import same_milestone, provenance
 
 
 def _utc(value):
@@ -39,10 +40,10 @@ def recommend(shipment, investigation):
     if actuals:
         latest_time = max(t for t, _ in actuals)
         latest = [event for t, event in actuals if t == latest_time]
-        if len({(event.get('name'), event.get('location')) for event in latest}) == 1:
+        if same_milestone(latest):
             event = latest[0]
             output['confirmedMilestone'] = {'name': event.get('name', ''), 'location': event.get('location', ''),
-                                            'actual': latest_time.isoformat().replace('+00:00', 'Z'), 'zone': 'UTC'}
+                                            'actual': latest_time.isoformat().replace('+00:00', 'Z'), 'zone': 'UTC', 'reports': provenance(latest)}
         else:
             output['warnings'].append('The latest confirmed milestones conflict; journey state is unresolved.')
 

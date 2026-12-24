@@ -2,6 +2,7 @@
 from datetime import datetime, timedelta, timezone
 import math
 from .external import iso, config
+from .checkpoint import road_checkpoint
 
 
 def _point(location):
@@ -50,15 +51,27 @@ def poc_assess(record, evidence, calculation_time=None, allow_future=None):
             return fail('Earlier legs or their transitions are not confirmed complete.')
     if 'actualDeparture' not in leg:
         return fail('Actual departure availability is unknown.')
+    checkpoint = road_checkpoint(record, leg)
+    departed = iso(leg.get('actualDeparture'))
+    checkpoint_mode = bool(departed and checkpoint and leg.get('status', '').upper() in ('IN_TRANSIT', 'IN TRANSIT', 'STARTED'))
     if leg.get('actualDeparture') or leg.get('status', '').upper() != 'PENDING':
-        return fail('The road leg may already have departed; its current position and remaining route are not established.')
-    start = iso(leg.get('plannedDeparture'))
+        if not checkpoint_mode:
+            return fail('The road leg may already have departed; its current position and remaining route are not established.')
+        reported = iso(checkpoint['time'])
+        if departed > reported or reported > now or iso(checkpoint['received']) > now or clock - reported > timedelta(minutes=30) or abs((now - clock).total_seconds()) > 1800:
+            return fail('The synthetic checkpoint is not sufficiently recent or does not follow the road departure.')
+        start = now
+        result['start'] = {'location': checkpoint['location']['name'], 'time': now.isoformat(), 'kind': checkpoint['kind'], 'reportedAt': checkpoint['time'], 'source': checkpoint['source']}
+        result['warnings'].append('POC assumption: the vehicle is at the last-reported synthetic checkpoint at calculation time; this is not live tracking.')
+    else:
+        start = iso(leg.get('plannedDeparture'))
     if not start:
         return fail('A timezone-aware planned road departure is unavailable.')
-    result['start'] = {'location': leg.get('from'), 'time': start.isoformat(), 'kind': 'Planned'}
+    if not checkpoint_mode:
+        result['start'] = {'location': leg.get('from'), 'time': start.isoformat(), 'kind': 'Planned'}
     if start < clock:
         return fail('The planned departure precedes the scenario replay time; the current position is unknown.')
-    for milestone in detail.get('milestones', []):
+    for milestone in ([] if checkpoint_mode else detail.get('milestones', [])):
         actual = milestone.get('actual', '')
         if milestone.get('zone') == 'UTC' and actual:
             timestamp = iso(actual.replace(' ', 'T') if actual.endswith('Z') else actual.replace(' ', 'T') + 'Z')
@@ -77,7 +90,8 @@ def poc_assess(record, evidence, calculation_time=None, allow_future=None):
     result['route'] = {key: route.get(key) for key in ('status', 'provider', 'kind', 'from', 'to', 'retrievedAt', 'travelTimeSeconds', 'noTrafficTravelTimeSeconds', 'includesTraffic', 'limitation')}
     if route.get('status') != 'available' or route.get('provider') != 'TomTom' or route.get('includesTraffic') is not True:
         return fail('A traffic-aware TomTom route estimate is unavailable.')
-    if not _point(leg.get('fromLocation')) or not _point(leg.get('toLocation')) or _point(leg.get('fromLocation')) != _point(route.get('from')) or _point(leg.get('toLocation')) != _point(route.get('to')):
+    route_origin = checkpoint['location'] if checkpoint_mode else leg.get('fromLocation')
+    if not _point(route_origin) or not _point(leg.get('toLocation')) or _point(route_origin) != _point(route.get('from')) or _point(leg.get('toLocation')) != _point(route.get('to')):
         return fail('TomTom route endpoints do not match the selected road leg.')
     retrieved = iso(route.get('retrievedAt'))
     if not retrieved or retrieved > now or now - retrieved > timedelta(minutes=10):
@@ -86,9 +100,9 @@ def poc_assess(record, evidence, calculation_time=None, allow_future=None):
         return fail('Traffic retrieval is more than 30 minutes from the scenario replay time.')
     if start < now:
         return fail('The planned departure has passed and the current vehicle position is unknown.')
-    if start < retrieved or start - retrieved > timedelta(minutes=30):
+    if (not checkpoint_mode and start < retrieved) or start - retrieved > timedelta(minutes=30):
         return fail('The planned road departure is outside the supported traffic snapshot window.')
-    if start > retrieved:
+    if not checkpoint_mode and start > retrieved:
         enabled = allow_future if allow_future is not None else config('POC_ALLOW_FUTURE_TRAFFIC_PROXY').lower() == 'true'
         if not enabled:
             return fail('Future-departure traffic proxy mode is disabled; current traffic is not a verified forecast.')
@@ -105,7 +119,7 @@ def poc_assess(record, evidence, calculation_time=None, allow_future=None):
         result['warnings'].append('Weather is missing or its location and validity cannot be matched to the calculated road arrival.')
     result['status'] = 'Calculated'
     result['arrival'], result['arrivalScope'] = arrival.isoformat(), 'ROAD_LEG_ARRIVAL'
-    result['warnings'].extend(['This is an illustrative point-to-point route estimate, not the confirmed carrier route, facility position or live tracking.', 'The pending status and planned departure are synthetic inputs, not confirmation of the vehicle location.', 'TomTom duration includes traffic and is used once; no weather minutes are added. Weather and traffic overlap is unknown.', 'Additional weather impact is unassessed; no weather-related cause or delay is established.'])
+    result['warnings'].extend(['This is an illustrative point-to-point route estimate, not the confirmed carrier route, facility position or live tracking.', 'The reported checkpoint or planned departure is a synthetic input, not confirmation of the vehicle location.', 'TomTom duration includes traffic and is used once; no weather minutes are added. Weather and traffic overlap is unknown.', 'Additional weather impact is unassessed; no weather-related cause or delay is established.'])
     if index < len(legs)-1 or str(leg.get('to', '')).strip().casefold() != str(shipment.get('destination', '')).strip().casefold():
         result['warnings'].append('This is a road-leg arrival only; later legs or transitions are not calculated.')
     return result

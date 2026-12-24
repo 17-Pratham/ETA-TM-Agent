@@ -66,7 +66,8 @@ class RecommendationTests(unittest.TestCase):
 
     def test_planned_only_no_scenario_clock(self):
         shipment = next(s for s in self.bundle['shipments'] if s['id'] == '0001001599')
-        result = recommend(shipment, self.bundle['investigations'][shipment['id']])
+        detail = {'referenceTime': '', 'milestones': [], 'sourceEtas': [{'source': 'ECC', 'value': '2026-12-25', 'scope': 'Shipment destination', 'zone': 'date only', 'timeKind': 'PLANNED'}]}
+        result = recommend(shipment, detail)
         self.assertIsNone(result['arrival'])
         self.assertEqual(result['plannedReference']['zone'], 'date only')
         self.assertIn('replay time', result['reasons'][0])

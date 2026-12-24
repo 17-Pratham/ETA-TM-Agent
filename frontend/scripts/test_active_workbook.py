@@ -1,6 +1,7 @@
 import json
 from unittest.mock import patch
 import unittest
+import io
 from pathlib import Path
 import openpyxl
 from convert_shipments import build, sheet_rows
@@ -15,7 +16,21 @@ class ActiveWorkbookTests(unittest.TestCase):
     def tearDown(self):
         self.w.close()
 
+    def make_legacy_fixture(self):
+        identifier = '0001001599'
+        for name in ('Scenario_Clock', 'ETA_Snapshots'):
+            sheet = self.w[name]
+            headers = [cell.value for cell in sheet[1]]
+            column = headers.index('shipment_no') + 1
+            for index in range(sheet.max_row, 1, -1):
+                if sheet.cell(index, column).value == identifier:
+                    sheet.delete_rows(index)
+        sheet = self.w['Legacy_Normalization']
+        headers = [cell.value for cell in sheet[1]]
+        sheet.cell(2, headers.index('snapshot') + 1).value = '2026-12-26 16:00 local'
+
     def test_new_workbook_links_and_missing_data(self):
+        self.make_legacy_fixture()
         shipments = build(self.w)
         details = create_details(self.w)
         self.assertEqual(len(shipments), 10)
@@ -36,6 +51,7 @@ class ActiveWorkbookTests(unittest.TestCase):
                 self.assertTrue(d['milestones'])
 
     def test_source_snapshots_and_legacy_fallback(self):
+        self.make_legacy_fixture()
         details = create_details(self.w)
         for identifier, detail in details.items():
             rows = {r['source']: r for r in detail['sourceEtas']}
@@ -103,6 +119,7 @@ class ActiveWorkbookTests(unittest.TestCase):
         self.assertEqual(len(create_details(self.w)), 9)
 
     def test_legacy_selector_is_read_from_metadata(self):
+        self.make_legacy_fixture()
         old, new = '0001001599', '0009001599'
         for name in ('Shipments', 'EM_Milestones', 'Forwarder_EDI_Status'):
             sheet = self.w[name]
@@ -136,6 +153,30 @@ class ActiveWorkbookTests(unittest.TestCase):
             replace.assert_not_called()
         data = json.loads((Path(__file__).resolve().parents[1] / 'src/features/shipments/data/active-shipments.json').read_text(encoding='utf8'))
         self.assertEqual((len(data['shipments']), len(data['investigations'])), (10, 10))
+
+    def test_checkpoint_survives_regeneration_and_location_change(self):
+        sheet = self.w['Milestone_Expectations']
+        sheet.cell(1, sheet.max_column + 1).value = 'leg_sequence'
+        headers = [cell.value for cell in sheet[1]]
+        sample = [cell.value for cell in sheet[2]]
+        sample[headers.index('event_code')] = 'ROAD_CHECKPOINT'
+        sample[headers.index('leg_sequence')] = 3
+        sheet.append(sample)
+        identifier = sample[headers.index('shipment_no')]
+        captured = []
+        class MemoryFile(io.StringIO):
+            name = 'checkpoint-test-nonexistent.tmp'
+            def fileno(self): return 1
+            def __exit__(self, *args): captured.append(self.getvalue()); return super().__exit__(*args)
+        with patch('generate_active.openpyxl.load_workbook', return_value=self.w), patch.object(self.w, 'close'), patch('generate_active.tempfile.NamedTemporaryFile', side_effect=lambda **kwargs: MemoryFile()), patch('generate_active.os.fsync'), patch('generate_active.os.replace'):
+            generate(DEFAULT_INPUT, Path('checkpoint-test-output.json'))
+            first = next(event for event in json.loads(captured[-1])['investigations'][identifier]['milestones'] if event.get('checkpointType') == 'ROAD_CHECKPOINT')
+            self.assertEqual(first['legSequence'], 3)
+            self.assertEqual(first['checkpointType'], 'ROAD_CHECKPOINT')
+            sheet.cell(sheet.max_row, headers.index('location_id') + 1).value = 'USRENO'
+            generate(DEFAULT_INPUT, Path('checkpoint-test-output.json'))
+            second = next(event for event in json.loads(captured[-1])['investigations'][identifier]['milestones'] if event.get('checkpointType') == 'ROAD_CHECKPOINT')
+            self.assertNotEqual(first['checkpointLocation'], second['checkpointLocation'])
 
 
 

@@ -10,7 +10,7 @@ from convert_shipments import sheet_rows, text, utc, build
 
 
 def timestamp(value):
-    return value.isoformat(timespec='minutes') if isinstance(value, datetime) else text(value)
+    return value.isoformat() if isinstance(value, datetime) else text(value)
 
 
 def naive(value):
@@ -112,6 +112,13 @@ def create_details(workbook):
         if not clock or text(row['scenario_id']) != scenario or not received or received > clock: continue
         actual = utc(row['actual_utc'])
         details[identifier]['milestones'].append({'name': text(row['event_code']).replace('_', ' ').title(), 'location': locations.get(text(row['location_id']), text(row['location_id'])), 'planned': utc_text(row['planned_utc']), 'estimated': utc_text(row['estimate_utc']), 'actual': utc_text(row['actual_utc']) if actual and actual <= clock else '', 'status': text(row['status']), 'source': text(row['source']), 'updated': utc_text(row['received_utc']), 'zone': 'UTC', 'order': 0})
+        details[identifier]['milestones'][-1].update(eventCode=text(row['event_code']), locationId=text(row['location_id']), recordKind='scenario')
+        if text(row['event_code']).upper() == 'ROAD_CHECKPOINT':
+            event = details[identifier]['milestones'][-1]
+            event['checkpointType'] = 'ROAD_CHECKPOINT'
+            event['checkpointLocation'] = location(row['location_id'])
+            sequence = row.get('leg_sequence')
+            event['legSequence'] = sequence if type(sequence) is int and sequence > 0 else None
     # Interpret the workbook's selectors as normalization metadata, not as
     # shipment identity rules. Unknown or ambiguous selectors are omitted.
     policies = []
@@ -141,6 +148,7 @@ def create_details(workbook):
         reported, actual = naive(row['reported_ts']), naive(row['actual_event_ts'])
         if not clock or not reported or reported > clock: continue
         details[identifier]['milestones'].append({'name': text(row['event_description']) or text(row['event_code']), 'location': text(row['location_name']), 'planned': timestamp(row['expected_ts_initial']), 'estimated': timestamp(row['expected_ts_current']), 'actual': timestamp(row['actual_event_ts']) if actual and actual <= clock else '', 'status': text(row['event_status']), 'source': text(row['reported_by']), 'updated': timestamp(row['reported_ts']), 'zone': zone, 'order': row['event_seq'] if isinstance(row['event_seq'], int) else 0})
+        details[identifier]['milestones'][-1].update(eventCode=text(row['event_code']), locationId=text(row.get('location_id')), recordKind='EM')
     for row in sheet_rows(workbook, 'Forwarder_EDI_Status', notice=True):
         identifier = text(row['shipment_no'])
         if identifier not in active: continue

@@ -81,6 +81,29 @@ class ExternalEvidenceTests(unittest.TestCase):
         with TestClient(app) as client:
             self.assertEqual(client.post('/api/shipments/nonexistent/external-evidence').status_code, 404)
 
+    def test_detail_cache_lookup_uses_unmodified_shipment_record(self):
+        seen = []
+        with patch('backend.app.main.cached_evidence', side_effect=lambda identifier, record: seen.append(copy.deepcopy(record))), TestClient(app) as client:
+            self.assertEqual(client.get('/api/shipments/0002000001').status_code, 200)
+            self.assertNotIn('recommendation', seen[0])
+
+    def test_changed_checkpoint_invalidates_shipment_cache_and_changes_route(self):
+        record = copy.deepcopy(self.record)
+        road = next(leg for leg in record['investigation']['legs'] if leg['mode'].startswith('ROAD'))
+        road['actualDeparture'] = record['investigation']['referenceTime']
+        road['status'] = 'IN_TRANSIT'
+        point = {'name': 'Checkpoint', 'latitude': 37.0, 'longitude': -120.0}
+        record['investigation']['milestones'] = [{'checkpointType': 'ROAD_CHECKPOINT', 'legSequence': road['sequence'], 'checkpointLocation': point, 'location': 'Checkpoint', 'actual': record['investigation']['referenceTime'], 'updated': record['investigation']['referenceTime'], 'source': 'MOCK', 'zone': 'UTC'}]
+        with patch.object(external, 'now', return_value=external.iso(record['investigation']['referenceTime'])), patch.object(external, 'weather', return_value={'status': 'unavailable'}), patch.object(external, 'traffic', return_value={'status': 'available'}) as traffic:
+            external.investigate_external('test', record)
+            self.assertEqual(traffic.call_args.args[0]['fromLocation']['latitude'], 37.0)
+            changed = copy.deepcopy(record)
+            changed['investigation']['milestones'][0]['checkpointLocation']['latitude'] = 38.0
+            self.assertIsNone(external.cached_evidence('test', changed))
+            external.investigate_external('test', changed)
+            self.assertEqual(traffic.call_args.args[0]['fromLocation']['latitude'], 38.0)
+            self.assertEqual(traffic.call_count, 2)
+
     def test_incidents_not_claimed(self):
         # Incidents are intentionally not fetched or classified in this implementation.
         self.assertNotIn('incident', external.traffic.__code__.co_consts)

@@ -6,7 +6,7 @@ import math
 import os
 import threading
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import urlparse
@@ -155,6 +155,7 @@ def valid_location(value):
 
 
 def investigate_external(shipment_id, record):
+    from .checkpoint import road_checkpoint
     with _lock:
         cached = cached_evidence(shipment_id, record)
         if cached: return cached
@@ -164,7 +165,21 @@ def investigate_external(shipment_id, record):
         roads = [leg for leg in legs if leg.get('mode', '').upper().startswith('ROAD') and valid_location(leg.get('fromLocation')) and valid_location(leg.get('toLocation'))]
         point = roads[0] if roads else points[0] if points else None
         weather_result = weather(point['toLocation'], point.get('estimated', ''), config('WEATHER_USER_AGENT')) if point else {'status': 'unavailable', 'reason': 'No remaining leg with destination coordinates is available.'}
-        traffic_result = traffic(roads[0], config('TOMTOM_API_KEY')) if roads else {'status': 'unavailable', 'reason': 'No remaining road leg with both endpoint coordinates is available.'}
+        route_leg = roads[0] if roads else None
+        checkpoint = road_checkpoint(record, route_leg) if route_leg else None
+        reason = 'No remaining road leg with both endpoint coordinates is available.'
+        if route_leg and route_leg.get('actualDeparture'):
+            clock = iso(detail.get('referenceTime'))
+            reported = iso(checkpoint['time']) if checkpoint else None
+            received = iso(checkpoint['received']) if checkpoint else None
+            departure = iso(route_leg.get('actualDeparture'))
+            query_time = now()
+            if checkpoint and clock and reported and received and departure and departure <= reported <= query_time and received <= query_time and clock - reported <= timedelta(minutes=30) and abs((query_time - clock).total_seconds()) <= 1800:
+                route_leg = {**route_leg, 'fromLocation': checkpoint['location']}
+            else:
+                route_leg = None
+                reason = 'A recent, linked synthetic checkpoint is unavailable for the departed road leg.'
+        traffic_result = traffic(route_leg, config('TOMTOM_API_KEY')) if route_leg else {'status': 'unavailable', 'reason': reason}
         expiry = time.time() + 600
         result = {'expiresAt': datetime.fromtimestamp(expiry, timezone.utc).isoformat(), 'shipmentId': shipment_id, 'scenarioTime': detail.get('referenceTime') or None, 'requestedAt': now().isoformat(), 'weather': weather_result, 'traffic': traffic_result, 'limitation': 'External evidence is current, location-based demonstration data, not historical replay evidence or proof of shipment impact.'}
         _shipment_cache[shipment_id] = (expiry, _fingerprint(record), result)
